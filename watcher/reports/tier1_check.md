@@ -411,14 +411,46 @@ Run 2026-11-27. Meetings held on or before today, looking back 12 months.
 
 ## Belfast City Council (bel)
 
-### City Growth and Regeneration Committee (165): failed
-- FetchError: https://minutes.belfastcity.gov.uk/mgWebService.asmx/GetMeeting?lMeetingId=12381: The read operation timed out
+### City Growth and Regeneration Committee (165): 3 meetings, 3 with documents
+- [2026-11-25](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=165&MId=12382): 5 items, 3 documents
+  - [agenda] [Agenda frontsheet    PDF 33 KB](https://minutes.belfastcity.gov.uk/documents/g12382/Agenda frontsheet 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=0)
+  - [agenda] [Agenda reports pack    PDF 2 MB](https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10)
+  - [report] [Department for Infrastructure (DfI) Roads - Annual Report 2026/27](https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=130752)
+- [2026-11-11](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=165&MId=12381): 0 items, 2 documents
+  - [agenda] [Agenda frontsheet    PDF 41 KB](https://minutes.belfastcity.gov.uk/documents/g12381/Agenda frontsheet 11th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=0)
+  - [report] [Combined Pack    PDF 36 MB](https://minutes.belfastcity.gov.uk/documents/b38393/Combined Pack 11th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=9)
+- [2026-10-07](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=165&MId=12379): 19 items, 5 documents, 9 restricted items
+  - [agenda] [Agenda frontsheet    PDF 41 KB](https://minutes.belfastcity.gov.uk/documents/g12379/Agenda frontsheet 07th-Oct-2026 17.15 City Growth and Regeneration Committee.pdf?T=0)
+  - [report] [Combined Pack    PDF 664 KB](https://minutes.belfastcity.gov.uk/documents/b38293/Combined Pack 07th-Oct-2026 17.15 City Growth and Regeneration Committee.pdf?T=9)
+  - [minutes] [Minutes of the Zoo Long-Term Financial Sustainability Group - 17th September, 2026    PDF 116 KB](https://minutes.belfastcity.gov.uk/documents/s129842/Minutes of the Zoo Long-Term Financial Sustainability Group 17th September 2026.pdf)
 
-### Strategic Policy and Resources Committee (163): failed
-- FetchError: https://minutes.belfastcity.gov.uk/mgWebService.asmx/GetMeeting?lMeetingId=12443: The read operation timed out
+### Strategic Policy and Resources Committee (163): 3 meetings, 3 with documents
+- [2026-11-20](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=163&MId=12443): 40 items, 50 documents, 10 restricted items
+  - [agenda] [Agenda frontsheet    PDF 52 KB](https://minutes.belfastcity.gov.uk/documents/g12443/Agenda frontsheet 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=0)
+  - [report] [Final Combined Pack    PDF 42 MB](https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9)
+  - [minutes] [Minutes of Shared City Partnership Meeting    PDF 528 KB](https://minutes.belfastcity.gov.uk/documents/s130628/SPR cover paper 4thNovem26 Shared City Partnership MinutesFinal.pdf)
+- [2026-10-29](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=163&MId=12663): 7 items, 2 documents, 2 restricted items
+  - [agenda] [Agenda frontsheet    PDF 34 KB](https://minutes.belfastcity.gov.uk/documents/g12663/Agenda frontsheet 29th-Oct-2026 17.30 Strategic Policy and Resources Committee.pdf?T=0)
+  - [agenda] [Agenda reports pack    PDF 49 KB](https://minutes.belfastcity.gov.uk/documents/g12663/Public reports pack 29th-Oct-2026 17.30 Strategic Policy and Resources Committee.pdf?T=10)
+- [2026-10-23](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=163&MId=12442): 52 items, 52 documents, 15 restricted items
+  - [agenda] [Agenda frontsheet    PDF 61 KB](https://minutes.belfastcity.gov.uk/documents/g12442/Agenda frontsheet 23rd-Oct-2026 09.30 Strategic Policy and Resources Committee.pdf?T=0)
+  - [report] [Draft Combined Pack (as of 22/10/26)    PDF 55 MB](https://minutes.belfastcity.gov.uk/documents/b38332/Draft Combined Pack as of 221026 23rd-Oct-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9)
+  - [report] [Combined Pack    PDF 55 MB](https://minutes.belfastcity.gov.uk/documents/b38347/Combined Pack 23rd-Oct-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9)
 
-### Council (164): failed
-- FetchError: https://minutes.belfastcity.gov.uk/mgWebService.asmx/GetMeeting?lMeetingId=12413: The read operation timed out
+### Council (164): 3 meetings, 3 with documents
+- [2026-11-02](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=164&MId=12413): 15 items, 27 documents, 1 restricted items
+  - [agenda] [Agenda frontsheet    PDF 13 KB](https://minutes.belfastcity.gov.uk/documents/g12413/Agenda frontsheet 02nd-Nov-2026 18.00 Council.pdf?T=0)
+  - [minutes] [Extracts of Council Minutes    PDF 546 KB](https://minutes.belfastcity.gov.uk/documents/b38382/Extracts of Council Minutes 02nd-Nov-2026 18.00 Council.pdf?T=9)
+  - [report] [Combined Pack    PDF 5 MB](https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9)
+- [2026-10-01](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=164&MId=12412): 15 items, 22 documents
+  - [agenda] [Agenda frontsheet    PDF 14 KB](https://minutes.belfastcity.gov.uk/documents/g12412/Agenda frontsheet 01st-Oct-2026 18.00 Council.pdf?T=0)
+  - [agenda] [Agenda reports pack    PDF 4 MB](https://minutes.belfastcity.gov.uk/documents/g12412/Public reports pack 01st-Oct-2026 18.00 Council.pdf?T=10)
+  - [minutes] [Printed minutes    PDF 1 KB](https://minutes.belfastcity.gov.uk/documents/g12412/Printed minutes 01st-Oct-2026 18.00 Council.pdf?T=1)
+- [2026-09-01](https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=164&MId=12411): 18 items, 23 documents
+  - [agenda] [Agenda frontsheet    PDF 128 KB](https://minutes.belfastcity.gov.uk/documents/g12411/Agenda frontsheet 01st-Sep-2026 18.00 Council.pdf?T=0)
+  - [minutes] [Printed minutes    PDF 270 KB](https://minutes.belfastcity.gov.uk/documents/g12411/Printed minutes 01st-Sep-2026 18.00 Council.pdf?T=1)
+  - [minutes] [Minutes of the Council    PDF 239 KB](https://minutes.belfastcity.gov.uk/documents/s129268/cu01.07.26.pdf)
+
 
 ## South East Wales CJC (ccr)
 

@@ -42,14 +42,22 @@ def main() -> int:
                 past = [m for m in ad.list_meetings(cid, SINCE, TODAY) if "cancel" not in m.status.lower()]
                 last3 = past[-3:]
                 rows = []
+                meeting_errors = []
                 for m in reversed(last3):
-                    ad.get_meeting(m)
+                    try:
+                        ad.get_meeting(m)
+                    except FetchError as e:   # one bad meeting shouldn't fail the committee
+                        meeting_errors.append(f"- [{m.date}]({m.url}): could not load ({e})")
+                        continue
                     docs = [d for d in m.all_documents() if d.url]
                     restricted = sum(1 for i in m.items if i.restricted)
                     rows.append((m, docs, restricted))
                 with_docs = sum(1 for _, d, _ in rows if d)
                 status = f"{len(rows)} meetings, {with_docs} with documents"
+                if meeting_errors:
+                    status += f", {len(meeting_errors)} failed to load"
                 lines.append(f"### {title} ({cid}): {status}")
+                lines += meeting_errors
                 for m, docs, restricted in rows:
                     extra = f", {restricted} restricted items" if restricted else ""
                     if "page unavailable" in m.status:

@@ -109,12 +109,12 @@ class Fetcher:
                 time.sleep(self.min_interval - gap)
         self._last[host] = time.monotonic()
 
-    def _raw(self, url: str, headers: Dict[str, str]):
+    def _raw(self, url: str, headers: Dict[str, str], timeout: Optional[float] = None):
         host = urllib.parse.urlsplit(url).netloc
         self._wait(host)
         self.requests_made += 1
         req = urllib.request.Request(url, headers={"User-Agent": self.user_agent, **headers})
-        return urllib.request.urlopen(req, timeout=self.timeout)
+        return urllib.request.urlopen(req, timeout=timeout or self.timeout)
 
     def robots_for(self, url: str) -> Robots:
         parts = urllib.parse.urlsplit(url)
@@ -136,7 +136,7 @@ class Fetcher:
         return d / (h + ".body"), d / (h + ".json")
 
     # -- main entry point -------------------------------------------------
-    def get(self, url: str, use_cache: bool = True) -> Response:
+    def get(self, url: str, use_cache: bool = True, timeout: Optional[float] = None) -> Response:
         url = safe_url(url)
         parts = urllib.parse.urlsplit(url)
         path = parts.path + ("?" + parts.query if parts.query else "")
@@ -155,7 +155,7 @@ class Fetcher:
         err: Optional[Exception] = None
         for attempt in range(self.retries + 1):
             try:
-                with self._raw(url, headers) as r:
+                with self._raw(url, headers, timeout) as r:
                     body = r.read()
                     ctype = r.headers.get("Content-Type", "")
                     final = r.geturl()

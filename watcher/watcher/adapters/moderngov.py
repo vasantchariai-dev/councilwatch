@@ -33,7 +33,8 @@ class ModernGov:
 
     def _ws(self, method: str, **params) -> ET.Element:
         q = "&".join(f"{k}={v}" for k, v in params.items())
-        r = self.f.get(f"{self.base}mgWebService.asmx/{method}" + (f"?{q}" if q else ""))
+        # Some sites (e.g. Belfast) take two minutes or more to build GetMeeting for large meetings.
+        r = self.f.get(f"{self.base}mgWebService.asmx/{method}" + (f"?{q}" if q else ""), timeout=240)
         return ET.fromstring(r.body)
 
     # -- interface ----------------------------------------------------------
