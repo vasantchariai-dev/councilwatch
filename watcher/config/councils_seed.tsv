@@ -1,0 +1,75 @@
+# Tier 2 councils: seed list for discovery. Names match regions.json lads (plus two county councils).
+# Columns: region<TAB>name<TAB>homepage<TAB>candidate democracy hosts (comma-separated guesses, verified by scripts/discover_tier2.sh)
+sy	Barnsley	https://www.barnsley.gov.uk	barnsley.moderngov.co.uk
+sy	Doncaster	https://www.doncaster.gov.uk	doncaster.moderngov.co.uk
+sy	Rotherham	https://www.rotherham.gov.uk	moderngov.rotherham.gov.uk,rotherham.moderngov.co.uk
+sy	Sheffield	https://www.sheffield.gov.uk	democracy.sheffield.gov.uk,sheffield.moderngov.co.uk
+wm	Birmingham	https://www.birmingham.gov.uk	birmingham.moderngov.co.uk,birmingham.cmis.uk.com
+wm	Coventry	https://www.coventry.gov.uk	edemocracy.coventry.gov.uk,coventry.moderngov.co.uk
+wm	Dudley	https://www.dudley.gov.uk	dudley.moderngov.co.uk,democracy.dudley.gov.uk
+wm	Sandwell	https://www.sandwell.gov.uk	sandwell.moderngov.co.uk,democracy.sandwell.gov.uk
+wm	Solihull	https://www.solihull.gov.uk	eservices.solihull.gov.uk/mgInternet,solihull.moderngov.co.uk
+wm	Walsall	https://go.walsall.gov.uk	governance.walsall.gov.uk,walsall.moderngov.co.uk
+wm	Wolverhampton	https://www.wolverhampton.gov.uk	wolverhampton.moderngov.co.uk,democracy.wolverhampton.gov.uk
+em	Derby	https://www.derby.gov.uk	democracy.derby.gov.uk,derby.moderngov.co.uk,cmis.derby.gov.uk
+em	Amber Valley	https://www.ambervalley.gov.uk	democracy.ambervalley.gov.uk,ambervalley.moderngov.co.uk
+em	Bolsover	https://www.bolsover.gov.uk	bolsover.moderngov.co.uk,democracy.bolsover.gov.uk
+em	Chesterfield	https://www.chesterfield.gov.uk	chesterfield.moderngov.co.uk,democracy.chesterfield.gov.uk
+em	Derbyshire Dales	https://www.derbyshiredales.gov.uk	democracy.derbyshiredales.gov.uk,derbyshiredales.moderngov.co.uk
+em	Erewash	https://www.erewash.gov.uk	moderngov.erewash.gov.uk,erewash.moderngov.co.uk
+em	High Peak	https://www.highpeak.gov.uk	democracy.highpeak.gov.uk,highpeak.moderngov.co.uk
+em	North East Derbyshire	https://www.ne-derbyshire.gov.uk	democracy.ne-derbyshire.gov.uk,nedderbyshire.moderngov.co.uk
+em	South Derbyshire	https://www.southderbyshire.gov.uk	democracy.southderbyshire.gov.uk,southderbyshire.moderngov.co.uk
+em	Nottingham	https://www.nottinghamcity.gov.uk	committee.nottinghamcity.gov.uk,nottinghamcity.moderngov.co.uk
+em	Ashfield	https://www.ashfield.gov.uk	democracy.ashfield.gov.uk,ashfield.moderngov.co.uk
+em	Bassetlaw	https://www.bassetlaw.gov.uk	democracy.bassetlaw.gov.uk,bassetlaw.moderngov.co.uk
+em	Broxtowe	https://www.broxtowe.gov.uk	democracy.broxtowe.gov.uk,broxtowe.moderngov.co.uk
+em	Gedling	https://www.gedling.gov.uk	democracy.gedling.gov.uk,gedling.moderngov.co.uk
+em	Mansfield	https://www.mansfield.gov.uk	mansfield.moderngov.co.uk,democracy.mansfield.gov.uk
+em	Newark and Sherwood	https://www.newark-sherwooddc.gov.uk	democracy.newark-sherwooddc.gov.uk,newark-sherwooddc.moderngov.co.uk
+em	Rushcliffe	https://www.rushcliffe.gov.uk	democracy.rushcliffe.gov.uk,rushcliffe.moderngov.co.uk
+em	Derbyshire County Council	https://www.derbyshire.gov.uk	democracy.derbyshire.gov.uk,derbyshire.moderngov.co.uk
+em	Nottinghamshire County Council	https://www.nottinghamshire.gov.uk	nottinghamshire.moderngov.co.uk,democracy.nottinghamshire.gov.uk
+wy	Bradford	https://www.bradford.gov.uk	bradford.moderngov.co.uk,democracy.bradford.gov.uk
+wy	Calderdale	https://www.calderdale.gov.uk	calderdale.moderngov.co.uk,democracy.calderdale.gov.uk
+wy	Kirklees	https://www.kirklees.gov.uk	democracy.kirklees.gov.uk,kirklees.moderngov.co.uk
+wy	Leeds	https://www.leeds.gov.uk	democracy.leeds.gov.uk,leeds.moderngov.co.uk
+wy	Wakefield	https://www.wakefield.gov.uk	mg.wakefield.gov.uk,wakefield.moderngov.co.uk
+yny	York	https://www.york.gov.uk	democracy.york.gov.uk,york.moderngov.co.uk
+yny	North Yorkshire	https://www.northyorks.gov.uk	edemocracy.northyorks.gov.uk,democracy.northyorks.gov.uk,northyorks.moderngov.co.uk
+tv	Darlington	https://www.darlington.gov.uk	democracy.darlington.gov.uk,darlington.moderngov.co.uk
+tv	Hartlepool	https://www.hartlepool.gov.uk	hartlepool.moderngov.co.uk,democracy.hartlepool.gov.uk
+tv	Middlesbrough	https://www.middlesbrough.gov.uk	moderngov.middlesbrough.gov.uk,middlesbrough.moderngov.co.uk
+tv	Redcar and Cleveland	https://www.redcar-cleveland.gov.uk	redcar-cleveland.moderngov.co.uk,democracy.redcar-cleveland.gov.uk
+tv	Stockton-on-Tees	https://www.stockton.gov.uk	stockton.moderngov.co.uk,democracy.stockton.gov.uk
+ne	County Durham	https://www.durham.gov.uk	democracy.durham.gov.uk,durham.moderngov.co.uk
+ne	Gateshead	https://www.gateshead.gov.uk	democracy.gateshead.gov.uk,gateshead.moderngov.co.uk
+ne	Newcastle upon Tyne	https://www.newcastle.gov.uk	democracy.newcastle.gov.uk,newcastle.moderngov.co.uk
+ne	North Tyneside	https://my.northtyneside.gov.uk	democracy.northtyneside.gov.uk,northtyneside.moderngov.co.uk
+ne	Northumberland	https://www.northumberland.gov.uk	northumberland.moderngov.co.uk,democracy.northumberland.gov.uk
+ne	South Tyneside	https://www.southtyneside.gov.uk	southtyneside.moderngov.co.uk,democracy.southtyneside.gov.uk
+ne	Sunderland	https://www.sunderland.gov.uk	sunderland.moderngov.co.uk,democracy.sunderland.gov.uk
+gcr	Glasgow City	https://www.glasgow.gov.uk	onlineservices.glasgow.gov.uk/councillorsandcommittees
+gcr	East Dunbartonshire	https://www.eastdunbarton.gov.uk	eastdunbarton.moderngov.co.uk,democracy.eastdunbarton.gov.uk
+gcr	East Renfrewshire	https://www.eastrenfrewshire.gov.uk	eastrenfrewshire.moderngov.co.uk,democracy.eastrenfrewshire.gov.uk
+gcr	Inverclyde	https://www.inverclyde.gov.uk	inverclyde.moderngov.co.uk,democracy.inverclyde.gov.uk
+gcr	North Lanarkshire	https://www.northlanarkshire.gov.uk	mars.northlanarkshire.gov.uk,northlanarkshire.moderngov.co.uk
+gcr	Renfrewshire	https://www.renfrewshire.gov.uk	renfrewshire.cmis.uk.com,renfrewshire.moderngov.co.uk
+gcr	South Lanarkshire	https://www.southlanarkshire.gov.uk	www.southlanarkshire.gov.uk/cmis5,southlanarkshire.moderngov.co.uk
+gcr	West Dunbartonshire	https://www.west-dunbarton.gov.uk	wdccmis.west-dunbarton.gov.uk,westdunbarton.moderngov.co.uk
+bel	Belfast	https://www.belfastcity.gov.uk	minutes.belfastcity.gov.uk
+bel	Antrim and Newtownabbey	https://antrimandnewtownabbey.gov.uk	antrimandnewtownabbey.moderngov.co.uk,democracy.antrimandnewtownabbey.gov.uk
+bel	Ards and North Down	https://www.ardsandnorthdown.gov.uk	ardsandnorthdown.moderngov.co.uk,democracy.ardsandnorthdown.gov.uk
+bel	Lisburn and Castlereagh	https://www.lisburncastlereagh.gov.uk	lisburncastlereagh.moderngov.co.uk,democracy.lisburncastlereagh.gov.uk
+bel	Mid and East Antrim	https://www.midandeastantrim.gov.uk	midandeastantrim.moderngov.co.uk,democracy.midandeastantrim.gov.uk
+bel	Newry, Mourne and Down	https://www.newrymournedown.org	democracy.newrymournedown.org,newrymournedown.moderngov.co.uk
+ccr	Blaenau Gwent	https://www.blaenau-gwent.gov.uk	democracy.blaenau-gwent.gov.uk,blaenau-gwent.moderngov.co.uk
+ccr	Bridgend	https://www.bridgend.gov.uk	democratic.bridgend.gov.uk,bridgend.moderngov.co.uk
+ccr	Caerphilly	https://www.caerphilly.gov.uk	democracy.caerphilly.gov.uk,caerphilly.moderngov.co.uk
+ccr	Cardiff	https://www.cardiff.gov.uk	cardiff.moderngov.co.uk
+ccr	Merthyr Tydfil	https://www.merthyr.gov.uk	democracy.merthyr.gov.uk,merthyr.moderngov.co.uk
+ccr	Monmouthshire	https://www.monmouthshire.gov.uk	democracy.monmouthshire.gov.uk,monmouthshire.moderngov.co.uk
+ccr	Newport	https://www.newport.gov.uk	democracy.newport.gov.uk,newport.moderngov.co.uk
+ccr	Rhondda Cynon Taf	https://www.rctcbc.gov.uk	rctcbc.moderngov.co.uk,democracy.rctcbc.gov.uk
+ccr	Torfaen	https://www.torfaen.gov.uk	moderngov.torfaen.gov.uk,torfaen.moderngov.co.uk
+ccr	Vale of Glamorgan	https://www.valeofglamorgan.gov.uk	valeofglamorgan.moderngov.co.uk,democracy.valeofglamorgan.gov.uk

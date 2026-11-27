@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Map build
+node_modules/
+dist/
+data/raw/
+
+# Watcher
+watcher/cache/
+watcher/watcher.db
+__pycache__/
+*.pyc
+
+# Secrets never go in the repo
+.env
+*.local.json

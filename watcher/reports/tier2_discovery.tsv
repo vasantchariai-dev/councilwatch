@@ -1,0 +1,73 @@
+sy	Doncaster	moderngov	doncaster.moderngov.co.uk	44	mgWebService GetCommittees
+sy	Rotherham	moderngov	moderngov.rotherham.gov.uk	299	mgWebService GetCommittees
+sy	Sheffield	moderngov	democracy.sheffield.gov.uk	97	mgWebService GetCommittees
+wm	Sandwell	moderngov	sandwell.moderngov.co.uk	379	mgWebService GetCommittees
+wm	Coventry	moderngov	edemocracy.coventry.gov.uk	213	mgWebService GetCommittees
+wm	Wolverhampton	moderngov	wolverhampton.moderngov.co.uk	198	mgWebService GetCommittees
+sy	Barnsley	unknown			 home=HTTP200 links: 
+em	Chesterfield	moderngov	chesterfield.moderngov.co.uk	92	mgWebService GetCommittees
+wm	Dudley	unknown			 home=HTTP200 links: 
+em	Derbyshire Dales	moderngov	democracy.derbyshiredales.gov.uk	46	mgWebService GetCommittees
+wm	Birmingham	unknown			 birmingham.cmis.uk.com=HTTP403; home=HTTP200 links: https://birmingham.cmis.uk.com/birmingham/Committee.aspx 
+wm	Solihull	unknown			 home=HTTP200 links: 
+em	Erewash	moderngov	moderngov.erewash.gov.uk	39	mgWebService GetCommittees
+em	High Peak	moderngov	democracy.highpeak.gov.uk	46	mgWebService GetCommittees
+wm	Walsall	unknown			 home=HTTP200 links: 
+em	Ashfield	moderngov	democracy.ashfield.gov.uk	85	mgWebService GetCommittees
+em	Nottingham	moderngov	committee.nottinghamcity.gov.uk	205	mgWebService GetCommittees
+em	Broxtowe	moderngov	democracy.broxtowe.gov.uk	31	mgWebService GetCommittees
+em	Bolsover	unknown			 home=HTTP200 links: 
+em	Gedling	moderngov	democracy.gedling.gov.uk	44	mgWebService GetCommittees
+em	Newark and Sherwood	moderngov	democracy.newark-sherwooddc.gov.uk	27	mgWebService GetCommittees
+em	Mansfield	moderngov	mansfield.moderngov.co.uk	48	mgWebService GetCommittees
+em	Rushcliffe	moderngov	democracy.rushcliffe.gov.uk	46	mgWebService GetCommittees
+em	Derby	unknown			 home=HTTP200 links: 
+em	Amber Valley	unknown			 home=HTTP200 links: 
+em	Bassetlaw	moderngov	bassetlaw.moderngov.co.uk	19	mgWebService GetCommittees
+em	Derbyshire County Council	moderngov	democracy.derbyshire.gov.uk	80	mgWebService GetCommittees
+wy	Bradford	moderngov	bradford.moderngov.co.uk	54	mgWebService GetCommittees
+wy	Calderdale	moderngov	calderdale.moderngov.co.uk	78	mgWebService GetCommittees
+wy	Kirklees	moderngov	democracy.kirklees.gov.uk	224	mgWebService GetCommittees
+wy	Wakefield	moderngov	mg.wakefield.gov.uk	160	mgWebService GetCommittees
+yny	York	moderngov	democracy.york.gov.uk	243	mgWebService GetCommittees
+yny	North Yorkshire	moderngov	edemocracy.northyorks.gov.uk	432	mgWebService GetCommittees
+tv	Darlington	moderngov	democracy.darlington.gov.uk	48	mgWebService GetCommittees
+tv	Middlesbrough	moderngov	moderngov.middlesbrough.gov.uk	211	mgWebService GetCommittees
+em	North East Derbyshire	unknown			 democracy.ne-derbyshire.gov.uk=HTTP403; home=HTTP403 links: 
+ne	Gateshead	moderngov	democracy.gateshead.gov.uk	94	mgWebService GetCommittees
+em	South Derbyshire	unknown			 home=HTTP200 links: https://south-derbys.cmis.uk.com/south-derbys/Councillors.aspx 
+ne	Newcastle upon Tyne	moderngov	democracy.newcastle.gov.uk	235	mgWebService GetCommittees
+ne	North Tyneside	moderngov	democracy.northtyneside.gov.uk	32	mgWebService GetCommittees
+ne	Northumberland	moderngov	northumberland.moderngov.co.uk	66	mgWebService GetCommittees
+em	Nottinghamshire County Council	unknown			 home=HTTP200 links: https://www.nottinghamshire.gov.uk/council-and-democracy/plans-policies-assessments/council-plans-policies/council-plan 
+wy	Leeds	unknown			 democracy.leeds.gov.uk=HTTP403; home=HTTP200 links: 
+gcr	East Dunbartonshire	moderngov	eastdunbarton.moderngov.co.uk	18	mgWebService GetCommittees
+ne	County Durham	moderngov	durham.moderngov.co.uk	443	mgWebService GetCommittees
+gcr	Glasgow City	northgate	onlineservices.glasgow.gov.uk/councillorsandcommittees		Northgate markers
+tv	Hartlepool	unknown			 home=HTTP200 links: https://www.hartlepool.gov.uk/council-democracy https://www.hartlepool.gov.uk/council-democracy/new-governance-arrangements 
+tv	Stockton-on-Tees	unknown			 home=HTTP403 links: 
+tv	Redcar and Cleveland	unknown			 home=HTTP200 links: 
+ne	South Tyneside	unknown			 home=HTTP403 links: 
+ne	Sunderland	unknown			 home=HTTP403 links: 
+gcr	East Renfrewshire	unknown			 home=HTTP403 links: 
+gcr	Renfrewshire	unknown			 renfrewshire.cmis.uk.com=HTTP403; home=HTTP200 links: 
+gcr	Inverclyde	unknown			 home=HTTP200 links: 
+gcr	South Lanarkshire	unknown			 home=HTTP200 links: 
+gcr	West Dunbartonshire	unknown			 wdccmis.west-dunbarton.gov.uk=HTTP403; home=HTTP200 links: https://wdccmis.west-dunbarton.gov.uk/cmis5/ 
+ccr	Blaenau Gwent	moderngov	democracy.blaenau-gwent.gov.uk	53	mgWebService GetCommittees
+bel	Belfast	moderngov	minutes.belfastcity.gov.uk	48	mgWebService GetCommittees
+ccr	Caerphilly	moderngov	democracy.caerphilly.gov.uk	200	mgWebService GetCommittees
+ccr	Bridgend	moderngov	bridgend.moderngov.co.uk	92	mgWebService GetCommittees
+ccr	Cardiff	moderngov	cardiff.moderngov.co.uk	76	mgWebService GetCommittees
+ccr	Monmouthshire	moderngov	democracy.monmouthshire.gov.uk	45	mgWebService GetCommittees
+ccr	Merthyr Tydfil	moderngov	democracy.merthyr.gov.uk	28	mgWebService GetCommittees
+ccr	Rhondda Cynon Taf	moderngov	rctcbc.moderngov.co.uk	76	mgWebService GetCommittees
+ccr	Newport	moderngov	democracy.newport.gov.uk	151	mgWebService GetCommittees
+ccr	Torfaen	moderngov	torfaen.moderngov.co.uk	114	mgWebService GetCommittees
+gcr	North Lanarkshire	unknown			 home=HTTP200 links: 
+bel	Antrim and Newtownabbey	unknown			 home=HTTP200 links: 
+bel	Ards and North Down	unknown			 home=HTTP200 links: 
+bel	Lisburn and Castlereagh	unknown			 home=HTTP200 links: 
+bel	Mid and East Antrim	unknown			 home=HTTP200 links: 
+bel	Newry, Mourne and Down	unknown			 home=HTTP200 links: https://www.newrymournedown.org/council-committee-agenda-and-minutes https://www.newrymournedown.org/council-committee-agenda-minutes-audio-active-and-healthy-communities-committee https://www.newrymournedown.org/council-committee-agenda-minutes-audio-audit-committee https://www.newrymournedown.org/council-committee-agenda-minutes-audio-council https://www.newrymournedown.org/council-committee-agenda-minutes-audio-economy-regeneration-tourism-committee 
+ccr	Vale of Glamorgan	unknown			 home=HTTP200 links: 
