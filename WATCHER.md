@@ -1,12 +1,12 @@
 # Council papers watcher: build brief
 
-This file is the brief for Claude Code. It describes an agent that runs on my Mac Mini, watches council and combined authority papers across our ten priority regions, and emails me a digest I can forward.
+This file is the brief for Claude Code. It describes an agent that runs on my Mac Mini, watches council and combined authority papers across our 13 regions (8 priority, 5 we're watching), and emails me a digest I can forward.
 
 Read all of it before writing code. Build in the phases in section 11, and stop after each phase for review.
 
 ## 1. Purpose
 
-I lead Local Growth at Connected Places Catapult. I want a constant eye on what our ten priority regions are deciding and discussing, especially on four themes:
+I lead Local Growth at Connected Places Catapult. I want a constant eye on what our 13 regions are deciding and discussing, especially on four themes:
 
 - innovation;
 - transport;
@@ -14,6 +14,13 @@ I lead Local Growth at Connected Places Catapult. I want a constant eye on what 
 - commercialisation.
 
 I also want to see how the language and concerns are shifting over time.
+
+**Regions** (from CPC's regions map; each region's `tier` is recorded in `data/regions.json`):
+
+- **Priority (8):** West Midlands, Cardiff Capital Region, Glasgow City Region, Belfast Region City Deal, South Yorkshire, East Midlands, York and North Yorkshire, Milton Keynes.
+- **Watching (5):** North East, West Yorkshire, Greater Manchester, Tees Valley, Liverpool City Region.
+
+Priority regions come first everywhere in the digest. Regions we're watching get the same watching, but are reported after them.
 
 Two outputs:
 
@@ -41,24 +48,29 @@ Two outputs:
 
 Read every new set of minutes, decision notice and report in full. If a reports pack is very large, use the triage method in section 5.
 
-| Region | Body | Source | Committees to watch |
-|---|---|---|---|
-| South Yorkshire | SYMCA | https://governance.southyorkshire-ca.gov.uk/ (ModernGov) | MCA Board 137; Business Advisory Board 231; Mayor's Economic Advisory Council 232; Transport and Environment Board 200; Business Recovery and Growth Board 199 |
-| West Midlands | WMCA | https://governance.wmca.org.uk/ (ModernGov, Azure bot check) | WMCA Board 137; Investment Board 135; Economic Growth Board 156; Strategic Transport Board 252; Investment Zone Board 305; WM Investment Zone Joint Committee 264; Transport Delivery Committee 134 |
-| East Midlands | EMCCA | https://democracy.eastmidlands-cca.gov.uk/ (ModernGov) | Board 137; Innovation Advisory Board 161; Investment Committee 142; Business Advisory Board 143; Transport and Digital Connectivity 139; Housing and Land 167 |
-| West Yorkshire | WYCA | https://westyorkshire.moderngov.co.uk/ (ModernGov, untested) | Combined Authority; Finance, Resources and Corporate; Business, Economy and Innovation; Transport; Place, Regeneration and Housing. Discover the committee IDs. |
-| York and North Yorkshire | YNYCA | https://yorknorthyorks-ca.gov.uk/ (also mirrored on York and North Yorkshire council sites) | Combined Authority, Business and Skills, Infrastructure and Placemaking. Discover these. |
-| Tees Valley | TVCA | https://democracy.teesvalley-ca.gov.uk/ (WordPress PDFs) | Cabinet; Investment Panel; Overview and Scrutiny; Audit and Governance. Treat all Teesworks and South Tees Development Corporation items as high priority while the Best Value Inspection runs. |
-| North East | North East CA | https://www.northeast-ca.gov.uk/ (PDF downloads) | Cabinet; delegated decision reports; Investment Zone items |
-| Glasgow City Region | GCR Cabinet | https://onlineservices.glasgow.gov.uk/councillorsandcommittees/ (Northgate, not ModernGov) | GCR Cabinet bodyid 1827; also Glasgow Economic Leadership Board minutes, which appear in the Cabinet papers |
-| Belfast Region | Belfast City Council plus BRCD | https://minutes.belfastcity.gov.uk/ (ModernGov) | City Growth and Regeneration 165; Strategic Policy and Resources 163. Also search for any public Belfast Region City Deal board papers. |
-| Cardiff Capital Region | South East Wales CJC | https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/ (WordPress PDFs) | Corporate Joint Committee and its sub-committees |
+Confirmed on 27–28 November 2026. The live list, with committee IDs, is `watcher/config/tier1.json`. Several IDs in the first version of this brief had expired, and have been replaced.
+
+| Region | Tier | Body | Source | Committees watched | Access |
+|---|---|---|---|---|---|
+| West Midlands | priority | WMCA | governance.wmca.org.uk (ModernGov) | WMCA Board 137; Investment Board 135; Investment Zone Board 305 | Full |
+| Cardiff Capital Region | priority | South East Wales CJC | cardiffcapitalregion.wales (WordPress PDFs) | Corporate Joint Committee and sub-committees | Skipped: whole site returns 403 |
+| Glasgow City Region | priority | GCR Cabinet | onlineservices.glasgow.gov.uk (Northgate) | GCR Cabinet bodyid 1827 (includes Glasgow Economic Leadership Board minutes) | Full |
+| Belfast Region | priority | Belfast City Council | minutes.belfastcity.gov.uk (ModernGov) | City Growth and Regeneration 165; Strategic Policy and Resources 163; Council 164 | Full (slow server) |
+| South Yorkshire | priority | SYMCA | governance.southyorkshire-ca.gov.uk (ModernGov) | MCA Board 137; Business Advisory Board 231; Mayor's Economic Advisory Council 232; Enhanced Partnership Board 225 | Full |
+| East Midlands | priority | EMCCA | democracy.eastmidlands-cca.gov.uk (ModernGov) | Board 137; Innovation Advisory Board 161; Investment Committee 142; Business Advisory Board 143; Transport and Digital Connectivity 139; Housing and Land 167 | Full |
+| York and North Yorkshire | priority | YNYCA | yorknorthyorks-ca.moderngov.co.uk (ModernGov) | Cabinet 138; Business Board 142; Transport Advisory Board 168 | Titles only: PDFs return 403 |
+| Milton Keynes | priority | Milton Keynes City Council | milton-keynes.moderngov.co.uk (ModernGov) | Cabinet 139; Council 138; Delegated Decisions 154; Environment & Place Scrutiny 585 | Titles and decisions: PDFs return 403 |
+| North East | watching | North East MSA | northeast-ca.moderngov.co.uk (ModernGov) | Cabinet 137; Overview and Scrutiny 143; Audit and Standards 152 | Titles and decisions: PDFs return 403 |
+| West Yorkshire | watching | WYCA | westyorkshire.moderngov.co.uk (ModernGov) | Combined Authority Board 133; Investment Board 270; Business Board 150; Scrutiny 247; Mass Transit SDF Joint Committee 263; Weaver Network Board 271 | Titles only: PDFs return 403 |
+| Greater Manchester | watching | GMCA | democracy.greatermanchester-ca.gov.uk (ModernGov) | GMCA 136; Bee Network Committee 442; Investment Sub-Committee 477; Housing First, Planning and Infrastructure Commission 255; Resources 210; Overview & Scrutiny 424 | Full |
+| Tees Valley | watching | TVCA | democracy.teesvalley-ca.gov.uk (WordPress PDFs) | Cabinet; Business Board; Freeport Board; Transport Committee; Overview and Scrutiny; Audit and Governance; South Tees Development Corporation. Treat all Teesworks and STDC items as high priority while the Best Value Inspection runs. | Full |
+| Liverpool City Region | watching | LCRCA | liverpoolcityregion-ca.moderngov.co.uk (ModernGov) | Combined Authority 364; Transport Committee 362; Innovation Zone Programme Management Board 453; Overview and Scrutiny 365 | Titles only: PDFs return 403 |
 
 Check every committee ID on first run, because some lists contain test or duplicate committees.
 
 ### Tier 2: local councils (agenda scan)
 
-These are the 71 councils inside the ten regions, plus Derbyshire County Council and Nottinghamshire County Council: 73 in all. Take the list from `regions.json` → `lads`.
+These are the councils inside the 13 regions, plus Derbyshire County Council and Nottinghamshire County Council: 89 in all. Milton Keynes is left out, because it is already a tier 1 body. Take the list from `regions.json` → `lads`; the systems are recorded in `watcher/config/tier2_sources.tsv`.
 
 - Read only **agenda item titles** for a short list of committees per council:
   - full council;
@@ -168,7 +180,7 @@ Keep the rules in `config/themes.yaml`, not in code, so I can edit them. Each ru
 
 1. **Subject line:** "Regional intelligence: week to 23 November – 7 decisions, 2 at risk". The numbers update each week.
 2. **The five that matter.** Each gets one line of what happened, one line of why it matters, and a link.
-3. **By region.** A short section for each region with activity: decisions, new reports and upcoming meetings to watch, in that order.
+3. **By region.** A short section for each region with activity: decisions, new reports and upcoming meetings to watch, in that order. Priority regions first, then a "Regions we're watching" heading.
 4. **Tracked schemes that moved.** Stage changes and new money, matched to IDs in `schemes.json`.
 5. **New schemes spotted.** Possible additions to the map.
 6. **Language this week.** Rising terms and phrases, with counts.
@@ -238,9 +250,9 @@ Stop for review at the end of each phase.
 1. **Sources and coverage.**
    - Adapters for ModernGov, Northgate and WordPress PDF sites.
    - Tier 1 committee IDs confirmed.
-   - Tier 2 systems identified for all 73 councils.
+   - Tier 2 systems identified for all tier 2 councils (73 at the time; 89 after the regions update).
    - `reports/coverage.md`.
-   - **Acceptance:** all ten tier 1 bodies return their last three meetings with document links; at least 80% of tier 2 councils covered, and the rest listed.
+   - **Acceptance:** all tier 1 bodies (ten at the time; 13 now) return their last three meetings with document links; at least 80% of tier 2 councils covered, and the rest listed.
 2. **Change detection and text extraction.**
    - Database, hashing, PDF text with page numbers, the WMCA bot check handled.
    - **Acceptance:** a second run the same day fetches nothing new; extracted text is spot-checked against 5 PDFs.

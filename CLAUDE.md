@@ -4,7 +4,7 @@ This file is the brief for Claude Code. Read all of it before writing code. Work
 
 ## 1. Purpose
 
-An interactive map for Connected Places Catapult's Local Growth team. It shows our ten priority regions, the schemes in each one and what we know about them. It answers questions like:
+An interactive map for Connected Places Catapult's Local Growth team. It shows our 13 regions (8 priority regions and 5 regions we're watching), the schemes in each one and what we know about them. It answers questions like:
 
 - what's happening in this region, and where?
 - which schemes involve innovation, growth or commercialisation?
@@ -15,7 +15,11 @@ Primary user: me (Director of Local Growth). Secondary: my team, in briefings an
 
 ## 2. What's in this repo already
 
-- `data/regions.json`: 10 priority regions. Each one has its member local authority districts (ONS names), the type of body, sources for governance papers, and notes on what to watch.
+- `data/regions.json`: 13 regions. Each one has a `tier`:
+  - **priority (8):** West Midlands, Cardiff Capital Region, Glasgow City Region, Belfast Region City Deal, South Yorkshire, East Midlands, York and North Yorkshire, Milton Keynes;
+  - **watching (5):** North East, West Yorkshire, Greater Manchester, Tees Valley, Liverpool City Region.
+
+  Each region also has its member local authority districts (ONS names), the type of body, sources for governance papers, and notes on what to watch.
 - `data/schemes.json`: 89 schemes, compiled 14 November 2026. Each one has a type, themes, value, stage, status, unknowns, approximate coordinates, sources and a confidence level. The vocabularies are listed in `_meta.vocab`.
 
 **These two files are the source of truth.** The app reads them. Never hard-code scheme content in components.
@@ -93,8 +97,9 @@ GOV.UK-influenced: plain, high contrast, sentence case, British English, no jarg
 
 ### 7.2 Map
 
-- **Starting view:** fit all ten regions. These run from Glasgow and Belfast to Cardiff and the Tees, so make sure the starting view includes all of them on a 1366×768 screen.
-- **Priority regions:** filled with a light tint and a strong outline. Each region gets its own colour from a colour-blind-safe palette of ten. Everywhere else stays plain basemap; don't shade it.
+- **Starting view:** fit all 13 regions. These run from Glasgow and Belfast to Cardiff, Milton Keynes and the Tees, so make sure the starting view includes all of them on a 1366×768 screen.
+- **Priority regions:** filled with a light tint and a strong outline. Each of the eight gets its own colour from a colour-blind-safe palette of eight.
+- **Regions we're watching:** a lighter, neutral tint and a dashed outline, so they read as secondary. The legend and region panel say "Watching". Everywhere else stays plain basemap; don't shade it.
 - Region labels at low zoom.
 - **Hover a region:** highlight it. **Click a region:** zoom to it and open the region panel.
 - **Scheme markers:** coloured by `type` (keep this to about seven distinguishable colours), with the shape or icon showing `stage` where possible. `at_risk` must stand out (red ring).
@@ -151,7 +156,7 @@ The map needs to stay current without me hand-editing JSON.
 
 1. **Manual add or edit:** run `npm run validate` before every commit. It runs the zod checks on all records, checks for unique IDs, checks that every region exists and that every scheme has at least one source, and warns when `status_date` is more than 6 months old.
 2. **Proposed updates folder:** `updates/YYYY-MM-DD-<region>.json` holds proposed changes (new schemes, or patches with `id`, `changes`, `source`, `evidence`). `npm run apply-updates` shows a diff and asks before merging. On merge it appends to `history` and sets `last_checked`.
-3. **Weekly agent (later phase):** a separate scheduled agent reads council and combined authority papers through the browser and writes files into `updates/`. It never writes directly to `schemes.json`. `regions.json` → `governance_sources` already records the quirks of each site:
+3. **Weekly agent (later phase):** a separate scheduled agent reads council and combined authority papers and writes files into `updates/`. This is now the council papers watcher, built from `WATCHER.md` in `watcher/`; it uses plain scripts rather than the browser. It never writes directly to `schemes.json`. `regions.json` → `governance_sources` already records the quirks of each site:
    - ModernGov pages: minutes are sometimes HTML, sometimes PDF;
    - WMCA: a bot check that clears in a few seconds;
    - Glasgow: Northgate system, documents through `viewSelectedDocument.asp`;
@@ -173,6 +178,7 @@ The map needs to stay current without me hand-editing JSON.
 - **West Midlands:** list of the eleven red-rated Investment Programme schemes; Metro extension to the Sports Quarter; Central Heart.
 - **Belfast:** the rest of the 20+ City Deal projects (tourism, infrastructure, digital).
 - **Cardiff Capital Region:** Investment Zone sites once published.
+- **Milton Keynes, Greater Manchester, Liverpool City Region:** added on 28 November 2026 with no schemes yet. Start with their headline schemes, such as the Greater Manchester and Liverpool City Region Investment Zones.
 - **All regions:** Investment Zone and freeport tax site polygons. GOV.UK publishes tax site maps; add them as a `zones.geojson` layer with links to their parent scheme.
 
 ## 10. Phases
@@ -183,7 +189,7 @@ Stop for review at the end of each phase. Tell me what you built, what you assum
    - Vite app, MapLibre map, regions.geojson built and drawn with outlines and labels;
    - validation script;
    - deployed preview.
-   - **Acceptance:** all ten regions visible and correct; Belfast shows six councils, Cardiff ten, Glasgow eight.
+   - **Acceptance:** all 13 regions visible and correct, and priority and watching regions clearly distinguished. Belfast shows six councils, Cardiff ten, Glasgow eight, Greater Manchester ten, Liverpool City Region six.
 2. **Schemes on the map:**
    - markers, clustering, scheme card and region panel;
    - region-wide items in the panel;
