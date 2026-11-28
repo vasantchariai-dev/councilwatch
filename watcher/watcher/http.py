@@ -88,7 +88,7 @@ class Robots:
 
 class Fetcher:
     def __init__(self, user_agent: str, cache_dir: Path, min_interval: float = 2.0, retries: int = 2,
-                 timeout: float = 30.0):
+                 timeout: float = 120.0):
         self.user_agent = user_agent
         self.agent_token = user_agent.split("/")[0]
         self.cache_dir = Path(cache_dir)

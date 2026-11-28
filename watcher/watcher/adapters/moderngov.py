@@ -72,9 +72,10 @@ class ModernGov:
                 title = html.unescape(d.findtext("title") or "").strip()
                 docs.append(Document(title, self._own_host((d.findtext("url") or "").strip()), guess_kind(title),
                                      _true(d, "isrestricted")))
+            decision = re.sub(r"<[^>]+>|\s+", " ", html.unescape(it.findtext("decisionnonemptyhtmlbody") or "")).strip()
             meeting.items.append(Item((it.findtext("fulldisplaynumberformat") or "").strip(),
                                       html.unescape(it.findtext("agendaitemtitle") or "").strip(),
-                                      _true(it, "isrestricted"), docs))
+                                      _true(it, "isrestricted"), docs, decision))
         # Meeting-level packs aren't in the web service; take them from the public page.
         meeting.documents = self._meeting_page_docs(meeting)
         return meeting
@@ -103,10 +104,18 @@ class ModernGov:
         except (FetchError, Blocked) as e:
             meeting.status = (meeting.status + "; " if meeting.status else "") + f"meeting page unavailable ({e})"
             return []
-        docs, seen = [], set()
+        have = {d.url for i in meeting.items for d in i.documents}
+        docs, seen = [], set(have)
         for href, label in re.findall(r'<a[^>]+href="([^"]*(?:mgConvert2PDF|Published/|\.pdf)[^"]*)"[^>]*>(.*?)</a>',
                                       page, re.S | re.I):
             url = urljoin(self.base, html.unescape(href))
+            # /documents/s4713/... is the same paper as mgConvert2PDF.aspx?ID=4713, which is less often refused
+            m = re.search(r"/documents/s(\d+)/", url)
+            if m:
+                url = f"{self.base}mgConvert2PDF.aspx?ID={m.group(1)}"
+            # Meeting-level packs (/documents/gNNN/...) repeat the item papers; decisions come from the web service.
+            if "/documents/g" in url and have:
+                continue
             title = re.sub(r"<[^>]+>|\s+", " ", html.unescape(label)).strip()
             low = title.lower()
             if url in seen or not any(k in low for k in ("agenda", "minutes", "decision", "pack", "supplement")):

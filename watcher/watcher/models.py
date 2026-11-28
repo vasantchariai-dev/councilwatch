@@ -27,6 +27,7 @@ class Item:
     title: str
     restricted: bool = False
     documents: List[Document] = field(default_factory=list)
+    decision: str = ""            # decision wording, where the site publishes it per item
 
 
 @dataclass

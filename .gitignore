@@ -15,3 +15,9 @@ __pycache__/
 # Secrets never go in the repo
 .env
 *.local.json
+watcher/data/
+watcher/reports/*.log
+
+# Reference images kept locally, not published
+*.png
+*.jpg
