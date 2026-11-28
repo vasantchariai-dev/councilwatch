@@ -1,7 +1,11 @@
 {
   "_meta": {
-    "description": "Priority regions for the CPC regional intelligence map. One entry per region. Boundary is built by dissolving the listed local authority districts (ONS LAD Dec 2025, names as LAD25NM). For English combined authorities, cross-check against ONS Combined Authorities (Dec 2025) boundaries.",
-    "last_checked": "2026-11-14"
+    "description": "Priority and watching regions for the CPC regional intelligence map. One entry per region. Boundary is built by dissolving the listed local authority districts (ONS LAD Dec 2025, names as LAD25NM). For English combined authorities, cross-check against ONS Combined Authorities (Dec 2025) boundaries.",
+    "last_checked": "2026-11-28",
+    "tiers": {
+      "priority": "Connected Places Catapult priority regions (8).",
+      "watching": "Regions we're watching (5)."
+    }
   },
   "regions": [
     {
@@ -15,7 +19,8 @@
       "governance_sources": [
         {"label": "Meetings (ModernGov)", "url": "https://governance.southyorkshire-ca.gov.uk/", "notes": "Minutes published as HTML on the agenda page. Main board committee ID 137."}
       ],
-      "watch_notes": "Transport for City Regions £1.455bn programme heading to government. Airport freehold acquisition financials exempt."
+      "watch_notes": "Transport for City Regions £1.455bn programme heading to government. Airport freehold acquisition financials exempt.",
+      "tier": "priority"
     },
     {
       "id": "wm",
@@ -28,7 +33,8 @@
       "governance_sources": [
         {"label": "Meetings (ModernGov)", "url": "https://governance.wmca.org.uk/", "notes": "Papers are PDFs behind an Azure bot check that clears after a few seconds. WMCA Board ID 137, Investment Board ID 135."}
       ],
-      "watch_notes": "Medium-term plan shows c.£70m a year transport funding gap to 2030/31. Metro governance review under way."
+      "watch_notes": "Medium-term plan shows c.£70m a year transport funding gap to 2030/31. Metro governance review under way.",
+      "tier": "priority"
     },
     {
       "id": "em",
@@ -41,7 +47,8 @@
       "governance_sources": [
         {"label": "Meetings (ModernGov)", "url": "https://democracy.eastmidlands-cca.gov.uk/", "notes": "Minutes published as HTML. Board ID 137. Also Innovation Advisory Board ID 161, Investment Committee ID 142."}
       ],
-      "watch_notes": "Actively seeking devolution of innovation funding. Accountable body for East Midlands Freeport and Investment Zone."
+      "watch_notes": "Actively seeking devolution of innovation funding. Accountable body for East Midlands Freeport and Investment Zone.",
+      "tier": "priority"
     },
     {
       "id": "wy",
@@ -54,7 +61,8 @@
       "governance_sources": [
         {"label": "Meetings (ModernGov)", "url": "https://westyorkshire.moderngov.co.uk/", "notes": "Not yet tested by the agent."}
       ],
-      "watch_notes": "Mass Transit timeline and business case. Bus franchising phases April 2027 to October 2028."
+      "watch_notes": "Mass Transit timeline and business case. Bus franchising phases April 2027 to October 2028.",
+      "tier": "watching"
     },
     {
       "id": "yny",
@@ -67,7 +75,8 @@
       "governance_sources": [
         {"label": "Combined Authority website", "url": "https://yorknorthyorks-ca.gov.uk/", "notes": "Committee papers also mirrored on City of York and North Yorkshire Council democracy sites. Not yet tested by the agent."}
       ],
-      "watch_notes": "Three Mayoral Development Zones (York Central, Scarborough, Selby). Bioeconomy partnership with Tees Valley."
+      "watch_notes": "Three Mayoral Development Zones (York Central, Scarborough, Selby). Bioeconomy partnership with Tees Valley.",
+      "tier": "priority"
     },
     {
       "id": "tv",
@@ -80,7 +89,8 @@
       "governance_sources": [
         {"label": "Democracy pages (WordPress PDFs)", "url": "https://democracy.teesvalley-ca.gov.uk/", "notes": "Cabinet papers and decision records are PDFs. Not ModernGov. Not yet tested by the agent."}
       ],
-      "watch_notes": "Best Value Inspection announced 15 October 2026, report to ministers by March 2027. Treat all Teesworks finance items as high-scrutiny."
+      "watch_notes": "Best Value Inspection announced 15 October 2026, report to ministers by March 2027. Treat all Teesworks finance items as high-scrutiny.",
+      "tier": "watching"
     },
     {
       "id": "ne",
@@ -93,7 +103,8 @@
       "governance_sources": [
         {"label": "Combined Authority downloads", "url": "https://www.northeast-ca.gov.uk/", "notes": "Delegated decision reports published as PDFs under /downloads/. Cabinet packs also hosted by member councils. Not yet tested by the agent."}
       ],
-      "watch_notes": "Mayoral Development Zones model (Newcastle-Gateshead, Riverside Sunderland). Crown Works Studios subsidy referred to CMA."
+      "watch_notes": "Mayoral Development Zones model (Newcastle-Gateshead, Riverside Sunderland). Crown Works Studios subsidy referred to CMA.",
+      "tier": "watching"
     },
     {
       "id": "gcr",
@@ -106,7 +117,8 @@
       "governance_sources": [
         {"label": "Glasgow City Council committee system (Northgate)", "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/latestMeetings.asp", "notes": "Not ModernGov. GCR Cabinet bodyid=1827. Documents via submissiondocuments.asp then viewSelectedDocument.asp?c=<code> (PDF)."}
       ],
-      "watch_notes": "Draft Regional Empowerment Framework out to consultation, final March 2027. No mayor proposed."
+      "watch_notes": "Draft Regional Empowerment Framework out to consultation, final March 2027. No mayor proposed.",
+      "tier": "priority"
     },
     {
       "id": "bel",
@@ -119,7 +131,8 @@
       "governance_sources": [
         {"label": "Belfast City Council (ModernGov)", "url": "https://minutes.belfastcity.gov.uk/", "notes": "City Growth and Regeneration Committee ID 165; Strategic Policy and Resources ID 163. The ModGov connector fails to parse meeting lists here; use the browser."}
       ],
-      "watch_notes": "Northern Ireland repeatedly left out of GB funding streams; council chasing NIO and DoF for clarity."
+      "watch_notes": "Northern Ireland repeatedly left out of GB funding streams; council chasing NIO and DoF for clarity.",
+      "tier": "priority"
     },
     {
       "id": "ccr",
@@ -132,7 +145,50 @@
       "governance_sources": [
         {"label": "CJC governance papers (WordPress PDFs)", "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/", "notes": "Papers listed per meeting with PDF links under /wp-content/uploads/YYYY/MM/. Pre-2020 regional cabinet papers are on Cardiff Council ModernGov."}
       ],
-      "watch_notes": "Older City Deal investments maturing and being repaid; focus moving to Investment Zone (compound semiconductors)."
+      "watch_notes": "Older City Deal investments maturing and being repaid; focus moving to Investment Zone (compound semiconductors).",
+      "tier": "priority"
+    },
+    {
+      "id": "mk",
+      "name": "Milton Keynes",
+      "body": "Milton Keynes City Council",
+      "type": "Unitary authority",
+      "nation": "England",
+      "boundary_rule": "Single unitary council area",
+      "lads": ["Milton Keynes"],
+      "governance_sources": [
+        {"label": "Meetings (ModernGov, hosted)", "url": "https://milton-keynes.moderngov.co.uk/", "notes": "Cabinet 139, Council 138, Delegated Decisions 154, Environment & Place Scrutiny 585. Web service works and publishes decision wording; PDFs return 403 to the watcher (2026-11-28)."}
+      ],
+      "watch_notes": "",
+      "tier": "priority"
+    },
+    {
+      "id": "gm",
+      "name": "Greater Manchester",
+      "body": "Greater Manchester Combined Authority (GMCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": ["Bolton", "Bury", "Manchester", "Oldham", "Rochdale", "Salford", "Stockport", "Tameside", "Trafford", "Wigan"],
+      "governance_sources": [
+        {"label": "Meetings (ModernGov)", "url": "https://democracy.greatermanchester-ca.gov.uk/", "notes": "GMCA 136, Bee Network Committee 442, Overview & Scrutiny 424, Investment Sub-Committee 477, Housing First, Planning and Infrastructure Commission 255, Resources Committee 210. Web service and PDFs work (2026-11-28)."}
+      ],
+      "watch_notes": "",
+      "tier": "watching"
+    },
+    {
+      "id": "lcr",
+      "name": "Liverpool City Region",
+      "body": "Liverpool City Region Combined Authority (LCRCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area (constituent members)",
+      "lads": ["Halton", "Knowsley", "Liverpool", "Sefton", "St. Helens", "Wirral"],
+      "governance_sources": [
+        {"label": "Meetings (ModernGov, hosted)", "url": "https://liverpoolcityregion-ca.moderngov.co.uk/", "notes": "Combined Authority 364, Transport Committee 362, Innovation Zone Programme Management Board 453, Overview and Scrutiny 365. Many cabinet boards listed but none met in the last year. PDFs return 403 to the watcher (2026-11-28)."}
+      ],
+      "watch_notes": "",
+      "tier": "watching"
     }
   ]
 }

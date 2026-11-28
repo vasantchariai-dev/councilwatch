@@ -1,4 +1,4 @@
-# Tier 2 council systems, discovered 2026-11-27. Columns: region, council, system, host, adapter, status, notes
+# Tier 2 council systems, discovered 2026-11-27 (gm, lcr added 2026-11-28). Columns: region, council, system, host, adapter, status, notes
 bel	Antrim and Newtownabbey	bespoke	antrimandnewtownabbey.gov.uk/council/committees-meetings/	bespoke	needs adapter	
 bel	Ards and North Down	bespoke	www.ardsandnorthdown.gov.uk/council/Committee-and-Council-Meetings	bespoke	needs adapter	
 bel	Belfast	moderngov	minutes.belfastcity.gov.uk	moderngov	covered	48 committees via web service
@@ -42,6 +42,22 @@ gcr	North Lanarkshire	cmis	northlanarkshire.cmis.uk.com	cmis	skipped: robots.txt
 gcr	Renfrewshire	cmis	renfrewshire.cmis.uk.com	cmis	skipped: robots.txt restricts	robots.txt: Disallow: / for all user agents (standard CMIS setting); skipped for now (access request drafted, not sent)
 gcr	South Lanarkshire	?		-	not identified	
 gcr	West Dunbartonshire	cmis	wdccmis.west-dunbarton.gov.uk/cmis5	cmis	skipped: robots.txt restricts	robots.txt: Disallow: / for all user agents (standard CMIS setting); skipped for now (access request drafted, not sent)
+gm	Bolton	moderngov	bolton.moderngov.co.uk	moderngov	covered	167 committees via web service
+gm	Bury	moderngov	councildecisions.bury.gov.uk	moderngov	covered	56 committees via web service
+gm	Manchester	moderngov	democracy.manchester.gov.uk	moderngov	covered	101 committees via web service
+gm	Oldham	moderngov	committees.oldham.gov.uk	moderngov	covered	144 committees via web service
+gm	Rochdale	moderngov	democracy.rochdale.gov.uk	moderngov	covered	235 committees via web service
+gm	Salford	moderngov	salford.moderngov.co.uk	moderngov	covered	68 committees via web service
+gm	Stockport	moderngov	democracy.stockport.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt: Disallow: /; skipped for now
+gm	Tameside	moderngov	tameside.moderngov.co.uk	moderngov	covered	422 committees via web service
+gm	Trafford	moderngov	democratic.trafford.gov.uk	moderngov	covered	30 committees via web service
+gm	Wigan	moderngov	democracy.wigan.gov.uk	moderngov	covered	205 committees via web service
+lcr	Halton	moderngov	moderngov.halton.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt: Disallow: /; skipped for now
+lcr	Knowsley	?		-	not identified	democracy.knowsley.gov.uk does not exist; knowsley.moderngov.co.uk gave no committees
+lcr	Liverpool	moderngov	councillors.liverpool.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt: Disallow: /; skipped for now
+lcr	Sefton	moderngov	modgov.sefton.gov.uk	moderngov	skipped: blocked	HTTP 403 on web service; skipped for now
+lcr	St. Helens	moderngov	sthelens.moderngov.co.uk	moderngov	covered	69 committees via web service
+lcr	Wirral	moderngov	democracy.wirral.gov.uk	moderngov	covered	217 committees via web service
 ne	County Durham	moderngov	durham.moderngov.co.uk	moderngov	covered	443 committees via web service
 ne	Gateshead	moderngov	democracy.gateshead.gov.uk	moderngov	covered	94 committees via web service
 ne	Newcastle upon Tyne	moderngov	democracy.newcastle.gov.uk	moderngov	covered	235 committees via web service

@@ -1,25 +1,6 @@
 {
-  "_note": "Tier 1 sources. Committee IDs confirmed against each site on 2026-11-27. 'retired' lists IDs from WATCHER.md that are now expired or archived; kept for the record, not watched.",
+  "_note": "Tier 1 sources. Committee IDs confirmed against each site on 2026-11-27. 'retired' lists IDs from WATCHER.md that are now expired or archived; kept for the record, not watched. 'tier' is priority or watching, from CPC's regions map (2026-11-28).",
   "bodies": [
-    {
-      "region": "sy",
-      "body": "SYMCA",
-      "adapter": "moderngov",
-      "base": "https://governance.southyorkshire-ca.gov.uk",
-      "committees": {
-        "137": "MCA Board",
-        "231": "Business Advisory Board",
-        "232": "Mayor's Economic Advisory Council",
-        "225": "Enhanced Partnership Board (bus)"
-      },
-      "retired": {
-        "199": "MCA - Business Recovery and Growth Board (expired)",
-        "200": "MCA - Transport and the Environment Board (expired)"
-      },
-      "documents_status": "ok",
-      "documents_note": "Item PDFs (mgConvert2PDF) fine; agenda frontsheet packs under /documents/ return 403, not needed.",
-      "mode": "full"
-    },
     {
       "region": "wm",
       "body": "WMCA",
@@ -38,7 +19,70 @@
       },
       "documents_status": "ok",
       "documents_note": "Item PDFs fine; agenda frontsheet packs return 403, not needed. No bot check met on these routes.",
-      "mode": "full"
+      "mode": "full",
+      "tier": "priority"
+    },
+    {
+      "region": "ccr",
+      "body": "South East Wales CJC",
+      "adapter": "wordpress",
+      "status": "needs_manual",
+      "status_note": "HTTP 403 on every page of www.cardiffcapitalregion.wales, including the home page (2026-11-27).",
+      "committees": {
+        "cjc": {
+          "title": "Corporate Joint Committee and sub-committees",
+          "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/"
+        }
+      },
+      "mode": "skip",
+      "mode_note": "Whole site refuses the watcher. Skipped for now; access request drafted in outreach/, not sent.",
+      "tier": "priority"
+    },
+    {
+      "region": "gcr",
+      "body": "Glasgow City Region Cabinet",
+      "adapter": "northgate",
+      "base": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees",
+      "committees": {
+        "1827": "Glasgow City Region Cabinet"
+      },
+      "documents_status": "ok",
+      "mode": "full",
+      "tier": "priority"
+    },
+    {
+      "region": "bel",
+      "body": "Belfast City Council",
+      "adapter": "moderngov",
+      "base": "https://minutes.belfastcity.gov.uk",
+      "committees": {
+        "165": "City Growth and Regeneration Committee",
+        "163": "Strategic Policy and Resources Committee",
+        "164": "Council"
+      },
+      "documents_status": "ok",
+      "mode": "full",
+      "tier": "priority"
+    },
+    {
+      "region": "sy",
+      "body": "SYMCA",
+      "adapter": "moderngov",
+      "base": "https://governance.southyorkshire-ca.gov.uk",
+      "committees": {
+        "137": "MCA Board",
+        "231": "Business Advisory Board",
+        "232": "Mayor's Economic Advisory Council",
+        "225": "Enhanced Partnership Board (bus)"
+      },
+      "retired": {
+        "199": "MCA - Business Recovery and Growth Board (expired)",
+        "200": "MCA - Transport and the Environment Board (expired)"
+      },
+      "documents_status": "ok",
+      "documents_note": "Item PDFs (mgConvert2PDF) fine; agenda frontsheet packs under /documents/ return 403, not needed.",
+      "mode": "full",
+      "tier": "priority"
     },
     {
       "region": "em",
@@ -55,7 +99,60 @@
       },
       "documents_status": "ok",
       "documents_note": "Item PDFs fine; agenda frontsheet packs return 403, not needed.",
-      "mode": "full"
+      "mode": "full",
+      "tier": "priority"
+    },
+    {
+      "region": "yny",
+      "body": "YNYCA",
+      "adapter": "moderngov",
+      "base": "https://yorknorthyorks-ca.moderngov.co.uk",
+      "committees": {
+        "138": "Cabinet",
+        "142": "Business Board",
+        "168": "Transport Advisory Board"
+      },
+      "documents_status": "blocked",
+      "documents_note": "Meetings and document lists come through the web service, but every PDF on yorknorthyorks-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
+      "mode": "titles_only",
+      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
+      "tier": "priority"
+    },
+    {
+      "region": "mk",
+      "body": "Milton Keynes City Council",
+      "adapter": "moderngov",
+      "base": "https://milton-keynes.moderngov.co.uk",
+      "committees": {
+        "139": "Cabinet",
+        "138": "Council",
+        "154": "Delegated Decisions",
+        "585": "Environment & Place Scrutiny Committee"
+      },
+      "documents_status": "blocked",
+      "documents_note": "Web service works and gives decision wording; every PDF on milton-keynes.moderngov.co.uk returns HTTP 403 (2026-11-28).",
+      "mode": "titles_only",
+      "mode_note": "PDFs refused (403). Watch meeting dates, item titles and decision wording only.",
+      "tier": "priority"
+    },
+    {
+      "region": "ne",
+      "body": "North East MSA",
+      "adapter": "moderngov",
+      "base": "https://northeast-ca.moderngov.co.uk",
+      "committees": {
+        "137": "Cabinet",
+        "143": "Overview and Scrutiny Committee",
+        "152": "Audit and Standards Committee"
+      },
+      "extra_pages": [
+        "https://www.northeast-ca.gov.uk/governance/delegated-decisions"
+      ],
+      "documents_status": "blocked",
+      "documents_note": "Meetings and document lists come through the web service, but every PDF on northeast-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
+      "mode": "titles_only",
+      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
+      "tier": "watching"
     },
     {
       "region": "wy",
@@ -79,22 +176,25 @@
       "documents_status": "blocked",
       "documents_note": "Meetings and document lists come through the web service, but every PDF on westyorkshire.moderngov.co.uk returns HTTP 403 (2026-11-27).",
       "mode": "titles_only",
-      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent."
+      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
+      "tier": "watching"
     },
     {
-      "region": "yny",
-      "body": "YNYCA",
+      "region": "gm",
+      "body": "GMCA",
       "adapter": "moderngov",
-      "base": "https://yorknorthyorks-ca.moderngov.co.uk",
+      "base": "https://democracy.greatermanchester-ca.gov.uk",
       "committees": {
-        "138": "Cabinet",
-        "142": "Business Board",
-        "168": "Transport Advisory Board"
+        "136": "Greater Manchester Combined Authority",
+        "442": "Bee Network Committee",
+        "477": "GMCA Investment Sub-Committee",
+        "255": "Housing First, Planning and Infrastructure Commission",
+        "210": "Resources Committee",
+        "424": "Overview & Scrutiny Committee"
       },
-      "documents_status": "blocked",
-      "documents_note": "Meetings and document lists come through the web service, but every PDF on yorknorthyorks-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
-      "mode": "titles_only",
-      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent."
+      "documents_status": "ok",
+      "mode": "full",
+      "tier": "watching"
     },
     {
       "region": "tv",
@@ -132,64 +232,25 @@
         }
       },
       "documents_status": "ok",
-      "mode": "full"
+      "mode": "full",
+      "tier": "watching"
     },
     {
-      "region": "ne",
-      "body": "North East MSA",
+      "region": "lcr",
+      "body": "LCRCA",
       "adapter": "moderngov",
-      "base": "https://northeast-ca.moderngov.co.uk",
+      "base": "https://liverpoolcityregion-ca.moderngov.co.uk",
       "committees": {
-        "137": "Cabinet",
-        "143": "Overview and Scrutiny Committee",
-        "152": "Audit and Standards Committee"
+        "364": "Liverpool City Region Combined Authority",
+        "362": "Transport Committee",
+        "453": "Innovation Zone Programme Management Board",
+        "365": "Overview and Scrutiny Committee"
       },
-      "extra_pages": [
-        "https://www.northeast-ca.gov.uk/governance/delegated-decisions"
-      ],
       "documents_status": "blocked",
-      "documents_note": "Meetings and document lists come through the web service, but every PDF on northeast-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
+      "documents_note": "Every PDF on liverpoolcityregion-ca.moderngov.co.uk returns HTTP 403 (2026-11-28). Most cabinet boards listed have not met in the last year.",
       "mode": "titles_only",
-      "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent."
-    },
-    {
-      "region": "gcr",
-      "body": "Glasgow City Region Cabinet",
-      "adapter": "northgate",
-      "base": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees",
-      "committees": {
-        "1827": "Glasgow City Region Cabinet"
-      },
-      "documents_status": "ok",
-      "mode": "full"
-    },
-    {
-      "region": "bel",
-      "body": "Belfast City Council",
-      "adapter": "moderngov",
-      "base": "https://minutes.belfastcity.gov.uk",
-      "committees": {
-        "165": "City Growth and Regeneration Committee",
-        "163": "Strategic Policy and Resources Committee",
-        "164": "Council"
-      },
-      "documents_status": "ok",
-      "mode": "full"
-    },
-    {
-      "region": "ccr",
-      "body": "South East Wales CJC",
-      "adapter": "wordpress",
-      "status": "needs_manual",
-      "status_note": "HTTP 403 on every page of www.cardiffcapitalregion.wales, including the home page (2026-11-27).",
-      "committees": {
-        "cjc": {
-          "title": "Corporate Joint Committee and sub-committees",
-          "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/"
-        }
-      },
-      "mode": "skip",
-      "mode_note": "Whole site refuses the watcher. Skipped for now; access request drafted in outreach/, not sent."
+      "mode_note": "PDFs refused (403). Watch meeting dates and item titles only.",
+      "tier": "watching"
     }
   ]
 }
