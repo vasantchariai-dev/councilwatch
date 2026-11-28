@@ -82,8 +82,10 @@ def now() -> str:
 
 
 def connect(path: Path) -> sqlite3.Connection:
-    conn = sqlite3.connect(str(path))
+    conn = sqlite3.connect(str(path), timeout=60)
     conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")      # lets one job read while another writes
+    conn.execute("PRAGMA busy_timeout=60000")
     conn.executescript(SCHEMA)
     cols = {r[1] for r in conn.execute("PRAGMA table_info(items)")}
     if "decision" not in cols:   # databases made before decisions were stored

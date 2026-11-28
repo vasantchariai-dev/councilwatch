@@ -20,12 +20,14 @@ def _tool(name: str) -> Optional[str]:
     return str(candidate) if candidate.exists() else None
 
 
-def pdf_pages(pdf: Path) -> List[str]:
-    """Return the text of each page. pdftotext separates pages with a form feed."""
+def pdf_pages(pdf: Path, layout: bool = True) -> List[str]:
+    """Return the text of each page. pdftotext separates pages with a form feed.
+    layout=True keeps columns side by side (good for tables of figures); layout=False follows each
+    column down in reading order (good for multi-column text and for quotes)."""
     exe = _tool("pdftotext")
     if not exe:
         raise RuntimeError("pdftotext not found: install poppler with Homebrew")
-    out = subprocess.run([exe, "-layout", "-enc", "UTF-8", str(pdf), "-"],
+    out = subprocess.run([exe] + (["-layout"] if layout else []) + ["-enc", "UTF-8", str(pdf), "-"],
                          capture_output=True, timeout=300)
     if out.returncode != 0:
         raise RuntimeError(f"pdftotext failed: {out.stderr.decode(errors='replace')[:200]}")
@@ -63,14 +65,17 @@ def extract(body: bytes, out_path: Path, allow_ocr: bool) -> Tuple[str, int]:
     with tempfile.TemporaryDirectory() as d:
         pdf = Path(d) / "doc.pdf"
         pdf.write_bytes(body)
-        pages = pdf_pages(pdf)
+        source = pdf
+        pages = pdf_pages(source)
         status = "text"
         if not has_text(pages):
             if allow_ocr:
-                pages = pdf_pages(ocr(pdf))
+                source = ocr(pdf)
+                pages = pdf_pages(source)
                 status = "ocr" if has_text(pages) else "no_text"
             else:
                 status = "no_text"
+        flow = pdf_pages(source, layout=False)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps({"pages": pages}, ensure_ascii=False))
+    out_path.write_text(json.dumps({"pages": pages, "flow": flow}, ensure_ascii=False))
     return status, len(pages)

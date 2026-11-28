@@ -7,10 +7,10 @@ bel	Mid and East Antrim	?	www.midandeastantrim.gov.uk	-	skipped: blocked	bot che
 bel	Newry, Mourne and Down	bespoke	www.newrymournedown.org/council-committee-agenda-and-minutes	bespoke	needs adapter	one page per committee
 ccr	Blaenau Gwent	moderngov	democracy.blaenau-gwent.gov.uk	moderngov	covered	53 committees via web service
 ccr	Bridgend	moderngov	bridgend.moderngov.co.uk	moderngov	covered	92 committees via web service
-ccr	Caerphilly	moderngov	democracy.caerphilly.gov.uk	moderngov	covered	200 committees via web service
+ccr	Caerphilly	moderngov	democracy.caerphilly.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 ccr	Cardiff	moderngov	cardiff.moderngov.co.uk	moderngov	covered	76 committees via web service
-ccr	Merthyr Tydfil	moderngov	democracy.merthyr.gov.uk	moderngov	covered	28 committees via web service
-ccr	Monmouthshire	moderngov	democracy.monmouthshire.gov.uk	moderngov	covered	45 committees via web service
+ccr	Merthyr Tydfil	moderngov	democracy.merthyr.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
+ccr	Monmouthshire	moderngov	democracy.monmouthshire.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 ccr	Newport	moderngov	democracy.newport.gov.uk	moderngov	covered	151 committees via web service
 ccr	Rhondda Cynon Taf	moderngov	rctcbc.moderngov.co.uk	moderngov	covered	76 committees via web service
 ccr	Torfaen	moderngov	torfaen.moderngov.co.uk	moderngov	covered	114 committees via web service
@@ -23,7 +23,7 @@ em	Broxtowe	moderngov	democracy.broxtowe.gov.uk	moderngov	covered	31 committees 
 em	Chesterfield	moderngov	chesterfield.moderngov.co.uk	moderngov	covered	92 committees via web service
 em	Derby	moderngov	democracy.derby.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov pages we tried; check what it allows; skipped for now (access request drafted, not sent)
 em	Derbyshire County Council	moderngov	democracy.derbyshire.gov.uk	moderngov	covered	80 committees via web service
-em	Derbyshire Dales	moderngov	democracy.derbyshiredales.gov.uk	moderngov	covered	46 committees via web service
+em	Derbyshire Dales	moderngov	democracy.derbyshiredales.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 em	Erewash	moderngov	moderngov.erewash.gov.uk	moderngov	covered	39 committees via web service
 em	Gedling	moderngov	democracy.gedling.gov.uk	moderngov	covered	44 committees via web service
 em	High Peak	moderngov	democracy.highpeak.gov.uk	moderngov	covered	46 committees via web service
@@ -32,7 +32,7 @@ em	Newark and Sherwood	moderngov	democracy.newark-sherwooddc.gov.uk	moderngov	co
 em	North East Derbyshire	?	democracy.ne-derbyshire.gov.uk	-	skipped: blocked	HTTP 403; skipped for now (access request drafted, not sent)
 em	Nottingham	moderngov	committee.nottinghamcity.gov.uk	moderngov	covered	205 committees via web service
 em	Nottinghamshire County Council	bespoke (DMS)	www.nottinghamshire.gov.uk/dms	bespoke	needs adapter	
-em	Rushcliffe	moderngov	democracy.rushcliffe.gov.uk	moderngov	covered	46 committees via web service
+em	Rushcliffe	moderngov	democracy.rushcliffe.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 em	South Derbyshire	cmis	south-derbys.cmis.uk.com/south-derbys	cmis	skipped: robots.txt restricts	robots.txt: Disallow: / for all user agents (standard CMIS setting); skipped for now (access request drafted, not sent)
 gcr	East Dunbartonshire	moderngov	eastdunbarton.moderngov.co.uk	moderngov	covered	18 committees via web service
 gcr	East Renfrewshire	?	www.eastrenfrewshire.gov.uk	-	skipped: blocked	HTTP 403; skipped for now (access request drafted, not sent)
@@ -60,7 +60,7 @@ lcr	St. Helens	moderngov	sthelens.moderngov.co.uk	moderngov	covered	69 committee
 lcr	Wirral	moderngov	democracy.wirral.gov.uk	moderngov	covered	217 committees via web service
 ne	County Durham	moderngov	durham.moderngov.co.uk	moderngov	covered	443 committees via web service
 ne	Gateshead	moderngov	democracy.gateshead.gov.uk	moderngov	covered	94 committees via web service
-ne	Newcastle upon Tyne	moderngov	democracy.newcastle.gov.uk	moderngov	covered	235 committees via web service
+ne	Newcastle upon Tyne	moderngov	democracy.newcastle.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 ne	North Tyneside	moderngov	democracy.northtyneside.gov.uk	moderngov	covered	32 committees via web service
 ne	Northumberland	moderngov	northumberland.moderngov.co.uk	moderngov	covered	66 committees via web service
 ne	South Tyneside	?	www.southtyneside.gov.uk	-	skipped: blocked	HTTP 403; skipped for now (access request drafted, not sent)
@@ -71,11 +71,11 @@ sy	Rotherham	moderngov	moderngov.rotherham.gov.uk	moderngov	covered	299 committe
 sy	Sheffield	moderngov	democracy.sheffield.gov.uk	moderngov	covered	97 committees via web service
 tv	Darlington	moderngov	democracy.darlington.gov.uk	moderngov	covered	48 committees via web service
 tv	Hartlepool	bespoke	www.hartlepool.gov.uk/meetings?committee=<n>	bespoke	needs adapter	committee filter pages
-tv	Middlesbrough	moderngov	moderngov.middlesbrough.gov.uk	moderngov	covered	211 committees via web service
+tv	Middlesbrough	moderngov	moderngov.middlesbrough.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 tv	Redcar and Cleveland	moderngov	rcbc.moderngov.co.uk	moderngov	covered	Cabinet 138, Borough Council 161
 tv	Stockton-on-Tees	?	www.stockton.gov.uk	-	skipped: blocked	HTTP 403; skipped for now (access request drafted, not sent)
 wm	Birmingham	cmis	birmingham.cmis.uk.com/birmingham	cmis	skipped: robots.txt restricts	robots.txt: Disallow: / for all user agents (standard CMIS setting); skipped for now (access request drafted, not sent)
-wm	Coventry	moderngov	edemocracy.coventry.gov.uk	moderngov	covered	213 committees via web service
+wm	Coventry	moderngov	edemocracy.coventry.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 wm	Dudley	cmis	cmis.dudley.gov.uk/cmis5	cmis	needs adapter	linked from dudley.gov.uk
 wm	Sandwell	moderngov	sandwell.moderngov.co.uk	moderngov	covered	379 committees via web service
 wm	Solihull	moderngov	democracy.solihull.gov.uk	moderngov	covered (HTML pages)	web service returned no committees; use public pages
@@ -83,7 +83,7 @@ wm	Walsall	cmis	cmispublic.walsall.gov.uk/cmis	cmis	skipped: robots.txt restrict
 wm	Wolverhampton	moderngov	wolverhampton.moderngov.co.uk	moderngov	covered	198 committees via web service
 wy	Bradford	moderngov	bradford.moderngov.co.uk	moderngov	covered	54 committees via web service
 wy	Calderdale	moderngov	calderdale.moderngov.co.uk	moderngov	covered	78 committees via web service
-wy	Kirklees	moderngov	democracy.kirklees.gov.uk	moderngov	covered	224 committees via web service
+wy	Kirklees	moderngov	democracy.kirklees.gov.uk	moderngov	skipped: robots.txt restricts	robots.txt disallows the ModernGov web service (found 2026-11-28); skipped for now
 wy	Leeds	moderngov?	democracy.leeds.gov.uk	-	skipped: blocked	HTTP 403; skipped for now (access request drafted, not sent)
 wy	Wakefield	moderngov	mg.wakefield.gov.uk	moderngov	covered	160 committees via web service
 yny	North Yorkshire	moderngov	edemocracy.northyorks.gov.uk	moderngov	covered	432 committees via web service

@@ -1,0 +1,122 @@
+# Theme rules for the council papers watcher.
+#
+# You can edit this file. How it works:
+#   - Each theme has a weight (how much a match counts towards "worth reading"),
+#     words to look for (include) and nearby words that cancel a match (exclude).
+#   - Matching ignores capitals, except for short abbreviations written in capitals
+#     (up to 5 letters, like AI, CPC, MDC), which must appear exactly as written.
+#   - Words are matched whole: "rail" doesn't match "trail". Put phrases in quotes.
+#   - An exclude phrase cancels a match it's part of: "police station" cancels "station" there.
+#     For short abbreviations (like CPC), an exclude phrase within a sentence or so
+#     (about 60 characters either side) also cancels it, e.g. "Child Protection Conference".
+#   - Scheme names and aliases from data/schemes.json are added automatically,
+#     and only matched in papers from that scheme's own region.
+
+money_threshold_gbp_m: 5        # reports mentioning at least this much (£ millions) are read in full
+
+themes:
+  innovation:
+    weight: 1.0
+    include:
+      - innovation
+      - "R&D"
+      - "research and development"
+      - Catapult
+      - "Connected Places Catapult"
+      - university
+      - "Innovate UK"
+      - UKRI
+      - "Local Innovation Partnership Fund"
+      - "Local Innovation Partnerships Fund"
+      - LIPF
+      - cluster
+      - "Triple Helix"
+      - "Investment Zone"
+      - "science park"
+      - "digital twin"
+      - AI
+      - "artificial intelligence"
+      - semiconductor
+      - fusion
+      - "life sciences"
+      - "health innovation"
+    exclude:
+      - "cluster of cases"
+      - "university hospital"
+
+  transport:
+    weight: 1.0
+    include:
+      - "mass transit"
+      - tram
+      - Metro
+      - "bus franchising"
+      - "Key Route Network"
+      - "Transport for City Regions"
+      - TCR
+      - CRSTS
+      - rail
+      - station
+      - "active travel"
+      - "local transport plan"
+    exclude:
+      - "police station"
+      - "fire station"
+      - "ambulance station"
+      - "petrol station"
+      - "pumping station"
+      - "Metro Mayor"
+
+  growth:
+    weight: 1.0
+    include:
+      - regeneration
+      - "Mayoral Development Corporation"
+      - MDC
+      - "Mayoral Development Zone"
+      - MDZ
+      - "growth fund"
+      - "integrated settlement"
+      - "business rates retention"
+      - freeport
+      - "tax site"
+      - "housing delivery"
+      - brownfield
+      - "land assembly"
+    exclude: []
+
+  commercialisation:
+    weight: 1.0
+    include:
+      - commercialisation
+      - commercialization
+      - "spin-out"
+      - "spin out"
+      - "scale-up"
+      - "investment fund"
+      - "loan fund"
+      - equity
+      - "pension fund"
+      - "National Wealth Fund"
+      - NWF
+      - "blended finance"
+      - "Good Growth Fund"
+      - "private investment"
+      - "inward investment"
+      - "business case"
+    exclude:
+      - "equity, diversity"
+      - "equality and equity"
+      - "health equity"
+      - "pension fund committee"
+
+  watch_for_us:
+    weight: 3.0
+    include:
+      - "Connected Places Catapult"
+      - CPC
+    exclude:
+      - "Driver CPC"
+      - "Certificate of Professional Competence"
+      - "Child Protection Conference"
+      - "Civil Procedure"

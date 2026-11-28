@@ -28,12 +28,14 @@ class Northgate:
         self.titles = titles or {}   # bodyid -> title (the pages need bodytitle to render)
 
     def list_committees(self) -> List[Committee]:
+        # The list is paged; page 0 and page 1 can both show the first page, so only stop when a page
+        # past the first two adds nothing new.
         out, seen, page = [], set(), 0
-        while page < 20:
+        while page < 25:
             text = self.f.get(f"{self.base}allCommittees.asp?sort=1&page={page}").text()
             found = re.findall(r'bodyid=(\d+)&amp;bodytitle=([^"]+)"', text)
             new = [(i, t) for i, t in found if i not in seen]
-            if not new:
+            if not new and page >= 2:
                 break
             for i, t in new:
                 seen.add(i)

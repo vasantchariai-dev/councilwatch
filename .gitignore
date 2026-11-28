@@ -21,3 +21,6 @@ watcher/reports/*.log
 # Reference images kept locally, not published
 *.png
 *.jpg
+watcher/.venv/
+watcher/watcher.db-wal
+watcher/watcher.db-shm
