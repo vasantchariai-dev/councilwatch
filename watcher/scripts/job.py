@@ -23,7 +23,7 @@ STATE = ROOT / "state"
 
 JOBS = {
     # Each step runs even if the one before failed; the job counts as failed if any step did.
-    "fetch": [["scripts/fetch.py"], ["scripts/scan_tier2.py"]],
+    "fetch": [["scripts/refresh_watch_terms.py", "--scheduled"], ["scripts/fetch.py"], ["scripts/scan_tier2.py"]],
     "read": [["scripts/read.py"], ["scripts/alert.py", "--send"]],
     "digest": [["scripts/map_updates.py"], ["scripts/digest.py", "--send"]],   # updates first, so the digest can say where they are
     "health": [["scripts/health.py"]],

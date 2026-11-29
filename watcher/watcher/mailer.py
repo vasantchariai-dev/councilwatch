@@ -54,7 +54,8 @@ def recipients(list_name: str) -> List[str]:
     return found
 
 
-def send(settings: dict, subject: str, text: str, html: str, to: List[str]) -> List[str]:
+def send(settings: dict, subject: str, text: str, html: str, to: List[str],
+         images: List[Tuple[str, bytes]] = None) -> List[str]:
     """Send one message per recipient (so nobody sees the others' addresses). Returns who it went to."""
     smtp = settings.get("smtp", {})
     sender, password = credentials(smtp.get("keychain_service", "council-watcher-smtp"))
@@ -71,6 +72,9 @@ def send(settings: dict, subject: str, text: str, html: str, to: List[str]) -> L
             msg["Message-ID"] = make_msgid(domain=sender.split("@")[-1])
             msg.set_content(text)
             msg.add_alternative(html, subtype="html")
+            for cid, data in images or []:          # pictures the HTML shows with src="cid:<name>"
+                msg.get_payload()[-1].add_related(data, maintype="image", subtype="png", cid=f"<{cid}>",
+                                                  filename=f"{cid}.png", disposition="inline")
             s.send_message(msg)
             sent.append(addr)
             time.sleep(1)

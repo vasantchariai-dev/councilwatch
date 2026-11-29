@@ -11,6 +11,7 @@
   },
   "digest": {
     "max_per_region": 6,
-    "alert_money_gbp_m": 50
+    "alert_money_gbp_m": 50,
+    "map_url": "https://vasantchariai-dev.github.io/uk-intel-map-v2/"
   }
 }

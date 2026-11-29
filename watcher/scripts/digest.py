@@ -12,12 +12,14 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from watcher import mailer                                  # noqa: E402
+from watcher import mapimage                                # noqa: E402
 from watcher.db import connect, now                          # noqa: E402
 from watcher.digest import Builder, render_html, render_text, week_ending  # noqa: E402
 from watcher.sources import ROOT, load_settings             # noqa: E402
@@ -41,11 +43,20 @@ def main() -> int:
     end = dt.date.fromisoformat(args.week_ending) if args.week_ending else week_ending(today)
 
     d = Builder(conn, settings).build(end, include_sent=args.all)
-    html, text = render_html(d), render_text(d)
     out = ROOT / "digests"
     out.mkdir(exist_ok=True)
     stem = today.isoformat() + ("-test" if args.test else "")
-    (out / f"{stem}.html").write_text(html)
+    tiers = {r["id"]: r.get("tier", "priority") for r in json.loads((ROOT.parent / "data" / "regions.json").read_text())["regions"]}
+    try:
+        png = mapimage.render(d.region_counts, tiers)
+    except Exception as e:                       # noqa: BLE001 - the digest still goes without the picture
+        print(f"  map picture not drawn: {e}")
+        png = None
+    if png:
+        (out / f"{stem}-map.png").write_bytes(png)
+    html = render_html(d, map_src="cid:regionmap" if png else None)
+    text = render_text(d)
+    (out / f"{stem}.html").write_text(render_html(d, map_src=f"{stem}-map.png" if png else None))
     (out / f"{stem}.md").write_text(text)
     print(f"{d.subject}\n  {d.counts}\n  saved digests/{stem}.html and .md")
 
@@ -54,7 +65,7 @@ def main() -> int:
     subject = ("[Test] " if args.test else "") + d.subject
     try:
         to = mailer.recipients("test" if args.test else "digest")
-        sent = mailer.send(settings, subject, text, html, to)
+        sent = mailer.send(settings, subject, text, html, to, images=[("regionmap", png)] if png else None)
     except mailer.MailNotSetUp as e:
         print(f"Not sent: {e}")
         return 2

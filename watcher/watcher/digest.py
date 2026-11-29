@@ -87,6 +87,8 @@ class Digest:
     coverage: List[str] = field(default_factory=list)
     finding_ids: List[str] = field(default_factory=list)       # everything shown, logged when sent
     counts: Dict[str, int] = field(default_factory=dict)
+    region_counts: Dict[str, int] = field(default_factory=dict)  # findings per region, for the map picture
+    map_url: str = ""
 
 
 def week_ending(today: dt.date) -> dt.date:
@@ -227,6 +229,8 @@ class Builder:
                 names.add(n.lower())
                 d.new_schemes.append(f)
 
+        d.region_counts = dict(Counter(f.region for f in found if f.region))
+        d.map_url = self.cfg.get("map_url", "")
         d.coming_up = self.coming_up(week_end)
         d.coverage = self.coverage(d, found)
         n_dec = sum(1 for f in found if f.kind == "decision" and (_date(f.meeting_date) or week_end) <= week_end)
@@ -314,6 +318,17 @@ class Builder:
                (f"Carried over: {waiting.group(1)} documents waiting to be read." if waiting else
                 "Carried over: none."),
                f"Data last fetched: {_fmt_time(last_fetch)}."]
+        wl = ROOT / "state" / "watch_terms_log.json"
+        if wl.exists():
+            week = [e for e in json.loads(wl.read_text()) if ws <= e.get("date", "") < we]
+            added = [n for e in week for n in e.get("added", [])]
+            removed = [n for e in week for n in e.get("removed", [])]
+            failed = sum(1 for e in week if e.get("error"))
+            if added or removed or failed:
+                out.append(("Watch list from the map: "
+                           + (f"{len(added)} scheme{'s' * (len(added) != 1)} added ({', '.join(added)}). " if added else "")
+                           + (f"{len(removed)} removed ({', '.join(removed)}). " if removed else "")
+                           + (f"Couldn't be read on {failed} morning{'s' * (failed != 1)}." if failed else "")).strip())
         mu = ROOT / "state" / "map_updates.json"
         if mu.exists():
             m = json.loads(mu.read_text())
@@ -383,9 +398,18 @@ def _tags(f: Finding) -> List[str]:
     return tags
 
 
-def render_html(d: Digest) -> str:
+def map_alt(d: Digest) -> str:
+    parts = [f"{REGION_NAMES.get(r, r)} {n}" for r, n in sorted(d.region_counts.items(), key=lambda kv: -kv[1])]
+    return ("Map of the 13 regions, priority regions in green and regions we're watching in orange. Findings this "
+            "week: " + (", ".join(parts) if parts else "none") + ".")
+
+
+def render_html(d: Digest, map_src: str = None) -> str:
     p = lambda inner, style="": f'<p style="margin:0 0 10px 0;{style}">{inner}</p>'
     a = lambda url, text: f'<a href="{E(url)}" style="{LINK}">{E(text)}</a>' if url else E(text)
+    a_img = lambda url, img: f'<a href="{E(url)}">{img}</a>' if url else img
+    on_map = lambda key, val: (f' <a href="{E(d.map_url)}#{key}={E(val)}" style="{LINK}font-size:14px;font-weight:normal;">'
+                               f'on the map</a>') if d.map_url and val else ""
     h2 = lambda t: (f'<h2 style="{FONT}{COLOUR}font-size:20px;line-height:1.3;margin:28px 0 12px 0;padding-top:12px;'
                     f'border-top:2px solid #b1b4b6;">{E(t)}</h2>')
     h3 = lambda t: f'<h3 style="{FONT}{COLOUR}font-size:18px;line-height:1.3;margin:20px 0 8px 0;">{E(t)}</h3>'
@@ -413,6 +437,13 @@ def render_html(d: Digest) -> str:
               f"council and combined authority papers.", f"{MUTED}"),
             p("Every item links to the paper it came from. Each finding was checked against the paper's text "
               "before it was included.", f"{MUTED}font-size:14px;")]
+    if map_src:
+        img = (f'<img src="{E(map_src)}" width="600" alt="{E(map_alt(d))}" '
+               f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid #b1b4b6;">')
+        body.append(p(a_img(d.map_url, img), "margin:16px 0 4px 0;"))
+        if d.map_url:
+            body.append(p(f"{a(d.map_url, 'Open the live map')} (it asks for the team password).",
+                          f"{MUTED}font-size:14px;"))
 
     body.append(h2("The five that matter"))
     if not d.top:
@@ -433,7 +464,7 @@ def render_html(d: Digest) -> str:
         if r["tier"] != "priority" and not watching_started:
             watching_started = True
             body.append(h2("Regions we're watching"))
-        body.append(h3(r["name"]))
+        body.append(h3(r["name"]).replace("</h3>", on_map("region", r["id"]) + "</h3>"))
         for label, key in (("Decisions", "decisions"), ("New reports", "reports"), ("Meetings to watch", "to_watch")):
             if r[key]:
                 body.append(h4(label))
@@ -447,6 +478,7 @@ def render_html(d: Digest) -> str:
         body.append(p("None of the schemes on the map came up this week."))
     for s in d.schemes:
         body.append(p(f"<strong>{E(s['name'])}</strong>" + (" <strong>[Watch term]</strong>" if s["watch"] else "")
+                      + on_map("scheme", s["id"])
                       + f"<br><span style=\"{MUTED}font-size:14px;\">{E(scheme_line(s))}</span>", "margin-bottom:4px;"))
         for f in s["findings"]:
             money = f" {E(short_money(f.money))}." if f.money else ""
@@ -522,6 +554,8 @@ def render_text(d: Digest) -> str:
     L += [f"Regional intelligence: week to {nice_date(d.week_end, year=True)}", "",
           f"{d.counts.get('findings', 0)} checked findings from council and combined authority papers. Every item "
           "links to the paper it came from."]
+    if d.map_url:
+        L += ["", f"Live map: {d.map_url}"]
     h("The five that matter")
     if not d.top:
         L.append("Nothing new this week.")

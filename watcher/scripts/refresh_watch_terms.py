@@ -4,15 +4,18 @@ Takes every scheme the map tracks whose id isn't in data/schemes.json, with its 
 writes it as a watch term (marked from_map: true). Entries you added by hand, and the ignore_aliases
 list, are kept as they are. It never touches data/.
 
-Run by hand only:  make refresh-watch-terms
+Runs every morning as part of the fetch job (--scheduled), and by hand with:  make refresh-watch-terms
+What it added or removed is kept in state/watch_terms_log.json and reported in the weekly digest.
 Options (after ARGS=, e.g. make refresh-watch-terms ARGS="--ref some-branch"):
   --ref BRANCH   read the list from another branch of the map repository (default: main)
   --file PATH    read a downloaded copy instead
   --dry-run      show what would change; write nothing
+  --scheduled    for the morning job: if the map can't be reached, say so and carry on
 """
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import re
 import sys
@@ -101,13 +104,33 @@ def from_map(data: dict) -> list:
     return out
 
 
+def log_change(added: list, removed: list, error: str = "") -> None:
+    """Keep a record of changes (and failures) for the weekly digest. The last 200 entries are kept."""
+    path = ROOT / "state" / "watch_terms_log.json"
+    path.parent.mkdir(exist_ok=True)
+    try:
+        log = json.loads(path.read_text())
+    except (OSError, ValueError):
+        log = []
+    log.append({"date": dt.date.today().isoformat(), "added": added, "removed": removed, "error": error})
+    path.write_text(json.dumps(log[-200:], indent=2, ensure_ascii=False))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ref", default="main")
     ap.add_argument("--file")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--scheduled", action="store_true")
     args = ap.parse_args()
-    data = json.loads(Path(args.file).read_text()) if args.file else fetch(args.ref)
+    try:
+        data = json.loads(Path(args.file).read_text()) if args.file else fetch(args.ref)
+    except (SystemExit, OSError, ValueError) as e:
+        if not args.scheduled:
+            raise
+        print(f"Couldn't read the map's watch list, so the watch terms are unchanged: {e}")
+        log_change([], [], error=str(e)[:200])
+        return 0
     doc = load_terms()
     mine = [t for t in doc.get("terms") or [] if not t.get("from_map")]
     old = {t.get("scheme_id") for t in doc.get("terms") or [] if t.get("from_map")}
@@ -122,9 +145,14 @@ def main() -> int:
         print(f"  - {sid}")
     if args.dry_run:
         return 0
+    if new_ids == old and not args.file:
+        print("No change.")
+        return 0
     doc["terms"] = new_map + mine
     doc.setdefault("enabled", True)
     save_terms(doc)
+    names = {t["scheme_id"]: t["name"] for t in new_map}
+    log_change([f"{names[i]} ({i})" for i in sorted(new_ids - old)], sorted(old - new_ids - {None}))
     print(f"Wrote {TERMS.relative_to(ROOT)}.")
     return 0
 

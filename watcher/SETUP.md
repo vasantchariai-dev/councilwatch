@@ -152,8 +152,9 @@ The watcher looks for every scheme name and alias in `data/schemes.json`. To add
 changing any code, edit `config/watch_terms.yaml` (open it with `open -e config/watch_terms.yaml`).
 The notes at the top of the file explain each line. Changes take effect from the next morning's run.
 
-- To copy in the schemes the map tracks that our data doesn't have yet (run it by hand; it never
-  changes `data/`):
+- The schemes the map tracks that our data doesn't have are copied in **automatically every morning**
+  (at the start of the 5:30 job), so anything you add to the map is watched from the next day. The weekly
+  digest's Coverage section lists what was added. It never changes `data/`. To do it straight away:
 
   ```bash
   cd ~/"Documents/Claude agent/Council intelligence/watcher" && make refresh-watch-terms
