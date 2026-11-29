@@ -2,5 +2,15 @@
   "user_agent": "CPC-council-watcher/0.1 (Connected Places Catapult; public committee papers)",
   "contact_email_env": "WATCHER_CONTACT_EMAIL",
   "min_seconds_between_requests_per_host": 2,
-  "cache_dir": "cache/http"
+  "cache_dir": "cache/http",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "keychain_service": "council-watcher-smtp",
+    "from_name": "Regional intelligence"
+  },
+  "digest": {
+    "max_per_region": 6,
+    "alert_money_gbp_m": 50
+  }
 }

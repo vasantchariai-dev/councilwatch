@@ -1,0 +1,15 @@
+# Who gets the watcher's emails.
+# Copy this file to recipients.yaml (in this same folder) and put real addresses in it.
+# recipients.yaml stays on this Mac: it is never put in the repo.
+
+# The weekly digest, on Mondays.
+digest:
+  - you@example.org
+
+# Same-day alerts (big decisions and mentions of CPC).
+alerts:
+  - you@example.org
+
+# Test sends (--test). Usually just you.
+test:
+  - you@example.org

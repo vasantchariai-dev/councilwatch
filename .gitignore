@@ -24,3 +24,8 @@ watcher/reports/*.log
 watcher/.venv/
 watcher/watcher.db-wal
 watcher/watcher.db-shm
+
+# Watcher emails: recipients and the archive stay on this Mac
+watcher/config/recipients.yaml
+watcher/digests/
+watcher/reports/alert_preview.html
