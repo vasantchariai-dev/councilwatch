@@ -14,7 +14,7 @@ The repo has two parts:
 ## Status
 
 - **Map:** not started.
-- **Watcher:** phase 1 (sources and coverage) is built. See [watcher/reports/coverage.md](watcher/reports/coverage.md).
+- **Watcher:** phases 1 to 5 are built: sources, change detection, reading and checking, the weekly digest and alerts, and the daily schedule with map update branches. Phase 6 (language trends) starts once four weeks of papers have built up. Setup steps: [watcher/SETUP.md](watcher/SETUP.md). Coverage: [watcher/reports/coverage.md](watcher/reports/coverage.md).
 
 ## Watcher quick start
 

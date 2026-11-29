@@ -295,6 +295,14 @@ class Builder:
                (f"Carried over: {waiting.group(1)} documents waiting to be read." if waiting else
                 "Carried over: none."),
                f"Data last fetched: {_fmt_time(last_fetch)}."]
+        mu = ROOT / "state" / "map_updates.json"
+        if mu.exists():
+            m = json.loads(mu.read_text())
+            if m.get("date") == dt.date.today().isoformat():
+                out.append("Proposed map updates: none this week." if not m.get("branch") else
+                           f"Proposed map updates: {m['patches']} scheme updates and {m['new']} possible new schemes "
+                           f"on branch {m['branch']}. " + ("It's on GitHub for review." if m.get("pushed") else
+                                                            "Publish it from GitHub Desktop to review it."))
         return out
 
 
