@@ -16,7 +16,9 @@
 # and in data/schemes.json aliases. Kept when the list is refreshed.
 
 enabled: true
-ignore_aliases: []
+ignore_aliases:
+- Sister
+- Ashton-under-Lyne
 terms:
 - name: Smithfield, Birmingham
   region: wm
@@ -142,6 +144,30 @@ terms:
   - LIPF
   - Local Innovation Partnerships Fund
   from_map: true
+- name: Don Valley Corridor
+  region: sy
+  scheme_id: sy-don-valley-corridor
+  kind: site
+  aliases:
+  - Runway Park
+  - Rotherham Gateway
+  - Sheffield Innovation Spine
+  - Olympic Legacy Park
+  - Bassingthorpe
+  - Moorfoot
+  - Attercliffe
+  from_map: true
+- name: Green Energy Corridor
+  region: ne
+  scheme_id: ne-green-energy-corridor
+  kind: site
+  aliases:
+  - Tyne Clean Energy Park
+  - Swans Energy Park
+  - Neptune Energy Park
+  - Battleship Wharf
+  - Port of Sunderland
+  from_map: true
 - name: Leeds South Bank
   region: wy
   scheme_id: wy-leeds-south-bank
@@ -172,4 +198,142 @@ terms:
   - Woodhouse
   - Thornhills
   - A641
+  from_map: true
+- name: Greater Manchester Good Growth Fund
+  region: gm
+  scheme_id: gm-good-growth-fund
+  kind: fund
+  aliases:
+  - Good Growth Fund
+  - GM Integrated Pipeline
+  - Integrated Pipeline
+  from_map: true
+- name: Victoria North
+  region: gm
+  scheme_id: gm-victoria-north
+  kind: site
+  from_map: true
+- name: Whitworth Street West
+  region: gm
+  scheme_id: gm-whitworth-street-west
+  kind: site
+  from_map: true
+- name: Postal Street
+  region: gm
+  scheme_id: gm-postal-street
+  kind: site
+  from_map: true
+- name: Prince's Gate phase 2, Oldham
+  region: gm
+  scheme_id: gm-princes-gate
+  kind: site
+  aliases:
+  - Prince's Gate
+  from_map: true
+- name: Adelphi Village build-to-rent, Salford Crescent
+  region: gm
+  scheme_id: gm-adelphi-village
+  kind: site
+  aliases:
+  - Adelphi Village
+  - Salford Crescent
+  from_map: true
+- name: Fletcher Street, Stockport
+  region: gm
+  scheme_id: gm-fletcher-street
+  kind: site
+  from_map: true
+- name: Stockport 8
+  region: gm
+  scheme_id: gm-stockport-8
+  kind: site
+  from_map: true
+- name: Trafford Wharf
+  region: gm
+  scheme_id: gm-trafford-wharf
+  kind: site
+  from_map: true
+- name: Cottonworks Block A and Cotton Works, Wigan
+  region: gm
+  scheme_id: gm-cottonworks-wigan
+  kind: site
+  aliases:
+  - Cottonworks
+  - Cotton Works
+  from_map: true
+- name: Wingates, Westhoughton
+  region: gm
+  scheme_id: gm-wingates
+  kind: site
+  from_map: true
+- name: Prestwich Village
+  region: gm
+  scheme_id: gm-prestwich
+  kind: site
+  from_map: true
+- name: Upper Brook Street
+  region: gm
+  scheme_id: gm-upper-brook-street
+  kind: site
+  from_map: true
+- name: Kendals building
+  region: gm
+  scheme_id: gm-kendals
+  kind: site
+  aliases:
+  - Kendals
+  - Kendal Milne
+  from_map: true
+- name: Mayfield
+  region: gm
+  scheme_id: gm-mayfield
+  kind: site
+  from_map: true
+- name: Sister (Manchester Innovation District)
+  region: gm
+  scheme_id: gm-sister
+  kind: site
+  aliases:
+  - Sister
+  - ID Manchester
+  from_map: true
+- name: MIX Manchester
+  region: gm
+  scheme_id: gm-mix-manchester
+  kind: site
+  from_map: true
+- name: Ashton town centre strategic acquisitions
+  region: gm
+  scheme_id: gm-ashton
+  kind: site
+  aliases:
+  - Ashton-under-Lyne
+  from_map: true
+- name: Atom Valley
+  region: gm
+  scheme_id: gm-atom-valley
+  kind: scheme
+  aliases:
+  - Northern Gateway
+  - Kingsway Business Park
+  - Sustainable Materials and Manufacturing Centre
+  - SMMC
+  from_map: true
+- name: Liverpool Central, Knowledge Quarter and Mayoral Development Corporation
+  region: lcr
+  scheme_id: lcr-liverpool-central-kq
+  kind: site
+  aliases:
+  - Liverpool Central
+  - Knowledge Quarter Liverpool
+  - KQ Liverpool
+  - King's, Liverpool North Docks
+  - Hemisphere
+  from_map: true
+- name: Health Innovation Liverpool
+  region: lcr
+  scheme_id: lcr-health-innovation-liverpool
+  kind: site
+  aliases:
+  - HIL
   from_map: true
