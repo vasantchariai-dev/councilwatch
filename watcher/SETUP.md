@@ -145,3 +145,25 @@ cd ~/"Documents/Claude agent/Council intelligence/watcher" && make uninstall
 ```
 
 This removes the schedule. Nothing else is deleted, and `make install` puts it back.
+
+## 9. Adding names to watch for
+
+The watcher looks for every scheme name and alias in `data/schemes.json`. To add more names without
+changing any code, edit `config/watch_terms.yaml` (open it with `open -e config/watch_terms.yaml`).
+The notes at the top of the file explain each line. Changes take effect from the next morning's run.
+
+- To copy in the schemes the map tracks that our data doesn't have yet (run it by hand; it never
+  changes `data/`):
+
+  ```bash
+  cd ~/"Documents/Claude agent/Council intelligence/watcher" && make refresh-watch-terms
+  ```
+
+- To see what the names would have matched in papers already downloaded, without reading or sending
+  anything:
+
+  ```bash
+  cd ~/"Documents/Claude agent/Council intelligence/watcher" && .venv/bin/python scripts/match_watch_terms.py
+  ```
+
+  The result is in `reports/watch_terms_dryrun.md`.

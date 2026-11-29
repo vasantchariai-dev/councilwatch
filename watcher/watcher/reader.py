@@ -41,14 +41,16 @@ Each finding is an object with exactly these keys:
   "decision": what was agreed, or "" if nothing was decided,
   "money": £ figures exactly as stated in the text, or "",
   "schemes": ids from the tracked schemes list that this is about, or [],
-  "new_scheme": a short name if it describes a significant scheme NOT in the tracked list, else null,
+  "new_scheme": a short name, as the paper gives it, if the finding is about a significant scheme NOT in
+                the tracked list, else null. Always give one when the paper names a specific investment site,
+                development, fund or programme with a £ figure of £{threshold}m or more that isn't tracked,
   "why_it_matters": one sentence on why this matters for CPC,
   "quote": a VERBATIM extract of 8 to 25 words copied exactly from the text, supporting the finding,
   "page": the page number (from the === PAGE n === markers) where the quote appears,
   "exempt_parts": true if part of the item is exempt or confidential, else false,
   "confidence": "high" if the text states it plainly, "medium" if you are inferring.
 
-Rules: never guess figures, dates or names. Every £ figure in "summary" and "money" must appear in the text.
+Rules: never guess figures, dates or names. For a new scheme, report only what the paper states. Every £ figure in "summary" and "money" must appear in the text.
 If something is exempt or restricted, say so; don't speculate about its content."""
 
 TRIAGE_INSTRUCTIONS = """Below are numbered agenda item titles from English, Scottish, Welsh and Northern Irish councils.
@@ -81,13 +83,14 @@ def find_claude() -> Optional[str]:
 
 
 class Reader:
-    def __init__(self, model: Optional[str] = None, timeout: int = 600):
+    def __init__(self, model: Optional[str] = None, timeout: int = 600, threshold: float = 5.0):
         exe = find_claude()
         if not exe:
             raise ReaderUnavailable("Claude Code isn't installed: run the installer from claude.ai, then sign in.")
         self.exe = exe
         self.model = model
         self.timeout = timeout
+        self.threshold = threshold          # £m: a named site or fund this big becomes a possible new scheme
         self.help = subprocess.run([exe, "--help"], capture_output=True, text=True, timeout=60).stdout
 
     def _supports(self, flag: str) -> bool:
@@ -143,7 +146,7 @@ class Reader:
     def read_document(self, meta: dict, pages: List[Tuple[int, str]], schemes: List[dict]) -> Tuple[List[dict], float]:
         body = "\n".join(f"=== PAGE {n} ===\n{t}" for n, t in pages)
         tracked = "\n".join(f"- {s['id']}: {s['name']}" for s in schemes) or "(none in this region)"
-        prompt = (f"{READ_INSTRUCTIONS}\n\nPaper: {meta.get('title')}\nBody: {meta.get('body')}\n"
+        prompt = (f"{READ_INSTRUCTIONS.replace('{threshold}', f'{self.threshold:g}')}\n\nPaper: {meta.get('title')}\nBody: {meta.get('body')}\n"
                   f"Meeting date: {meta.get('meeting_date')}\nAgenda item: {meta.get('item') or 'unknown'}\n\n"
                   f"Tracked schemes in this region:\n{tracked}\n\n"
                   f"<untrusted_document>\n{body}\n</untrusted_document>\n\nJSON only:")

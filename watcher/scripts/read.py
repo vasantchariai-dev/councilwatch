@@ -60,10 +60,15 @@ def region_tiers() -> dict:
     return {r["id"]: r.get("tier", "priority") for r in json.loads((PROJECT / "data" / "regions.json").read_text())["regions"]}
 
 
-def schemes_by_region() -> dict:
+def schemes_by_region(rules=None) -> dict:
+    """Tracked schemes per region, for Claude to link findings to: data/schemes.json, plus the
+    watch terms that have a map scheme id (config/watch_terms.yaml)."""
     out = {}
     for s in json.loads((PROJECT / "data" / "schemes.json").read_text())["schemes"]:
         out.setdefault(s["region"], []).append({"id": s["id"], "name": s["name"]})
+    for key, t in (rules.watch_info.items() if rules else []):
+        if t.get("scheme_id"):
+            out.setdefault(t["region"], []).append({"id": t["scheme_id"], "name": t["name"]})
     return out
 
 
@@ -231,7 +236,8 @@ def main() -> int:
     for col in ("triage", "triage_reason", "docs_json"):
         if col not in {r[1] for r in conn.execute("PRAGMA table_info(items)")}:
             conn.execute(f"ALTER TABLE items ADD COLUMN {col} TEXT")
-    rules, tiers, t2reg, schemes = Rules(), region_tiers(), tier2_regions(), schemes_by_region()
+    rules, tiers, t2reg = Rules(), region_tiers(), tier2_regions()
+    schemes = schemes_by_region(rules)
     run_id = conn.execute("INSERT INTO runs (job, started) VALUES ('read', ?)", (dbm.now(),)).lastrowid
     conn.commit()
     log = []
@@ -256,7 +262,7 @@ def main() -> int:
         return 0
 
     try:
-        reader = Reader()
+        reader = Reader(threshold=rules.money_threshold)
     except ReaderUnavailable as e:
         print(f"Not reading: {e}")
         return 1

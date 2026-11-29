@@ -32,6 +32,8 @@ class Theme:
 class ScanResult:
     themes: Dict[str, Dict[str, int]] = field(default_factory=dict)   # theme -> {term: count}
     schemes: Dict[str, int] = field(default_factory=dict)             # scheme id -> count
+    watch: Dict[str, int] = field(default_factory=dict)               # watch term (map id or "term:name") -> count
+    watch_names: Dict[str, str] = field(default_factory=dict)         # same key -> the name that matched
     max_money_m: float = 0.0
     score: float = 0.0
 
@@ -41,8 +43,11 @@ class ScanResult:
 
 class Rules:
     def __init__(self, path: Path = ROOT / "config" / "themes.yaml",
-                 schemes_path: Path = PROJECT / "data" / "schemes.json"):
+                 schemes_path: Path = PROJECT / "data" / "schemes.json",
+                 watch_path: Path = ROOT / "config" / "watch_terms.yaml", force_watch: bool = False):
         cfg = yaml.safe_load(path.read_text())
+        watch = (yaml.safe_load(watch_path.read_text()) or {}) if watch_path.exists() else {}
+        ignore = {str(a).strip().lower() for a in watch.get("ignore_aliases") or []}
         self.money_threshold = float(cfg.get("money_threshold_gbp_m", 5))
         self.themes = [Theme(name, float(t.get("weight", 1.0)),
                              [(term, _pattern(str(term))) for term in t.get("include") or []],
@@ -51,8 +56,21 @@ class Rules:
         self.schemes: Dict[str, List[Tuple[str, re.Pattern, str]]] = {}   # region -> [(id, pattern, name)]
         for s in json.loads(schemes_path.read_text())["schemes"]:
             for n in [s["name"]] + list(s.get("aliases") or []):
-                if len(n) >= 3:
+                if len(n) >= 3 and n.strip().lower() not in ignore:
                     self.schemes.setdefault(s["region"], []).append((s["id"], _pattern(n), n))
+        # Extra names from config/watch_terms.yaml (WATCHER.md: extendable without code changes).
+        self.watch: Dict[str, List[Tuple[str, re.Pattern, str, str]]] = {}   # region -> [(key, pattern, name, kind)]
+        self.watch_info: Dict[str, dict] = {}
+        if watch.get("enabled", True) or force_watch:
+            for t in watch.get("terms") or []:
+                if not isinstance(t, dict) or not t.get("name") or not t.get("region"):
+                    continue
+                key = t.get("scheme_id") or f"term:{t['name']}"
+                self.watch_info[key] = t
+                for n in [t["name"]] + list(t.get("aliases") or []):
+                    n = str(n).strip()
+                    if len(n) >= 3 and n.lower() not in ignore:
+                        self.watch.setdefault(t["region"], []).append((key, _pattern(n), n, t.get("kind", "term")))
 
     def scan(self, text: str, region: Optional[str] = None) -> ScanResult:
         res = ScanResult()
@@ -83,6 +101,11 @@ class Rules:
             n = len(pat.findall(text))
             if n:
                 res.schemes[sid] = res.schemes.get(sid, 0) + n
+        for key, pat, name, _kind in self.watch.get(region, []) if region else []:
+            n = len(pat.findall(text))
+            if n:
+                res.watch[key] = res.watch.get(key, 0) + n
+                res.watch_names.setdefault(key, name)
         res.max_money_m = max(money_figures(text), default=0.0)
         return res
 
@@ -92,6 +115,8 @@ class Rules:
             reasons.append("themes: " + ", ".join(res.theme_names()))
         if res.schemes:
             reasons.append("schemes: " + ", ".join(sorted(res.schemes)))
+        if res.watch:
+            reasons.append("watch terms: " + ", ".join(sorted(res.watch)))
         if res.max_money_m >= self.money_threshold:
             reasons.append(f"£{res.max_money_m:g}m")
         return bool(reasons), "; ".join(reasons)

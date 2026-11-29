@@ -43,60 +43,171 @@ def git(*args, cwd=PROJECT, check=True) -> subprocess.CompletedProcess:
 
 
 def slug(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48].strip("-")
 
 
 def source_of(f) -> dict:
     return {"title": f"{f.body}, {nice_date(f.meeting_date, year=True)}: {title_of(f)}", "url": f.link}
 
 
-def evidence_of(f) -> dict:
-    return {"quote": f.quote, "page": f.page, "summary": f.summary, "finding_id": f.id}
+def evidence_of(f, summary: bool = True) -> dict:
+    ev = {"quote": f.quote, "page": f.page if isinstance(f.page, int) and f.page > 0 else None, "finding_id": f.id}
+    if summary:
+        ev["summary"] = f.summary
+    return ev
 
 
-def build(conn, settings) -> dict:
-    """{region: {"patches": [...], "new": [...]}} from findings not yet proposed."""
+# What the map accepts (AGENT.md section 4, and scripts/updates-lib.ts in the map repository).
+PATCHABLE = {"name", "aliases", "type", "themes", "value_gbp_m", "value_note", "funding", "stage", "status",
+             "status_date", "unknowns", "lat", "lng", "loc_precision", "place", "confidence", "parent", "corridor"}
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+NEW_ID = re.compile(r"^[a-z]+-[a-z0-9-]+$")
+FILE_NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+\.json$")
+
+
+def bare(name: str) -> str:
+    """A name for comparing: lower case, without bracketed qualifiers like "(DfI)", spacing tidied."""
+    return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", " ", name.lower())).strip(" ,.-")
+
+
+def _source_ok(src: dict) -> bool:
+    return bool(src.get("title")) and str(src.get("url", "")).startswith(("http://", "https://"))
+
+
+def _evidence_ok(ev: dict) -> bool:
+    q = ev.get("quote") or ""
+    return 0 < len(q) <= 400 and len(q.split()) <= 25 and (ev.get("page") is None or isinstance(ev["page"], int))
+
+
+def problems_with_patch(p: dict, known_ids: set) -> list:
+    out = []
+    ch = p.get("changes") or {}
+    if p.get("id") not in known_ids:
+        out.append("unknown scheme id")
+    if not ch:
+        out.append("no changes")
+    if set(ch) - PATCHABLE:
+        out.append("changes a field the map doesn't allow: " + ", ".join(sorted(set(ch) - PATCHABLE)))
+    if "status_date" in ch and not ISO.match(str(ch["status_date"])):
+        out.append("status_date isn't a date")
+    if not _source_ok(p.get("source") or {}):
+        out.append("source needs a title and a web address")
+    if not _evidence_ok(p.get("evidence") or {}):
+        out.append("evidence quote missing or over 25 words")
+    return out
+
+
+def problems_with_new(n: dict, regions: set, taken_ids: set) -> list:
+    out = []
+    if n.get("region") not in regions:
+        out.append("unknown region")
+    if not NEW_ID.match(n.get("id", "")) or not n["id"].startswith(f"{n.get('region')}-"):
+        out.append("id must be the region id, a hyphen, then lower-case letters, numbers and hyphens")
+    if n.get("id") in taken_ids:
+        out.append("id already exists")
+    for k in ("name", "status", "unknowns"):
+        if not str(n.get(k) or "").strip():
+            out.append(f"no {k}")
+    if not ISO.match(str(n.get("status_date") or "")):
+        out.append("no meeting date")
+    if not n.get("sources") or not all(_source_ok(x) for x in n["sources"]):
+        out.append("source needs a title and a web address")
+    if n.get("confidence") not in ("high", "medium", "low"):
+        out.append("confidence must be high, medium or low")
+    if not _evidence_ok(n.get("evidence") or {}):
+        out.append("evidence quote missing or over 25 words")
+    return out
+
+
+def build(conn, settings, report: list = None) -> dict:
+    """{region: {"patches": [...], "new": [...]}} from findings not yet proposed. Anything the map would
+    refuse is left out and listed in `report`."""
+    report = report if report is not None else []
     b = Builder(conn, settings)
+    regions = set(b.regions)
+    # Ids a patch may use: our data, plus watch terms that have a map scheme id.
+    watch_ids = {k for k, t in b.watch_info.items() if t.get("scheme_id")}
+    known_ids = set(b.scheme_info) | watch_ids
     rows = conn.execute("SELECT * FROM findings WHERE status='verified' AND id NOT IN (SELECT finding_id FROM map_log)"
                         ).fetchall()
     found = [b._enrich(r) for r in rows]
     out: dict = {}
-    # Patches: newest decision or money finding per scheme, only if newer than what the map already says.
+
+    def add(region, kind, item):
+        out.setdefault(region, {"patches": [], "new": []})[kind].append(item)
+
+    # Patches: the newest decision or money finding per scheme. For our own schemes, only if newer than the
+    # status we already hold; for watch-term schemes we don't hold a status, so the map shows was/now.
     best: dict = {}
     for f in found:
-        if ROUTINE.match(f.item or "") or not (f.kind == "decision" or f.money_m):
+        if ROUTINE.match(f.item or "") or not (f.kind == "decision" or f.money_m) or not f.meeting_date:
             continue
-        for sid in f.schemes:
+        for sid in f.schemes + [w for w in f.watch if w in watch_ids]:
             cur = best.get(sid)
-            if not cur or (f.meeting_date or "", f.kind == "decision", f.score) > \
-                    (cur.meeting_date or "", cur.kind == "decision", cur.score):
+            if not cur or (f.meeting_date, f.kind == "decision", f.score) > \
+                    (cur.meeting_date, cur.kind == "decision", cur.score):
                 best[sid] = f
     for sid, f in best.items():
-        info = b.scheme_info[sid]
-        if (f.meeting_date or "") <= (info.get("status_date") or ""):
+        info = b.scheme_info.get(sid) or b.watch_info[sid]
+        if sid in b.scheme_info and f.meeting_date <= (info.get("status_date") or ""):
             continue
-        changes = {"status": (f.decision or f.summary).strip(), "status_date": f.meeting_date}
-        patch = {"id": sid, "changes": changes, "source": source_of(f), "evidence": evidence_of(f),
+        patch = {"id": sid, "changes": {"status": (f.decision or f.summary).strip(), "status_date": f.meeting_date},
+                 "source": source_of(f), "evidence": evidence_of(f),
                  "note": "Proposed by the council papers watcher. Stage and value are not changed: check the "
                          "paper and update them by hand if needed."}
+        if sid in watch_ids:
+            patch["note"] += " Matched through the watcher's watch list (a scheme the map tracks)."
         if f.exempt_parts:
             patch["note"] += " Part of this item is exempt: record it in unknowns as exempt."
-        out.setdefault(info["region"], {"patches": [], "new": []})["patches"].append(patch)
-    # New schemes: one record per name per region, with only what the paper states.
+        bad = problems_with_patch(patch, known_ids)
+        if bad:
+            report.append(f"left out update to {sid}: {'; '.join(bad)}")
+            continue
+        add(info["region"], "patches", patch)
+
+    # New schemes: one per name per region, only what the paper states. Not if the name (or an alias) is
+    # already a tracked scheme or watch term in that region: the map would refuse it, and it should be a patch.
+    taken = set(known_ids)
     seen = set()
-    existing = {s["name"].lower() for s in b.scheme_info.values()}
+    names = {}                       # (region, name or alias without brackets) -> id
+    for sch in b.scheme_info.values():
+        for n in [sch["name"]] + list(sch.get("aliases") or []):
+            names.setdefault((sch["region"], bare(n)), sch["id"])
+    for k in watch_ids:
+        t = b.watch_info[k]
+        for n in [t["name"]] + list(t.get("aliases") or []):
+            names.setdefault((t["region"], bare(n)), k)
     for f in sorted(found, key=lambda f: -f.score):
-        name = (f.new_scheme or "").strip()
+        name = re.sub(r"\s+", " ", (f.new_scheme or "")).strip()
         region = f.region or ""
-        if not name or name.lower() in ("null", "none") or name.lower() in existing or (region, name.lower()) in seen:
+        if not name or name.lower() in ("null", "none") or (region, name.lower()) in seen:
             continue
         seen.add((region, name.lower()))
-        out.setdefault(region, {"patches": [], "new": []})["new"].append({
-            "id": f"{region}-{slug(name)}", "name": name, "region": region,
-            "status": (f.decision or f.summary).strip(), "status_date": f.meeting_date,
-            "sources": [source_of(f)], "confidence": "medium",
-            "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
-            "evidence": evidence_of(f)})
+        exact = names.get((region, bare(name)))
+        if exact:
+            report.append(f"left out new scheme '{name}' ({region}): it's the same as {exact}")
+            continue
+        hit = b.rules.scan(name, region) if region in regions else None
+        overlaps = sorted(set(hit.schemes) | {k for k in hit.watch if k in watch_ids}) if hit else []
+        sid = f"{region}-{slug(name)}"
+        n = 2
+        while sid in taken:
+            sid, n = f"{region}-{slug(name)}-{n}", n + 1
+        unknowns = "Spotted by the council papers watcher. Type, stage, value and location not yet checked."
+        if overlaps:
+            unknowns += f" Its name overlaps {', '.join(overlaps)}: it may be part of that (set parent) or the same."
+        if f.exempt_parts:
+            unknowns += " Part of the item is exempt."
+        new = {"id": sid, "name": name, "region": region,
+               "status": (f.decision or f.summary or "").strip(), "status_date": f.meeting_date or "",
+               "sources": [source_of(f)], "confidence": "medium", "unknowns": unknowns,
+               "evidence": evidence_of(f, summary=False)}
+        bad = problems_with_new(new, regions, taken)
+        if bad:
+            report.append(f"left out new scheme '{name}' ({region or 'no region'}): {'; '.join(bad)}")
+            continue
+        taken.add(sid)
+        add(region, "new", new)
     return out
 
 
@@ -107,11 +218,14 @@ def main() -> int:
     args = ap.parse_args()
     conn = connect(ROOT / "watcher.db")
     conn.execute(SCHEMA)
-    proposals = build(conn, load_settings())
+    report: list = []
+    proposals = build(conn, load_settings(), report)
     today = dt.date.today().isoformat()
     n_p = sum(len(v["patches"]) for v in proposals.values())
     n_n = sum(len(v["new"]) for v in proposals.values())
     print(f"{n_p} scheme updates and {n_n} possible new schemes, across {len(proposals)} regions.")
+    for line in report:
+        print(f"  {line}")
     if not proposals and not args.dry_run:
         (ROOT / "state").mkdir(exist_ok=True)
         (ROOT / "state" / "map_updates.json").write_text(json.dumps(
@@ -131,7 +245,8 @@ def main() -> int:
     try:
         written = []
         for region, v in proposals.items():
-            path = WORKTREE / "updates" / f"{today}-{region or 'local'}.json"
+            path = WORKTREE / "updates" / f"{today}-{region}.json"
+            assert FILE_NAME.match(path.name), path.name
             path.parent.mkdir(exist_ok=True)
             doc = {"_meta": {"generated_by": "council papers watcher", "date": today, "region": region,
                              "how_to_review": "Each change has a source link and the quote it rests on. "

@@ -42,7 +42,8 @@ class Finding:
     cpc: bool = False
     at_risk: bool = False
     money_m: float = 0.0
-    schemes: List[str] = field(default_factory=list)
+    schemes: List[str] = field(default_factory=list)      # ids from data/schemes.json
+    watch: List[str] = field(default_factory=list)        # watch terms (config/watch_terms.yaml) it's about
     themes: List[str] = field(default_factory=list)
 
     def __getattr__(self, name):          # f.summary, f.body, ... read straight from the row
@@ -121,6 +122,8 @@ class Builder:
         self.regions = OrderedDict((r["id"], r) for r in sorted(
             regions, key=lambda r: (r.get("tier") != "priority", regions.index(r))))
         self.scheme_info = {s["id"]: s for s in json.loads((PROJECT / "data" / "schemes.json").read_text())["schemes"]}
+        # Watch terms: keyed by map scheme id where there is one, else "term:<name>".
+        self.watch_info = {k: t for k, t in self.rules.watch_info.items() if k not in self.scheme_info}
         self.tier1 = {b["region"]: b for b in json.loads((ROOT / "config" / "tier1.json").read_text())["bodies"]}
 
     # -- choosing and scoring ----------------------------------------------------------------------
@@ -132,10 +135,15 @@ class Builder:
         text = " ".join(str(row[k] or "") for k in ("quote", "item"))
         f.cpc = bool(self.rules.scan(text).themes.get("watch_for_us"))
         f.at_risk = bool(AT_RISK.search(" ".join(str(row[k] or "") for k in ("summary", "decision", "quote"))))
-        f.schemes = [s for s in json.loads(row["schemes"] or "[]") if s in self.scheme_info]
+        linked = json.loads(row["schemes"] or "[]")
+        f.schemes = [s for s in linked if s in self.scheme_info]
+        # Watch terms: those Claude linked it to, plus any named in the finding itself.
+        f.watch = [s for s in linked if s in self.watch_info]
+        named = " ".join(str(row[k] or "") for k in ("item", "summary", "decision", "quote"))
+        f.watch += [k for k in self.rules.scan(named, row["region"]).watch if k not in f.watch and k in self.watch_info]
         f.themes = json.loads(row["themes"] or "[]")
         f.score = ((100 if f.cpc else 0) + KIND_POINTS.get(row["kind"], 0) + TIER_POINTS.get(row["tier"], 0)
-                   + min(30.0, 10 * math.log10(1 + f.money_m)) + (10 if f.schemes else 0)
+                   + min(30.0, 10 * math.log10(1 + f.money_m)) + (10 if f.schemes or f.watch else 0)
                    + 3 * len(f.themes) + (3 if row["confidence"] == "high" else 0) + (8 if f.at_risk else 0)
                    + (4 if row["new_scheme"] else 0))
         return f
@@ -192,14 +200,25 @@ class Builder:
         for f in found:
             if ROUTINE.match(f.item or "") or not (f.kind == "decision" or f.money_m):
                 continue                      # "moved" means a decision or new money, not a passing mention
-            for s in f.schemes:
+            for s in f.schemes + f.watch:
                 by_scheme.setdefault(s, []).append(f)
-        for sid, fs in sorted(by_scheme.items(), key=lambda kv: list(self.regions).index(
-                self.scheme_info[kv[0]]["region"]) if self.scheme_info[kv[0]]["region"] in self.regions else 99):
+        order = list(self.regions)
+
+        def region_of(sid):
+            return (self.scheme_info.get(sid) or self.watch_info.get(sid) or {}).get("region")
+
+        for sid, fs in sorted(by_scheme.items(), key=lambda kv: (order.index(region_of(kv[0]))
+                                                                  if region_of(kv[0]) in order else 99,
+                                                                  kv[0] in self.watch_info)):
             fs.sort(key=lambda f: (f.kind != "decision", not f.money_m, -f.score))
-            info = self.scheme_info[sid]
-            d.schemes.append(dict(id=sid, name=info["name"], stage=info.get("stage", ""), region=info["region"],
-                                  findings=fs[:2]))
+            if sid in self.scheme_info:
+                info = self.scheme_info[sid]
+                d.schemes.append(dict(id=sid, name=info["name"], stage=info.get("stage", ""), region=info["region"],
+                                      watch=False, findings=fs[:2]))
+            else:
+                t = self.watch_info[sid]
+                d.schemes.append(dict(id=t.get("scheme_id") or "", name=t["name"], stage="", region=t["region"],
+                                      watch=True, kind=t.get("kind", "term"), findings=fs[:2]))
 
         names = set()
         for f in found:
@@ -337,6 +356,13 @@ def title_of(f: Finding) -> str:
     return t
 
 
+def scheme_line(s: dict) -> str:
+    if s["watch"]:
+        what = f"a {s.get('kind', 'term')} on our watch list, not yet in our data"
+        return f"{what} · {s['id']}" if s["id"] else what
+    return f"On the map as: {s['stage'].replace('_', ' ')} · {s['id']}"
+
+
 def short_money(m: str, n: int = 3) -> str:
     parts = [x.strip() for x in re.split(r";\s*", m or "") if x.strip()]
     return "; ".join(parts[:n]) + (" and more" if len(parts) > n else "")
@@ -420,8 +446,8 @@ def render_html(d: Digest) -> str:
     if not d.schemes:
         body.append(p("None of the schemes on the map came up this week."))
     for s in d.schemes:
-        body.append(p(f"<strong>{E(s['name'])}</strong><br><span style=\"{MUTED}font-size:14px;\">On the map as: "
-                      f"{E(s['stage'].replace('_', ' '))} · {E(s['id'])}</span>", "margin-bottom:4px;"))
+        body.append(p(f"<strong>{E(s['name'])}</strong>" + (" <strong>[Watch term]</strong>" if s["watch"] else "")
+                      + f"<br><span style=\"{MUTED}font-size:14px;\">{E(scheme_line(s))}</span>", "margin-bottom:4px;"))
         for f in s["findings"]:
             money = f" {E(short_money(f.money))}." if f.money else ""
             body.append(p(f"{E(f.headline)}{money} {a(f.link, f.link_label)}", "margin-bottom:4px;font-size:15px;"))
@@ -520,7 +546,8 @@ def render_text(d: Digest) -> str:
     if not d.schemes:
         L.append("None of the schemes on the map came up this week.")
     for s in d.schemes:
-        L.append(f"* {s['name']} (on the map as: {s['stage'].replace('_', ' ')}; {s['id']})")
+        line = scheme_line(s)
+        L.append(f"* {s['name']}{' [Watch term]' if s['watch'] else ''} ({line[0].lower() + line[1:]})")
         for f in s["findings"]:
             L.append(f"  - {f.headline}{' ' + short_money(f.money) + '.' if f.money else ''} {f.link}")
         L.append("")

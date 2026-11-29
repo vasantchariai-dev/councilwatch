@@ -110,6 +110,30 @@ themes:
       - "health equity"
       - "pension fund committee"
 
+  # Investment sites and funds. A paper naming a site or fund of the money threshold above or more
+  # (with a £ figure) is put forward as a possible new scheme for the map, with only what the paper says.
+  investment_sites:
+    weight: 1.0
+    include:
+      - "investment site"
+      - "development site"
+      - "strategic site"
+      - "employment land"
+      - "enterprise zone"
+      - "tax site"
+      - "growth zone"
+      - "growth corridor"
+      - masterplan
+      - "regeneration scheme"
+      - "gross development value"
+      - GDV
+      - "development partner"
+      - "investment prospectus"
+      - "investment pipeline"
+      - "Futures Fund"
+      - "Good Growth Fund"
+      - "Business Rates Retention Zone"
+
   watch_for_us:
     weight: 3.0
     include:

@@ -1,0 +1,175 @@
+# Extra names for the watcher to look for, alongside the schemes and aliases in data/schemes.json.
+# Matched in tier 1 reports (their first pages) and in local council agenda item titles, within the
+# entry's region only.
+#
+# Each entry:
+#   name:       the name to look for
+#   region:     region id from data/regions.json (wm, sy, gm, ...)
+#   scheme_id:  the map's id for it, if it has one (used in proposed map updates); leave out if none
+#   kind:       scheme, site, fund, programme or term
+#   aliases:    other names for the same thing (optional)
+#   from_map:   true for entries copied from the map's watch list. `make refresh-watch-terms` replaces
+#               these; leave it out on entries you add yourself and they'll be kept.
+#
+# enabled: false switches all of these off without deleting anything.
+# ignore_aliases: names that match too much (for example a common place name). They are skipped here
+# and in data/schemes.json aliases. Kept when the list is refreshed.
+
+enabled: true
+ignore_aliases: []
+terms:
+- name: Smithfield, Birmingham
+  region: wm
+  scheme_id: wm-smithfield
+  kind: site
+  aliases:
+  - Birmingham Smithfield
+  from_map: true
+- name: HS2 Curzon Street station and surroundings
+  region: wm
+  scheme_id: wm-curzon-street
+  kind: scheme
+  aliases:
+  - Curzon Street
+  - HS2 terminus
+  from_map: true
+- name: Birmingham Central Heart
+  region: wm
+  scheme_id: wm-central-heart
+  kind: site
+  aliases:
+  - Central Heart
+  - Martineau Galleries
+  - City Arcade
+  from_map: true
+- name: Digbeth Creative Quarter
+  region: wm
+  scheme_id: wm-digbeth
+  kind: site
+  aliases:
+  - Digbeth
+  - Warwick Bar
+  - Digbeth Loc
+  - Typhoo Wharf
+  from_map: true
+- name: Arden Cross, Solihull (HS2 Interchange)
+  region: wm
+  scheme_id: wm-arden-cross
+  kind: site
+  aliases:
+  - Arden Cross
+  - HS2 Interchange
+  - UK Central
+  from_map: true
+- name: Metro extension to the Sports Quarter
+  region: wm
+  scheme_id: wm-metro-sports-quarter
+  kind: scheme
+  aliases:
+  - East Birmingham Metro
+  - Adderley Park station
+  from_map: true
+- name: West Midlands Futures Fund
+  region: wm
+  scheme_id: wm-futures-fund
+  kind: fund
+  aliases:
+  - Futures Fund
+  - West Midlands Investment Partnership
+  from_map: true
+- name: Paradise, Birmingham
+  region: wm
+  scheme_id: wm-paradise
+  kind: site
+  aliases:
+  - Paradise Birmingham
+  - Paradise Circus
+  from_map: true
+- name: Ladywood estate regeneration
+  region: wm
+  scheme_id: wm-ladywood
+  kind: site
+  aliases:
+  - Ladywood
+  from_map: true
+- name: Tyseley Green Energy Innovation District
+  region: wm
+  scheme_id: wm-tyseley
+  kind: site
+  aliases:
+  - Tyseley Energy Park
+  - National Centre for the Decarbonisation of Heat
+  from_map: true
+- name: City Centre South, Coventry
+  region: wm
+  scheme_id: wm-city-centre-south
+  kind: site
+  aliases:
+  - Coventry City Centre South
+  from_map: true
+- name: Portersfield, Dudley
+  region: wm
+  scheme_id: wm-portersfield
+  kind: site
+  from_map: true
+- name: West Bromwich town centre
+  region: wm
+  scheme_id: wm-west-bromwich
+  kind: site
+  from_map: true
+- name: Wolverhampton city centre (Smithgate, St George's, Brewers Yard)
+  region: wm
+  scheme_id: wm-wolverhampton-city-centre
+  kind: site
+  aliases:
+  - Smithgate
+  - Brewers Yard
+  - St George's
+  from_map: true
+- name: M6 Junction 10 employment area, Walsall
+  region: wm
+  scheme_id: wm-m6-junction-10
+  kind: site
+  aliases:
+  - SPARK
+  - Walsall Growth Zone
+  from_map: true
+- name: West Midlands Local Innovation Partnerships Fund
+  region: wm
+  scheme_id: wm-lipf
+  kind: fund
+  aliases:
+  - LIPF
+  - Local Innovation Partnerships Fund
+  from_map: true
+- name: Leeds South Bank
+  region: wy
+  scheme_id: wy-leeds-south-bank
+  kind: site
+  aliases:
+  - South Bank new town
+  from_map: true
+- name: Bradford City Village and Southern Gateway
+  region: wy
+  scheme_id: wy-bradford-city-village
+  kind: site
+  aliases:
+  - City Village
+  - Southern Gateway
+  - Bradford new station
+  from_map: true
+- name: Wakefield city centre masterplan
+  region: wy
+  scheme_id: wy-wakefield-city-centre
+  kind: site
+  from_map: true
+- name: Calderdale New Garden Communities and Clifton Business Park
+  region: wy
+  scheme_id: wy-calderdale-garden-communities
+  kind: site
+  aliases:
+  - Clifton Business Park
+  - Woodhouse
+  - Thornhills
+  - A641
+  from_map: true
