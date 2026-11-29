@@ -5,6 +5,9 @@ What gets read (plain-code triage first; Claude only sees what passes):
   - tier 1 reports: the first two pages are scanned with the theme rules; read in full only if they match a
     theme, a tracked scheme, or £5m or more. Very large packs are split into 25-page sections and only the
     sections that match are read;
+  - then a quick title check: the cheap model looks at each report's title (50 at a time) and only those it
+    says may matter are read in full. Skipped: papers mentioning CPC or a tracked scheme or watch term (always
+    read), and combined packs whose titles say nothing (their sections are checked by the theme rules);
   - tier 1 bodies whose PDFs are refused: the decision wording from the web service, per meeting;
   - tier 2: agenda items whose titles matched the rules, or that the cheap model said yes to.
 
@@ -15,6 +18,10 @@ Usage (from the watcher folder):
     .venv/bin/python scripts/read.py                 # normal daily run (cap 60 reads a day)
     .venv/bin/python scripts/read.py --cap 20        # smaller run
     .venv/bin/python scripts/read.py --dry-run       # show what would be read, don't call Claude
+    .venv/bin/python scripts/read.py --triage-only   # run the quick title check only, and list its choices
+
+The daily limit comes from config/settings.json ("read": {"cap": 60}), with an optional temporary
+"boost" ({"cap": 120, "until": "YYYY-MM-DD"}) for clearing a backlog.
 """
 from __future__ import annotations
 
@@ -32,7 +39,7 @@ from watcher import db as dbm  # noqa: E402
 from watcher.checker import verify_all  # noqa: E402
 from watcher.extract import extract  # noqa: E402
 from watcher.http import Blocked, FetchError  # noqa: E402
-from watcher.reader import Reader, ReaderUnavailable, UsageLimit  # noqa: E402
+from watcher.reader import REPORT_TRIAGE_INSTRUCTIONS, Reader, ReaderUnavailable, UsageLimit  # noqa: E402
 from watcher.sources import ROOT, load_tier1, make_fetcher  # noqa: E402
 from watcher.themes import PROJECT, Rules  # noqa: E402
 
@@ -43,6 +50,9 @@ MAX_TITLE_BATCHES = 10
 NOT_WATCHED = re.compile(r"planning committee|planning applications?|licensing|standards|appointments", re.I)
 
 SCHEMA_SQL = """
+CREATE TABLE IF NOT EXISTS doc_triage (
+    doc_key TEXT PRIMARY KEY, verdict TEXT, label TEXT, run_id INTEGER, created TEXT
+);
 CREATE TABLE IF NOT EXISTS reads (
     key TEXT PRIMARY KEY, source_id TEXT, doc_url TEXT, model TEXT, started TEXT, seconds REAL,
     ok INTEGER, findings INTEGER, kept INTEGER, error TEXT, run_id INTEGER
@@ -110,6 +120,12 @@ def build_units(conn, rules, tiers, t2reg):
                     meeting_id=d["meeting_id"], meeting_date=d["meeting_date"], item=d["item_title"],
                     title=d["title"], doc_url=d["url"])
         always = d["kind"] in ("minutes", "decisions")
+        doc_key = f"{d['url']}#{d['sha256'][:12]}"
+        head_scan = rules.scan("\n".join(pages[:2]) + "\n" + (d["title"] or "") + "\n" + (d["item_title"] or ""), region)
+        # Read without the title check: CPC, tracked schemes and watch terms; and packs whose title says nothing.
+        bypass = bool(head_scan.themes.get("watch_for_us") or head_scan.schemes or head_scan.watch
+                      or (not d["item_title"] and PACK.search(d["title"] or ""))
+                      or MINUTES.search(f"{d['item_title'] or ''} {d['title'] or ''}"))   # minutes: always read
         if NOT_WATCHED.search(f"{d['title']} {d['item_title'] or ''}"):
             continue          # WATCHER.md: don't watch planning, licensing, standards or appointments
         if not always:
@@ -125,7 +141,8 @@ def build_units(conn, rules, tiers, t2reg):
             key = f"{d['url']}#{d['sha256'][:12]}#p{part[0][0]}"
             alt = {n: layout[n - 1] for n, _ in part if n - 1 < len(layout)}
             add(dict(base, key=key, pages=part, alt=alt, cpc=bool(scan.themes.get("watch_for_us")),
-                     rank=(1 if always else 2)))
+                     rank=(1 if always else 2), doc_key=doc_key,
+                     bypass=bypass or bool(scan.themes.get("watch_for_us") or scan.schemes or scan.watch)))
 
     # Tier 1 bodies whose PDFs are refused: decision wording per meeting
     for sid, b in bodies.items():
@@ -200,6 +217,61 @@ def load_tier2_pages(conn, fetcher, unit):
     return [(n, t) for n, t in enumerate(pages[:CHUNK * 2], 1)]     # local papers: first 50 pages at most
 
 
+MINUTES = re.compile(r"^\s*(item\s*[\w.()]*\s*[-–:]?\s*)?minutes of\b", re.I)
+PACK = re.compile(r"\b(agenda|pack|papers|frontsheet|public reports?)\b", re.I)
+MAX_REPORT_BATCHES = 20
+
+
+def daily_cap(override=None) -> int:
+    if override is not None:
+        return override
+    cfg = json.loads((ROOT / "config" / "settings.json").read_text()).get("read", {})
+    boost = cfg.get("boost") or {}
+    if boost.get("until") and dt.date.today().isoformat() <= boost["until"]:
+        return int(boost.get("cap", cfg.get("cap", 60)))
+    return int(cfg.get("cap", 60))
+
+
+def triage_reports(conn, reader, units, run_id, log):
+    """Quick title check for tier 1 reports. Returns (units to keep, papers checked, papers kept).
+    A paper's verdict is kept, so it's only checked once (a changed paper is checked again)."""
+    verdicts = {r[0]: r[1] for r in conn.execute("SELECT doc_key, verdict FROM doc_triage")}
+    pending, labels = [], {}
+    for u in units:
+        if u.get("rank") == 2 and not u.get("bypass") and u["doc_key"] not in verdicts and u["doc_key"] not in labels:
+            labels[u["doc_key"]] = f"{u['body']}: {u['item'] or 'no item title'}: {u['title'] or ''}"[:220]
+            pending.append(u["doc_key"])
+    checked = kept = 0
+    failed = False
+    for i in range(0, min(len(pending), TITLE_BATCH * MAX_REPORT_BATCHES), TITLE_BATCH):
+        batch = pending[i:i + TITLE_BATCH]
+        try:
+            yes, secs = reader.triage_titles([labels[k] for k in batch], instructions=REPORT_TRIAGE_INSTRUCTIONS)
+        except UsageLimit:
+            raise
+        except Exception as e:                         # noqa: BLE001 - fall back to reading as before
+            log.append(f"report title check failed: {e}")
+            failed = True
+            break
+        yes = set(yes)
+        for n, k in enumerate(batch, 1):
+            verdict = "yes" if n in yes else "no"
+            verdicts[k] = verdict
+            conn.execute("INSERT OR REPLACE INTO doc_triage VALUES (?,?,?,?,?)", (k, verdict, labels[k], run_id, dbm.now()))
+        conn.execute("INSERT OR REPLACE INTO reads (key, model, started, seconds, ok, findings, run_id) VALUES (?,?,?,?,?,?,?)",
+                     (f"triage:reports:{run_id}:{i}", "haiku", dbm.now(), secs, 1, len(yes), run_id))
+        conn.commit()
+        checked += len(batch)
+        kept += len(yes)
+
+    def keep(u):
+        if u.get("rank") != 2 or u.get("bypass"):
+            return True
+        v = verdicts.get(u["doc_key"])
+        return v == "yes" or (v is None and failed)   # not checked yet: wait for the next run, unless the check broke
+    return [u for u in units if keep(u)], checked, kept
+
+
 def triage_maybes(conn, reader, run_id, log):
     rows = conn.execute("""SELECT source_id, meeting_id, title FROM items WHERE source_id LIKE 't2:%'
                            AND triage='maybe' ORDER BY first_seen DESC""").fetchall()
@@ -226,7 +298,8 @@ def triage_maybes(conn, reader, run_id, log):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cap", type=int, default=60, help="maximum reads today (default 60)")
+    ap.add_argument("--cap", type=int, default=None, help="maximum reads today (default: config/settings.json)")
+    ap.add_argument("--triage-only", action="store_true", help="run the quick title check only and list its choices")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-title-triage", action="store_true", help="skip the cheap-model title triage this run")
     args = ap.parse_args()
@@ -245,7 +318,7 @@ def main() -> int:
     today = dt.date.today().isoformat()
     used = conn.execute("SELECT COUNT(*) FROM reads WHERE started LIKE ? AND key NOT LIKE 'triage:%' AND ok=1",
                         (today + "%",)).fetchone()[0]
-    budget = max(0, args.cap - used)
+    budget = max(0, daily_cap(args.cap) - used)
     # WATCHER.md section 10: if the last run hit the plan's usage limit, cut back in this order:
     # 1. local council (tier 2) reads; 2. tier 1 reports to their first two pages; never tier 1 minutes.
     last = conn.execute("SELECT notes FROM runs WHERE job='read' AND finished IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
@@ -277,6 +350,25 @@ def main() -> int:
         print(log[-1])
         return 0
     units = build_units(conn, rules, tiers, t2reg)
+    try:
+        units, n_checked, n_kept = triage_reports(conn, reader, units, run_id, log)
+    except UsageLimit as e:
+        log.append(f"USAGE LIMIT reached during the report title check; nothing read this run. ({e})")
+        conn.execute("UPDATE runs SET finished=?, notes=? WHERE id=?", (dbm.now(), "\n".join(log), run_id))
+        conn.commit()
+        print(log[-1])
+        return 0
+    if args.triage_only:
+        rows = conn.execute("SELECT verdict, label FROM doc_triage WHERE run_id=? ORDER BY verdict DESC, label",
+                            (run_id,)).fetchall()
+        for r in rows:
+            print(f"  {r['verdict']:<4} {r['label']}")
+        print(f"\nTitle check: {n_checked} papers checked, {n_kept} worth reading. {len(units)} units would be read "
+              f"(at {budget} a day).")
+        conn.execute("UPDATE runs SET finished=?, notes=? WHERE id=?",
+                     (dbm.now(), f"Title check only: {n_checked} checked, {n_kept} worth reading.", run_id))
+        conn.commit()
+        return 0
     if backing_off:
         units = [u for u in units if u["tier"] != "local"]
     fetcher = make_fetcher()
@@ -337,7 +429,8 @@ def main() -> int:
     if hit_limit:
         print(log[-1])
     summary = (("USAGE LIMIT: stopped early. " if hit_limit else "") + f"Read {reads} documents in {minutes:.0f} min: {kept_total} findings verified, {dropped_total} dropped. "
-               f"Title triage: {n_batches} batches, {n_yes} said yes. {left} waiting for the next run.")
+               f"Title triage: {n_batches} batches, {n_yes} said yes. Report title check: {n_checked} checked, "
+               f"{n_kept} worth reading. {left} waiting for the next run.")
     conn.execute("UPDATE runs SET finished=?, notes=? WHERE id=?", (dbm.now(), summary + "\n" + "\n".join(log[-200:]), run_id))
     conn.commit()
     print("\n" + summary)

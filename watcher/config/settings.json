@@ -13,5 +13,13 @@
     "max_per_region": 6,
     "alert_money_gbp_m": 50,
     "map_url": "https://vasantchariai-dev.github.io/uk-intel-map-v2/"
+  },
+  "read": {
+    "cap": 60,
+    "boost": {
+      "cap": 120,
+      "until": "2026-12-06",
+      "why": "clearing the backlog after six bodies were switched to full reading on 2026-11-29"
+    }
   }
 }
