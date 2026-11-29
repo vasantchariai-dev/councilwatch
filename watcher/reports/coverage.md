@@ -6,7 +6,7 @@ Phase 1, run 27 November 2026; regions updated 28 November 2026. All requests ho
 
 Updated 28 November 2026 to follow CPC's regions map: **8 priority regions** and **5 regions we're watching**. Milton Keynes, Greater Manchester and Liverpool City Region were added that day.
 
-- **Tier 1 (13 bodies):** 12 return their last three meetings with document links. Cardiff Capital Region is skipped for now.
+- **Tier 1 (13 bodies):** all 13 are read in full from 29 November 2026. Cardiff Capital Region's site and the five hosted ModernGov sites that refused papers (York and North Yorkshire, Milton Keynes, North East, West Yorkshire, Liverpool City Region) were re-tested that day and now work.
   - **Read in full (7):** SYMCA, WMCA, EMCCA, Glasgow, Belfast, Tees Valley and Greater Manchester.
   - **Titles and decisions only, because every PDF is refused (5):** York and North Yorkshire, Milton Keynes, North East, West Yorkshire and Liverpool City Region. Where the site publishes decision wording (Milton Keynes, North East), the watcher still captures the decisions.
 - **Tier 2:** 59 of 89 councils covered (66%).
@@ -23,18 +23,18 @@ Priority regions first, then the regions we're watching.
 | Region | Tier | Body | System | Last 3 meetings + links | PDFs download | Notes |
 |---|---|---|---|---|---|---|
 | wm | priority | WMCA | ModernGov | yes | yes (item PDFs) | Brief's IDs 156, 252, 264 and 134 are archived or expired. No bot check met; Playwright not needed so far. |
-| ccr | priority | South East Wales CJC | WordPress | **no** | **no** | HTTP 403 on the whole site. **Skipped for now.** |
+| ccr | priority | South East Wales CJC | WordPress | yes | yes | Open again 2026-11-29. Corporate Joint Committee, Regional Transport and Strategic Development sub-committees. |
 | gcr | priority | GCR Cabinet | Northgate | yes | yes | bodyid 1827 confirmed. |
 | bel | priority | Belfast City Council | ModernGov | yes | yes | 165, 163, plus Council 164. The server is slow (up to 2 minutes per meeting). |
 | sy | priority | SYMCA | ModernGov | yes (Mayor's Economic Advisory Council has had no meetings in 12 months) | yes (item PDFs) | Brief's IDs 199 and 200 have expired. Enhanced Partnership Board 225 added (bus). |
 | em | priority | EMCCA | ModernGov | yes | yes (item PDFs) | All six IDs from the brief are active. |
-| yny | priority | YNYCA | ModernGov (hosted) | yes | **no, 403** | Cabinet 138, Business Board 142, Transport Advisory Board 168. |
-| mk | priority | Milton Keynes City Council | ModernGov (hosted) | yes | **no, 403** | Cabinet 139, Council 138, Delegated Decisions 154, Environment & Place Scrutiny 585. Decision wording available. |
-| ne | watching | North East MSA | ModernGov (hosted) | yes | **no, 403** | Cabinet 137, Scrutiny 143, Audit 152. Decision wording available. |
-| wy | watching | WYCA | ModernGov (hosted) | yes | **no, 403** | Brief's thematic committees are archived. Now watching 133, 270, 150, 247, 263, 271. |
+| yny | priority | YNYCA | ModernGov (hosted) | yes | yes (from 2026-11-29) | Cabinet 138, Business Board 142, Transport Advisory Board 168. |
+| mk | priority | Milton Keynes City Council | ModernGov (hosted) | yes | yes (from 2026-11-29) | Cabinet 139, Council 138, Delegated Decisions 154, Environment & Place Scrutiny 585. Decision wording available. |
+| ne | watching | North East MSA | ModernGov (hosted) | yes | yes (from 2026-11-29) | Cabinet 137, Scrutiny 143, Audit 152. Decision wording available. |
+| wy | watching | WYCA | ModernGov (hosted) | yes | yes (from 2026-11-29) | Brief's thematic committees are archived. Now watching 133, 270, 150, 247, 263, 271. |
 | gm | watching | GMCA | ModernGov | yes | yes | GMCA 136, Bee Network 442, Investment Sub-Committee 477, Housing, Planning and Infrastructure Commission 255, Resources 210, Scrutiny 424. |
 | tv | watching | TVCA | WordPress pages | yes | yes | Cabinet, Business Board, Freeport Board, Transport, Scrutiny, Audit, STDC. No "Investment Panel" page. |
-| lcr | watching | LCRCA | ModernGov (hosted) | yes | **no, 403** | Combined Authority 364, Transport 362, Innovation Zone Board 453, Scrutiny 365. Most cabinet boards listed haven't met in a year. |
+| lcr | watching | LCRCA | ModernGov (hosted) | yes | yes (from 2026-11-29) | Combined Authority 364, Transport 362, Innovation Zone Board 453, Scrutiny 365. Most cabinet boards listed haven't met in a year. |
 
 Full detail with links: [tier1_check.md](tier1_check.md). Committee config: [../config/tier1.json](../config/tier1.json).
 

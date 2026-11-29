@@ -26,17 +26,25 @@
       "region": "ccr",
       "body": "South East Wales CJC",
       "adapter": "wordpress",
-      "status": "needs_manual",
-      "status_note": "HTTP 403 on every page of www.cardiffcapitalregion.wales, including the home page (2026-11-27).",
+      "status_note": "Site refused every page on 2026-11-27; re-tested 2026-11-29 and it loads. robots.txt only rules out wp-admin.",
       "committees": {
         "cjc": {
-          "title": "Corporate Joint Committee and sub-committees",
-          "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/"
+          "title": "Corporate Joint Committee",
+          "url": "https://cardiffcapitalregion.wales/about-ccr/governance-papers/"
+        },
+        "transport": {
+          "title": "Regional Transport Sub-Committee",
+          "url": "https://www.cardiffcapitalregion.wales/committees-and-meetings/meetings-of-the-regional-transport-sub-committee/"
+        },
+        "strategic-development": {
+          "title": "Strategic Development Sub-Committee",
+          "url": "https://www.cardiffcapitalregion.wales/committees-and-meetings/meetings-of-the-strategic-development-sub-committee/"
         }
       },
-      "mode": "skip",
-      "mode_note": "Whole site refuses the watcher. Skipped for now; access request drafted in outreach/, not sent.",
-      "tier": "priority"
+      "mode": "full",
+      "mode_note": "Watched in full from 2026-11-29: the CJC page and the transport and strategic development sub-committees.",
+      "tier": "priority",
+      "documents_status": "ok"
     },
     {
       "region": "gcr",
@@ -112,9 +120,9 @@
         "142": "Business Board",
         "168": "Transport Advisory Board"
       },
-      "documents_status": "blocked",
-      "documents_note": "Meetings and document lists come through the web service, but every PDF on yorknorthyorks-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
-      "mode": "titles_only",
+      "documents_status": "ok",
+      "documents_note": "Meetings and document lists come through the web service, but every PDF on yorknorthyorks-ca.moderngov.co.uk returns HTTP 403 (2026-11-27). Re-tested 2026-11-29: PDFs now download, so switched from titles only to full.",
+      "mode": "full",
       "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
       "tier": "priority"
     },
@@ -129,9 +137,9 @@
         "154": "Delegated Decisions",
         "585": "Environment & Place Scrutiny Committee"
       },
-      "documents_status": "blocked",
-      "documents_note": "Web service works and gives decision wording; every PDF on milton-keynes.moderngov.co.uk returns HTTP 403 (2026-11-28).",
-      "mode": "titles_only",
+      "documents_status": "ok",
+      "documents_note": "Web service works and gives decision wording; every PDF on milton-keynes.moderngov.co.uk returns HTTP 403 (2026-11-28). Re-tested 2026-11-29: PDFs now download, so switched from titles only to full.",
+      "mode": "full",
       "mode_note": "PDFs refused (403). Watch meeting dates, item titles and decision wording only.",
       "tier": "priority"
     },
@@ -148,9 +156,9 @@
       "extra_pages": [
         "https://www.northeast-ca.gov.uk/governance/delegated-decisions"
       ],
-      "documents_status": "blocked",
-      "documents_note": "Meetings and document lists come through the web service, but every PDF on northeast-ca.moderngov.co.uk returns HTTP 403 (2026-11-27).",
-      "mode": "titles_only",
+      "documents_status": "ok",
+      "documents_note": "Meetings and document lists come through the web service, but every PDF on northeast-ca.moderngov.co.uk returns HTTP 403 (2026-11-27). Re-tested 2026-11-29: PDFs now download, so switched from titles only to full.",
+      "mode": "full",
       "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
       "tier": "watching"
     },
@@ -173,9 +181,9 @@
         "138": "Transport Committee (archived)",
         "225": "Place, Regeneration & Housing (archived)"
       },
-      "documents_status": "blocked",
-      "documents_note": "Meetings and document lists come through the web service, but every PDF on westyorkshire.moderngov.co.uk returns HTTP 403 (2026-11-27).",
-      "mode": "titles_only",
+      "documents_status": "ok",
+      "documents_note": "Meetings and document lists come through the web service, but every PDF on westyorkshire.moderngov.co.uk returns HTTP 403 (2026-11-27). Re-tested 2026-11-29: PDFs now download, so switched from titles only to full.",
+      "mode": "full",
       "mode_note": "PDFs refused (403). Watch meeting dates and agenda item titles only; access request drafted in outreach/, not sent.",
       "tier": "watching"
     },
@@ -246,9 +254,9 @@
         "453": "Innovation Zone Programme Management Board",
         "365": "Overview and Scrutiny Committee"
       },
-      "documents_status": "blocked",
-      "documents_note": "Every PDF on liverpoolcityregion-ca.moderngov.co.uk returns HTTP 403 (2026-11-28). Most cabinet boards listed have not met in the last year.",
-      "mode": "titles_only",
+      "documents_status": "ok",
+      "documents_note": "Every PDF on liverpoolcityregion-ca.moderngov.co.uk returns HTTP 403 (2026-11-28). Most cabinet boards listed have not met in the last year. Re-tested 2026-11-29: PDFs now download, so switched from titles only to full.",
+      "mode": "full",
       "mode_note": "PDFs refused (403). Watch meeting dates and item titles only.",
       "tier": "watching"
     }
