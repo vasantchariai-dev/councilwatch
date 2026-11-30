@@ -1,0 +1,262 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "ccr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "ccr-metro-central",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "finding_id": "d27dcafa6a81",
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-aberthaw",
+      "changes": {
+        "status": "The CJC approved the recommendations in the report (content exempt).",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: Aberthaw Update and CCR Energy Action Plan",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/item-3-minutes-of-the-previous-meeting.pdf#page=8"
+      },
+      "evidence": {
+        "quote": "the public and press be asked to leave the meeting during discussion of the remaining items of business because exempt information",
+        "page": 8,
+        "finding_id": "0d4b7dea943d",
+        "summary": "In exempt session, the CJC considered an update on Aberthaw and the CCR Energy Action Plan, and approved the report's recommendations. The content is exempt and is not disclosed; earlier in the meeting it was noted that reviews of CCR Energy Ltd's procurement and related legal action were ongoing."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "ccr-wider-investment-fund",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "finding_id": "d27dcafa6a81",
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-northern-valleys",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "finding_id": "d27dcafa6a81",
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-investment-zone",
+      "changes": {
+        "status": "Noted the exercise of the July 2026 delegation and delegated authority to the Strategic Director of Regional Growth to approve business cases, enter into contracts and implement them under the Schedule of Delegations in Appendix 1 until 31 March 2029.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: Investment Zone Delegation Scheme",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=3"
+      },
+      "evidence": {
+        "quote": "delegated authority to the Strategic Director of Regional Growth as Senior Responsible Officer for the IZ Programme",
+        "page": 3,
+        "finding_id": "832b7c4930c2",
+        "summary": "The Committee noted how the delegation it approved in July 2026 had been used and gave new delegated authority to the Strategic Director of Regional Growth, as Senior Responsible Officer for the Investment Zone Programme. That officer can now approve business cases, enter into contracts and implement approved business cases until 31 March 2029, in consultation with the Programme Board and the Leaders of Cardiff and Newport Councils."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "ccr-local-growth-fund",
+      "name": "Local Growth Fund",
+      "region": "ccr",
+      "status": "From 1 April 2027 the South East Wales CJC will take over as regional strategic lead for the UK Local Growth Fund, receiving its allocation directly from Welsh Government and leading prioritisation, selection and portfolio management. Welsh Government has allocated £260m of the £546.5m Welsh LGF to South East Wales over 2026/27 to 2028/29, with Rhondda Cynon Taf County Borough Council continuing to provide administration.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: Local Growth Fund",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=193"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Government have allocated £260m of LGF to South-East Wales across the three financial years 2026/27, 2027/28 and 2028/29.",
+        "page": 193,
+        "finding_id": "b46d642e49c8"
+      }
+    },
+    {
+      "id": "ccr-deeptech",
+      "name": "DeepTech",
+      "region": "ccr",
+      "status": "Agreed with Officers' recommendations as per report (details exempt from publication).",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: DeepTech - Full Business Case",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "NOTE: This decision is exempt from publication because it contains information of the kind described in paragraphs 14",
+        "page": 5,
+        "finding_id": "960e1c461f8a"
+      }
+    },
+    {
+      "id": "ccr-local-innovation-partnership-fund",
+      "name": "Local Innovation Partnership Fund",
+      "region": "ccr",
+      "status": "With 80% of the City Deal fund committed, future performance reports are expected to focus on onboarding the Investment Zone, the Local Innovation Partnership Fund, the transport grants, the Local Growth Fund and work with the National Wealth Fund. Separately, the Local Growth Fund is due to be onboarded from April 2027.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/item-3-minutes-of-the-previous-meeting.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the emphasis in the future quarterly Performance Reports was likely to move towards the onboarding of the Investment Zone, the Local Innovation Partnership Fund",
+        "page": 3,
+        "finding_id": "79d1406cd734"
+      }
+    },
+    {
+      "id": "ccr-local-growth-fund-lgf",
+      "name": "Local Growth Fund (LGF)",
+      "region": "ccr",
+      "status": "Approved in principle the LGF governance, programme and financial management arrangements from 1 April 2027; delegated submission of the draft LGF Delivery Plan to Welsh Government by 30 November 2026; delegated authority to contract with Rhondda Cynon Taf CBC to support LGF administration in 2027/28 and 2028/29.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: Local Growth Fund",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "noted the progress made in the transition of the Local Growth Fund to SEWCJC for 2027/28 onwards",
+        "page": 2,
+        "finding_id": "3995247eafc6"
+      }
+    },
+    {
+      "id": "ccr-national-wealth-fund-strategic-partnership",
+      "name": "National Wealth Fund Strategic Partnership",
+      "region": "ccr",
+      "status": "Agreed with Officers' recommendations as per report (details exempt from publication).",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: National Wealth Fund – Strategic Partnership Update",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "National Wealth Fund – Strategic Partnership Update It was resolved that the South East Wales Corporate Joint Committee",
+        "page": 3,
+        "finding_id": "ddbf08380347"
+      }
+    },
+    {
+      "id": "ccr-caerphilly-interchange",
+      "name": "Caerphilly Interchange",
+      "region": "ccr",
+      "status": "Caerphilly Interchange, one of four strategic projects in the plan, was estimated to be over budget. Value engineering had brought costs down significantly, with the aim of bringing the project back within budget.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "Caerphilly Interchange was estimated to be over budget. However, the project was being managed and value engineering had brought costs down significantly",
+        "page": 3,
+        "finding_id": "6b9184296799"
+      }
+    },
+    {
+      "id": "ccr-cynon-gateway-link-road",
+      "name": "Cynon Gateway Link Road",
+      "region": "ccr",
+      "status": "The cost profile of the Cynon Gateway Link Road, a strategic project, changed after a significant change to its procurement strategy intended to remove risks early. Officers said this was likely to improve delivery of the scheme.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "the change in cost profile was due to a significant change to the procurement strategy for the project",
+        "page": 3,
+        "finding_id": "8c71d4f45627"
+      }
+    },
+    {
+      "id": "ccr-old-green-scheme-newport",
+      "name": "Old Green scheme, Newport",
+      "region": "ccr",
+      "status": "Risks had been identified for the Old Green scheme in Newport, and measures were being taken to bring it back within its timeframe. A member argued that, as a nationally recognised Burns scheme, it should have its own dedicated funding stream, and a follow-up meeting with the Deputy Transport Minister was proposed.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "Old Green being one of the wider Burns nationally recognised schemes and made the point that it should therefore have its own dedicated funding stream",
+        "page": 3,
+        "finding_id": "e0ebed705d13"
+      }
+    }
+  ]
+}

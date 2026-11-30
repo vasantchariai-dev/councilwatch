@@ -1,0 +1,866 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "em",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "em-lipf",
+      "changes": {
+        "status": "The Board noted the bid's success and that EMCCA would not be accountable body. It noted that up to £3.2m of EMIZ revenue funding for the Connected Factories Project was already allocated, and approved EMCCA's participation with authority to accept up to £1.33m. It also approved the Innovation Advisory Board as the oversight body, noted a Triple Helix Partner Board, and agreed to engage on future devolution of LIPF funding.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Local innovation partnership fund",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=3"
+      },
+      "evidence": {
+        "quote": "Board of the successful £20m Local Innovation Partnership Fund bid and outlined the contractual, financial and governance arrangements",
+        "page": 3,
+        "finding_id": "d58c63b9c7a3",
+        "summary": "The minutes of the 12 October 2026 Board record that EMCCA won a £20m, five-year Local Innovation Partnership Fund bid for the Advanced Manufacturing for Clean Energy cluster. The fund covers four projects (high-integrity manufacturing, hybrid-electric propulsion, connected factories and business acceleration), with UKRI contracting directly with lead universities and EMCCA receiving up to £1.33m."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-investment-zone",
+      "changes": {
+        "status": "That the Invest East Midlands partnership operating model and Business Plan be endorsed as set out in the report.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Invest east midlands",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+      },
+      "evidence": {
+        "quote": "building on collaboration already established between EMCCA, local authorities, investment promotion agencies, the East Midlands Freeport and the East Midlands Investment Zone",
+        "page": 3,
+        "finding_id": "4b53a3d76a13",
+        "summary": "The Investment Committee endorsed the Invest East Midlands partnership operating model and Business Plan, which aims to present the region as a single investment destination. It builds on joint working between EMCCA, local authorities, investment promotion agencies, the Freeport and the Investment Zone, and an Inward Investment Strategy is to be commissioned."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-freeport",
+      "changes": {
+        "status": "That the Invest East Midlands partnership operating model and Business Plan be endorsed as set out in the report.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Invest east midlands",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+      },
+      "evidence": {
+        "quote": "building on collaboration already established between EMCCA, local authorities, investment promotion agencies, the East Midlands Freeport and the East Midlands Investment Zone",
+        "page": 3,
+        "finding_id": "4b53a3d76a13",
+        "summary": "The Investment Committee endorsed the Invest East Midlands partnership operating model and Business Plan, which aims to present the region as a single investment destination. It builds on joint working between EMCCA, local authorities, investment promotion agencies, the Freeport and the Investment Zone, and an Inward Investment Strategy is to be commissioned."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-ratcliffe",
+      "changes": {
+        "status": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "East Midlands Investment Zone: A £160 million, ten-year programme supporting advanced manufacturing and clean energy.",
+        "page": 20,
+        "finding_id": "6f72f21fb4e6",
+        "summary": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-step-fusion",
+      "changes": {
+        "status": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "Develop programmes and innovation facilities that enable East Midlands firms and research institutions to win a greater share of STEP, SMR and hydrogen R&D",
+        "page": 20,
+        "finding_id": "ab579ec92e9e",
+        "summary": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-trent-supercluster",
+      "changes": {
+        "status": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "Develop programmes and innovation facilities that enable East Midlands firms and research institutions to win a greater share of STEP, SMR and hydrogen R&D",
+        "page": 20,
+        "finding_id": "ab579ec92e9e",
+        "summary": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-connected-factories",
+      "changes": {
+        "status": "The Board noted the bid's success and that EMCCA would not be accountable body. It noted that up to £3.2m of EMIZ revenue funding for the Connected Factories Project was already allocated, and approved EMCCA's participation with authority to accept up to £1.33m. It also approved the Innovation Advisory Board as the oversight body, noted a Triple Helix Partner Board, and agreed to engage on future devolution of LIPF funding.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Local innovation partnership fund",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=3"
+      },
+      "evidence": {
+        "quote": "Board of the successful £20m Local Innovation Partnership Fund bid and outlined the contractual, financial and governance arrangements",
+        "page": 3,
+        "finding_id": "d58c63b9c7a3",
+        "summary": "The minutes of the 12 October 2026 Board record that EMCCA won a £20m, five-year Local Innovation Partnership Fund bid for the Advanced Manufacturing for Clean Energy cluster. The fund covers four projects (high-integrity manufacturing, hybrid-electric propulsion, connected factories and business acceleration), with UKRI contracting directly with lead universities and EMCCA receiving up to £1.33m."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-energy-plans",
+      "changes": {
+        "status": "The Board endorsed the Plans and Digital Twin as the strategic evidence base and supported their use by EMCCA and local authorities. The Green Growth Advisory Board will provide initial oversight, and any future funding or delivery will come back separately for approval.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Endorsement of the EMCCA local area energy plan (and digital twin)",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=4"
+      },
+      "evidence": {
+        "quote": "the Plans provided a strategic evidence base rather than a fully funded delivery programme",
+        "page": 4,
+        "finding_id": "f928bda14c10",
+        "summary": "The Board endorsed the Regional Energy Plan, eight Local Area Energy Plans and an associated Digital Twin as the strategic evidence base for regional energy planning. Priorities include retrofit, heat pumps, heat networks, electric vehicle charging and renewables, but the Plans are not a funded delivery programme."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-alstom",
+      "changes": {
+        "status": "The Mayor highlighted a £1 billion investment in Alstom in Derby, announced during a visit by the Secretary of State for Transport. It will support the manufacture of 29 new trains for TransPennine Express, more than 350 skilled jobs, 40 apprentices and 40 students.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Mayoral update",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=2"
+      },
+      "evidence": {
+        "quote": "The investment would support the manufacture of 29 new trains for TransPennine Express, more than 350 highly skilled jobs in Derby",
+        "page": 2,
+        "finding_id": "9ebf8f015ff3",
+        "summary": "The Mayor highlighted a £1 billion investment in Alstom in Derby, announced during a visit by the Secretary of State for Transport. It will support the manufacture of 29 new trains for TransPennine Express, more than 350 skilled jobs, 40 apprentices and 40 students."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-becketwell",
+      "changes": {
+        "status": "The Board approved pipeline admission for Becketwell and Peak Resort and invited Final Business Cases. It endorsed the Business Rate Retention Zone submission and delegated authority to respond to MHCLG clarifications.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Investment fund - project pipeline entry",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=8"
+      },
+      "evidence": {
+        "quote": "That the admission of the Becketwell Office Development and the Peak Resort project to the EMCCA Investment Pipeline be approved.",
+        "page": 8,
+        "finding_id": "ecd6eaff1e68",
+        "summary": "The Board admitted the Becketwell Office Development in Derby and Peak Resort enabling infrastructure near Chesterfield to the Investment Pipeline, which is not a funding commitment. It also noted that EMCCA's Business Rate Retention Zone proposal was submitted to MHCLG on 30 September 2026."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-peak-resort",
+      "changes": {
+        "status": "The Investment Committee is recommended to approve £3,111,511 of EMCCA Investment Fund capital for enabling infrastructure at the Peak Resort site near Chesterfield, following endorsement by the Investment Panel on 17 November 2026. The money would fund about 0.95 kilometres of adoptable-standard access road and utilities to unlock Phase One plots and around £20 million of immediate private investment.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Investment Fund - Project for Approval",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4805#page=3"
+      },
+      "evidence": {
+        "quote": "fund approximately 0.95 kilometres of adoptable-standard access road and associated utility infrastructure, intended to unlock the Phase One development plots",
+        "page": 3,
+        "finding_id": "e15ea15e6996",
+        "summary": "The Investment Committee is recommended to approve £3,111,511 of EMCCA Investment Fund capital for enabling infrastructure at the Peak Resort site near Chesterfield, following endorsement by the Investment Panel on 17 November 2026. The money would fund about 0.95 kilometres of adoptable-standard access road and utilities to unlock Phase One plots and around £20 million of immediate private investment."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "em-brrz",
+      "changes": {
+        "status": "The Board approved pipeline admission for Becketwell and Peak Resort and invited Final Business Cases. It endorsed the Business Rate Retention Zone submission and delegated authority to respond to MHCLG clarifications.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Investment fund - project pipeline entry",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=8"
+      },
+      "evidence": {
+        "quote": "That the admission of the Becketwell Office Development and the Peak Resort project to the EMCCA Investment Pipeline be approved.",
+        "page": 8,
+        "finding_id": "ecd6eaff1e68",
+        "summary": "The Board admitted the Becketwell Office Development in Derby and Peak Resort enabling infrastructure near Chesterfield to the Investment Pipeline, which is not a funding commitment. It also noted that EMCCA's Business Rate Retention Zone proposal was submitted to MHCLG on 30 September 2026."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-visitor-economy",
+      "changes": {
+        "status": "The Board approved the Framework as the long-term strategic framework and a material consideration for future visitor economy proposals. Future funding remains subject to the Single Assurance Framework.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Visitor economy strategic framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=4"
+      },
+      "evidence": {
+        "quote": "presented a ten-year strategic framework to support delivery of the East Midlands Growth Plan ambition to achieve £1bn of additional visitor economy growth",
+        "page": 4,
+        "finding_id": "ff4f4e5c4d73",
+        "summary": "The Board approved a ten-year Visitor Economy Strategic Framework aiming for £1bn of additional visitor economy growth, set against £5.48bn of visitor spending in 2024. Its priorities include access and connectivity, and it notes that no decision has been taken on an Overnight Visitor Levy."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "em-cluster-development-plans-and-12-3m-local-growth",
+      "name": "Cluster Development Plans and £12.3m Local Growth Fund innovation allocation",
+      "region": "em",
+      "status": "The framework lists engagement with the Connected Places Catapult and High Value Manufacturing Catapult as existing cluster development activity. Emerging plans include evidence-led Cluster Development Plans for each high impact sector, appointing cluster lead bodies, and identifying priority projects through a £12.3m Local Growth Fund allocation for innovation and cluster development.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=18"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Engagement with the Connected Places Catapult and High Value Manufacturing Catapult providing access to specialist expertise, national networks and innovation support.",
+        "page": 18,
+        "finding_id": "131e774e0c38"
+      }
+    },
+    {
+      "id": "em-local-growth-fund",
+      "name": "Local Growth Fund",
+      "region": "em",
+      "status": "The £107 million Local Growth Fund funds 18 projects across themes including Innovation and Cluster Development and Business Growth and Development, but it is likely to be withdrawn and replaced by a notional 20% share of regional business rates from 2027-28. LGF commitments would then be funded from general EMCCA resources, and every 1% growth in the taxable base could yield £1.6m in extra income.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4755#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The LGF is a funding source that is likely to be withdrawn and replaced by the Business Rates Allocation from 2027-28.",
+        "page": 10,
+        "finding_id": "2e47baf0c7a2"
+      }
+    },
+    {
+      "id": "em-infinity-technology-centre-infinity-park-derby",
+      "name": "Infinity Technology Centre, Infinity Park Derby",
+      "region": "em",
+      "status": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps em-investment-zone: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "East Midlands Investment Zone: A £160 million, ten-year programme supporting advanced manufacturing and clean energy.",
+        "page": 20,
+        "finding_id": "6f72f21fb4e6"
+      }
+    },
+    {
+      "id": "em-mayoral-transport-fund-mtf",
+      "name": "Mayoral Transport Fund (MTF)",
+      "region": "em",
+      "status": "EMCCA now holds a six-year transport settlement of almost £2.2bn through the consolidated Mayoral Transport Fund, the largest and longest funding commitment the region has had. 2026/27 is the first and smallest year of the programme, and officers flag the challenge of scaling up delivery.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The region now has a six-year settlement totalling almost £2.2bn which is a scale of programme and length of commitment",
+        "page": 5,
+        "finding_id": "345a111228f9"
+      }
+    },
+    {
+      "id": "em-transport-for-city-regions-tcr",
+      "name": "Transport for City Regions (TCR)",
+      "region": "em",
+      "status": "The Transport for City Regions award of £2bn over six years is the largest item in the capital programme, rising from £239m in 2027-28 to £435m in 2031-32. A separate TCR revenue element of £14.38m in 2027-28 will develop the pipeline of transport investment projects and build capacity.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4755#page=18"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "In 2027-28 TCR is £239m rising to £435m by the end of the MTFP period in 2031-32.",
+        "page": 18,
+        "finding_id": "5e51bf41c18d"
+      }
+    },
+    {
+      "id": "em-transitional-seed-capital-fund",
+      "name": "Transitional seed capital fund",
+      "region": "em",
+      "status": "The Autumn Statement allocated EMCCA £27m from the £285m transitional seed capital fund and announced £150m of national capacity funding for devolution preparations. Mayors will also be invited to help design a new £1.5bn borrowing fund from 2028 to support local priorities.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4744#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "EMCCA has been allocated £27m from the £285m transitional seed capital fund.",
+        "page": 4,
+        "finding_id": "2125c1182096"
+      }
+    },
+    {
+      "id": "em-invest-east-midlands",
+      "name": "Invest East Midlands",
+      "region": "em",
+      "status": "That the Invest East Midlands partnership operating model and Business Plan be endorsed as set out in the report.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Invest east midlands",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "building on collaboration already established between EMCCA, local authorities, investment promotion agencies, the East Midlands Freeport and the East Midlands Investment Zone",
+        "page": 3,
+        "finding_id": "4b53a3d76a13"
+      }
+    },
+    {
+      "id": "em-fleet-and-depot-electrification-programmes",
+      "name": "Fleet and depot electrification programmes",
+      "region": "em",
+      "status": "At the October Investment Committee, new business cases for public transport fleet and infrastructure worth over £121m were approved, subject to governance, assurance and legal requirements. These included a package of four fleet and depot electrification programmes to support the move to a fully electric regional fleet.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "new business cases for investment in public transport fleet and infrastructure, with a total value of over £121m, were approved",
+        "page": 5,
+        "finding_id": "40ddfecbb19a"
+      }
+    },
+    {
+      "id": "em-bus-capital-funding-programme",
+      "name": "bus capital funding programme",
+      "region": "em",
+      "status": "Delivery of the Plan's accessibility improvements will form part of a wider bus capital funding programme worth £120.8 million, approved by the committee in June 2026 and endorsed by the Investment Committee in October 2026. The report states this is the value of the wider programme, not a Plan-specific allocation, and no additional funding is sought.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Consultation, Implementation and Adoption of the East Midlands Combined County Authority Bus Network Accessibility Plan",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4784#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Delivery will form part of the wider bus capital funding programme, with a total value of £120.8 million",
+        "page": 6,
+        "finding_id": "9d3197cef52c"
+      }
+    },
+    {
+      "id": "em-rough-sleeping-programme",
+      "name": "Rough Sleeping Programme",
+      "region": "em",
+      "status": "The Board is asked to note a £10.5 million Rough Sleeping Programme allocation for 2027/28–2028/29, comprising £4.42m capital and £6.13m revenue, subject to MHCLG confirmation. Proposals for deploying it will come to the Board in early 2027, and any EMCCA share of the additional £432 million announced nationally at Autumn Budget is still unconfirmed.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Regional Homelessness Action Plan and the establishment of the Homelessness Taskforce",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4759#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Note the £10.5 million Rough Sleeping Programme allocation for 2027/28–2028/29 (£5.1 million in 2027/28), subject to MHCLG confirmation and grant conditions.",
+        "page": 2,
+        "finding_id": "9c4d7fb8a13b"
+      }
+    },
+    {
+      "id": "em-local-growth-fund-programme",
+      "name": "Local Growth Fund Programme",
+      "region": "em",
+      "status": "That the progress to date be noted in addition to the forward look for the Local Growth Fund Programme.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Local growth fund - project update and approvals",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the programme represented a four year £107 million investment designed to support delivery of the East Midlands Growth Plan",
+        "page": 3,
+        "finding_id": "9533f323b231"
+      }
+    },
+    {
+      "id": "em-local-growth-fund-lgf",
+      "name": "Local Growth Fund (LGF)",
+      "region": "em",
+      "status": "The cluster funding comes from EMCCA's Local Growth Fund envelope of £107m, which is £47m revenue and £60m capital. The Investment Committee has aligned LGF thematic funds to Innovation, Scale up and Cluster Development, and the IPF will drive how those funds are commissioned.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4760#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The programme forms part of the approved LGF financial envelope of £107m, comprising £47m revenue funding between 2026/27 and 2028/29",
+        "page": 9,
+        "finding_id": "9184f9115aa7"
+      }
+    },
+    {
+      "id": "em-a50-south-derbyshire-growth-zone",
+      "name": "A50 South Derbyshire Growth Zone",
+      "region": "em",
+      "status": "That the award of £4,103,482 under delegated approval be noted, and that the remaining funding request not endorsed at this stage be noted.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Transport funding decisions",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "That the award of £4,103,482 to Derbyshire County Council for the A50 South Derbyshire Growth Zone under delegated approval be noted",
+        "page": 2,
+        "finding_id": "a48bc69f7143"
+      }
+    },
+    {
+      "id": "em-transitional-seed-capital-funding-good-growth-fu",
+      "name": "Transitional seed (capital) funding / Good Growth Funding",
+      "region": "em",
+      "status": "The Chancellor announced £285m of transitional seed capital funding for 2027-28 to support good growth initiatives and reduce reliance on specific funding pots, and EMCCA's allocation is £26.97m. This has been placed in an earmarked capital reserve pending its programming and deployment.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4755#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Allocations have been notified to qualifying MSA’s and EMCCA’s allocation will be £26.97m.",
+        "page": 3,
+        "finding_id": "33ecfe9af75a"
+      }
+    },
+    {
+      "id": "em-south-derbyshire-growth-zone-sdgz",
+      "name": "South Derbyshire Growth Zone (SDGZ)",
+      "region": "em",
+      "status": "The South Derbyshire Growth Zone A50 road scheme is described as essential to growth at Infinity Park, unlocking up to 4250 homes and 5800 FTE jobs. Regional funding has been used to accelerate the scheme, protecting £49m of Levelling Up Funding that faced a rigid delivery deadline.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "is essential for the growth ambitions for Infinity Park, unlocking up to 4250 new homes and 5800 FTE jobs",
+        "page": 3,
+        "finding_id": "97d5b519776d"
+      }
+    },
+    {
+      "id": "em-thriving-places-fund",
+      "name": "Thriving Places Fund",
+      "region": "em",
+      "status": "No programme-level benefit-cost ratio has been calculated because local programmes, locations and costs are not yet defined. Instead, the case uses illustrative switching values and low, central and high scenarios, including taking forward 8 stalled sites in the central case.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Local Growth Fund - Project update and approvals",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4802#page=31"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A conventional programme-level Benefit-Cost Ratio cannot be calculated robustly at this stage.",
+        "page": 31,
+        "finding_id": "1ede845932be"
+      }
+    },
+    {
+      "id": "em-a60-nottingham-road-junction-mansfield",
+      "name": "A60 Nottingham Road Junction, Mansfield",
+      "region": "em",
+      "status": "That the gap funding of up to £4,000,000 for the completion of the A60 Nottingham Road Junction scheme be approved, subject to finalised costings, recalculation of value for money assessments and completion of an appropriate Grant Funding Agreement with Nottinghamshire County Council.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Transport funding decisions",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "That the gap funding of up to £4,000,000 for the completion of the A60 Nottingham Road Junction scheme be approved",
+        "page": 2,
+        "finding_id": "f61a0268689c"
+      }
+    },
+    {
+      "id": "em-stagecoach-electric-buses",
+      "name": "Stagecoach electric buses",
+      "region": "em",
+      "status": "Stagecoach is deploying 43 electric buses through a £30m financial commitment. The deployment is supported by a £4.4m EMCCA regional allocation.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Stagecoach are deploying 43 electric buses through a £30m financial commitment, supported by a £4.4m EMCCA regional allocation.",
+        "page": 4,
+        "finding_id": "7d10891888d2"
+      }
+    },
+    {
+      "id": "em-darley-abbey-mills-bridge",
+      "name": "Darley Abbey Mills Bridge",
+      "region": "em",
+      "status": "A permanent replacement bridge for pedestrians, cyclists and emergency-access vehicles (Phase 2) is projected to need around £25m of further regional or national investment, and will be the subject of a separate business case. The ITP/Haskoning assessment gives the whole scheme a BCR of between 2.05 and 2.06 on a total cost of £22.55m, while the paper elsewhere puts the potential lifetime cost of both phases at £28.44m.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4799#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Phase 2 of the scheme is projected to require around £25m of further regional or national investment",
+        "page": 4,
+        "finding_id": "16de55ed6d4b"
+      }
+    },
+    {
+      "id": "em-darley-abbey-mills-bridge-phase-1-emergency-work",
+      "name": "Darley Abbey Mills Bridge Phase 1 emergency works",
+      "region": "em",
+      "status": "Investment Committee is recommended to approve £3,184,164 from the Mayoral Transport Fund towards Phase 1 emergency works, which Derby City Council has already carried out at risk: demolition of the unsafe bridge, riverbank stabilisation and reinstatement of the temporary Walter's Walkway crossing. The request is £254,205 lower than at the October meeting, when the decision was deferred, and comprises £3,084,164 of expenditure plus £100,000 contingency.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4798#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approve an allocation of £3,184,164 from the Mayoral Transport Fund towards the eligible costs",
+        "page": 1,
+        "finding_id": "478fe01c03f6"
+      }
+    },
+    {
+      "id": "em-darley-abbey-mills-permanent-replacement-bridge",
+      "name": "Darley Abbey Mills permanent replacement bridge (Phase 2)",
+      "region": "em",
+      "status": "A permanent pedestrian and cycle bridge (Phase 2) has an indicative forecast cost of £21.75m, and no funding package has yet been identified. Construction is not expected to start until Spring 2030 at the earliest, with completion in 2031, and private sector, Section 106, public partner and grant sources will be explored in the Outline Business Case.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4798#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Phase 2 programme costs are indicative only at this stage, with a forecast total cost of £21.75m",
+        "page": 7,
+        "finding_id": "da8e70ffd21e"
+      }
+    },
+    {
+      "id": "em-electric-bus-investment-programme",
+      "name": "Electric Bus Investment Programme",
+      "region": "em",
+      "status": "That the Electric Bus Investment Programme be endorsed, subject to completion of statutory processes, required subsidy control advice and legal, financial and assurance controls; and that further information be provided.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Transport funding decisions",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "That the Electric Bus Investment Programme be endorsed, subject to completion of statutory processes, required subsidy control advice",
+        "page": 2,
+        "finding_id": "cf819e01115c"
+      }
+    },
+    {
+      "id": "em-east-midlands-business-investment-fund",
+      "name": "East Midlands Business Investment Fund",
+      "region": "em",
+      "status": "The financial implications section describes the East Midlands Business Investment Fund as an £8.1m programme, made up of £5.15m capital for business grants and £2.95m revenue, delivered by Nottingham City Council as Accountable Body. It is expected to lever about £19m of private match funding, but the section is inconsistent with the recommendation, which concerns the Thriving Places Fund.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Local Growth Fund – Project update and approvals",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4801#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Business Investment Fund has a total programme value of £8.1m, funded entirely from the approved Local Growth Fund allocation.",
+        "page": 4,
+        "finding_id": "299420cc6dd1"
+      }
+    },
+    {
+      "id": "em-local-transport-delivery-plan-mayoral-transport",
+      "name": "Local Transport Delivery Plan (Mayoral Transport Fund)",
+      "region": "em",
+      "status": "That the regional Local Transport Delivery Plan be endorsed for submission to DfT in accordance with the Mayoral Transport Fund grant conditions.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Local transport delivery plan",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4783#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "seeking endorsement of the regional Local Transport Delivery Plan for submission to the Department for Transport (DfT) as a condition of",
+        "page": 2,
+        "finding_id": "1cab3404399d"
+      }
+    },
+    {
+      "id": "em-east-midlands-strategic-place-partnership-emcca",
+      "name": "East Midlands Strategic Place Partnership (EMCCA and Homes England)",
+      "region": "em",
+      "status": "The Business Plan 2026/27 to 2031/32 was endorsed, the approach to governance, delivery planning, pipeline development and partnership working with Homes England was noted, and the first-year Delivery Plan priorities were endorsed. Endorsement does not commit EMCCA to any new expenditure.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "EMCCA, 2 December 2026: Update on EMCCA's strategic place partnership with homes england",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4766#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "priorities identified in the emerging delivery plan included Buxton, Derby City Centre and Station Quarter, Infinity Garden Village and the South Derbyshire Growth Zone",
+        "page": 2,
+        "finding_id": "5976bd697669"
+      }
+    },
+    {
+      "id": "em-regional-export-growth-and-international-market",
+      "name": "Regional Export Growth and International Market Access Programme",
+      "region": "em",
+      "status": "Officer Key Decision Notice published on the Regional Export Growth and International Market Access Programme; the Board is asked to note it.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Transparent Decision-Making",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4754#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Regional Export Growth and International Market Access Programme",
+        "page": 2,
+        "finding_id": "f48220373a44"
+      }
+    },
+    {
+      "id": "em-foundry-project",
+      "name": "Foundry Project",
+      "region": "em",
+      "status": "Final business case for the Foundry Project approved by Officer Key Decision Notice; the Board is asked to note it.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Transparent Decision-Making",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4754#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approval of the final business case for the Foundry Project",
+        "page": 3,
+        "finding_id": "508d23be06d6"
+      }
+    },
+    {
+      "id": "em-east-midlands-community-energy-fund",
+      "name": "East Midlands Community Energy Fund",
+      "region": "em",
+      "status": "East Midlands Community Energy Fund established by Officer Key Decision Notice; the Board is asked to note it.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Transparent Decision-Making",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4754#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Establishment of the East Midlands Community Energy Fund",
+        "page": 2,
+        "finding_id": "97fceb2c900e"
+      }
+    },
+    {
+      "id": "em-derby-city-led-street-lighting-upgrade",
+      "name": "Derby City LED Street Lighting Upgrade",
+      "region": "em",
+      "status": "Procurement for Derby City's £6.7m LED Street Lighting Upgrade project has progressed and is expected to deliver significant energy savings. The region has also secured DfT Electric Vehicle Pavement Channel Grant funding for residents without off-street parking.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The procurement exercise for Derby City’s £6.7m LED Street Lighting Upgrade project has progressed.",
+        "page": 5,
+        "finding_id": "d9e90ddc1677"
+      }
+    },
+    {
+      "id": "em-energy-efficient-homes-upgrade-programme-eeh-up",
+      "name": "Energy Efficient Homes Upgrade Programme (EEH-UP)",
+      "region": "em",
+      "status": "The Committee noted the update on the East Midlands Retrofit Strategy.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "EMCCA, 2 December 2026: East midlands retrofit strategy - update",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4766#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the award of £100,000 from the MCS Foundation towards a Project Support Officer post",
+        "page": 2,
+        "finding_id": "9ee1ed4ebe57"
+      }
+    },
+    {
+      "id": "em-transport-for-city-regions-programme",
+      "name": "Transport for City Regions programme",
+      "region": "em",
+      "status": "A Transport Investment Programme implementation report is scheduled for the 22 March 2027 meeting. It will update the committee on progress with the Transport for City Regions programme.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Investment Committee Work Programme",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4804#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "To update Committee on the progress of the Transport for City Regions programme.",
+        "page": 1,
+        "finding_id": "6f0de810b57f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "yny",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "yny-transport-settlement",
+      "changes": {
+        "status": "Endorse the Delivery Plan and submit it to DfT before 30 October 2026; approve 2026/27 transport revenue allocations; delegate implementation to the Director of Transport (3 for, 2 abstentions).",
+        "status_date": "2026-11-06"
+      },
+      "source": {
+        "title": "YNYCA, 6 November 2026: Local Transport Delivery Plan",
+        "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=12"
+      },
+      "evidence": {
+        "quote": "submission of the updated Delivery Plan was a condition of the mayoral transport funding being released",
+        "page": 12,
+        "finding_id": "ce7d6c86e21b",
+        "summary": "Cabinet endorsed the Local Transport Delivery Plan for submission to the Department for Transport by 30 October 2026, which is a condition of releasing the mayoral transport funding. It also approved 2026/27 revenue allocations for active travel, EV charging and buses, while highway maintenance allocations with North Yorkshire Council are still being discussed."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "yny-local-growth-fund-capital-allocation",
+      "name": "Local Growth Fund capital allocation",
+      "region": "yny",
+      "status": "Approve £2m in principle for the Scarborough Skills Village and £1m in principle for the York Construction Skills Centre, both subject to Full Business Case; approve a £2m skills capital programme; a report on the remaining £12m is due in early 2027.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Local Growth Fund - Capital Update",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=15"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The funding would come from the region’s £22 million Local Growth Fund capital allocation.",
+        "page": 15,
+        "finding_id": "9fecaaaca886"
+      }
+    },
+    {
+      "id": "yny-local-growth-fund",
+      "name": "Local Growth Fund",
+      "region": "yny",
+      "status": "Cabinet noted the report and the draft Annual Review.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Annual Review for Transport and Economy Directorate 2025-2026",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "securing £40 million for the Local Growth Fund; engagement with approximately 50,000 young people through the Careers Hub",
+        "page": 14,
+        "finding_id": "55ba19237591"
+      }
+    },
+    {
+      "id": "yny-active-travel-fund",
+      "name": "Active Travel Fund",
+      "region": "yny",
+      "status": "That the report be noted.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "YNYCA, 19 November 2026: Active Travel Fund Update",
+          "url": "https://yorknorthyorks-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=2254#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the available £1 million allocation was fully committed across 33 projects throughout the Combined Authority area",
+        "page": 4,
+        "finding_id": "4ba2b577811d"
+      }
+    },
+    {
+      "id": "yny-rural-franchising-pilot",
+      "name": "Rural Franchising Pilot",
+      "region": "yny",
+      "status": "That the report be noted.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "YNYCA, 19 November 2026: Rural Franchising Pilot",
+          "url": "https://yorknorthyorks-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=2254#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "following the award of £564,000 Department for Transport funding in November 2025",
+        "page": 1,
+        "finding_id": "58c8ca513d84"
+      }
+    }
+  ]
+}
