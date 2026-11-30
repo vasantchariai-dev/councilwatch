@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "gcr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [],
+  "new": [
+    {
+      "id": "gcr-gcr-defence-proposition",
+      "name": "GCR Defence proposition",
+      "region": "gcr",
+      "status": "The Cabinet welcomed the presentation and the potential defence proposals, and noted that an update would follow discussions with the MOD.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: GCR Defence proposition - Presentation noted.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT0GZ3#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the MOD planned to increase their direct spend with SMEs by £2.25 billion by 2028 supporting regions with a strong supply chain",
+        "page": 4,
+        "finding_id": "047e78241eb6"
+      }
+    },
+    {
+      "id": "gcr-glasgow-city-region-city-deal-infrastructure-gra",
+      "name": "Glasgow City Region City Deal infrastructure grant",
+      "region": "gcr",
+      "status": "The Cabinet approved the proposed interim infrastructure grant allocations for 2026/27 to each Member Authority, as detailed in the report.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Member Authority Interim Infrastructure grant allocations 2026/27 approved.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT0GZ3#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "it was proposed to distribute an interim grant of £45m and this would be based on Quarter 1 PSR financial data",
+        "page": 2,
+        "finding_id": "cf00c8652465"
+      }
+    },
+    {
+      "id": "gcr-gcr-defence-security-proposition",
+      "name": "GCR Defence & Security Proposition",
+      "region": "gcr",
+      "status": "Actions noted: GEL to lead development of a GCR defence & security proposition (shared via SE); Strathclyde and Glasgow universities' research profiles to be incorporated, with an update to the GEL Board of 5 October 2026; the Defence & Security sub-group to produce an updated GCR defence cluster covering High Value Manufacturing, Data/AI and other MOD technologies; an 'influencing matrix' to be populated; Sir Simon Lister to update co-Chairs on a meeting with senior MOD officials in Glasgow; the GCR Cabinet Chair to consider presenting the GEL defence & security presentation to Cabinet.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: The Defence Sector Opportunity in Glasgow City Region",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT8181Z3Z3#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "GEL should aim for September 2026 to develop a GCR defence & security proposition that meets what the MOD needs",
+        "page": 5,
+        "finding_id": "3f50d938abdb"
+      }
+    },
+    {
+      "id": "gcr-gcr-defence-security-sector-proposition",
+      "name": "GCR Defence & Security Sector Proposition",
+      "region": "gcr",
+      "status": "The Board approved the Defence & Security proposition paper and its recommendations, for recommendation to the GCR Cabinet and presentation to MOD Ministers and senior officials.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: The Defence & Security Sector Proposition for Glasgow City Region",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT810G#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Professor Sir Jim McDonald formally sought the Board’s approval of the paper and its recommendations. The Board approved the paper.",
+        "page": 7,
+        "finding_id": "ab9aea4e90f3"
+      }
+    },
+    {
+      "id": "gcr-gcr-electric-vehicle-charging-infrastructure-evc",
+      "name": "GCR Electric Vehicle Charging Infrastructure (EVCI) concession",
+      "region": "gcr",
+      "status": "The Cabinet noted the report and agreed that a further update would be presented in November 2026.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Electric Vehicle Charging Infrastructure Procurement - Update noted.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT0GZ3#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the process to engage a commercial charge point operator (CPO) to expand the network of EVCI across",
+        "page": 7,
+        "finding_id": "b84ec33b170a"
+      }
+    }
+  ]
+}

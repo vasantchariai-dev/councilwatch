@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "mk",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [],
+  "new": [
+    {
+      "id": "mk-cmk-live-events-venue",
+      "name": "CMK:Live events venue",
+      "region": "mk",
+      "status": "CMK:Live is a planned 4,000-capacity events venue in Central Milton Keynes, expected to cost about c£100m and attract around 370,000 visitors a year while helping to reinvent the Old Bus Station. Detailed planning is expected in mid-2027, construction towards the end of 2028 and opening in late 2030, with an estimated cost benefit ratio of 2:1.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 1 December 2026: Milton Keynes Development Partnership (MKDP) Business Plan 2027-28 Update",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34274#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The latest cost estimates are that this is expected to be in the region of c£100m",
+        "page": 3,
+        "finding_id": "7743d8989a1f"
+      }
+    },
+    {
+      "id": "mk-city-centre-music-and-multipurpose-venue",
+      "name": "city centre music and multipurpose venue",
+      "region": "mk",
+      "status": "MKDP's estimated construction cost for the new 4,000-capacity city centre music and multipurpose venue has risen from approximately £80 million to approximately £100 million as the scope has become clearer. The venue is described as MKDP's major placemaking investment, funded through capital receipts over a ten-year period.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 1 December 2026: Milton Keynes Development Partnership (MKDP) Business Plan 2027-28 Update",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34275#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the estimated construction cost has risen from approximately £80 million to approximately £100 million",
+        "page": 1,
+        "finding_id": "a8e6328a9080"
+      }
+    },
+    {
+      "id": "mk-micromobility-concession",
+      "name": "micromobility concession",
+      "region": "mk",
+      "status": "Following a recorded vote, the motion was declared lost.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 18 November 2026: CL62 Motion 2 - E-Scooter Public Safety and Operator Accountability",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "lists a Cabinet decision for 3 November 2026 on procuring a micromobility concession to replace the current Government trial agreements.",
+        "page": 11,
+        "finding_id": "e0270afb34d5"
+      }
+    },
+    {
+      "id": "mk-universal-development",
+      "name": "Universal development",
+      "region": "mk",
+      "status": "Councillor D Hopkins asked for a permanent cross-party Cabinet Advisory Group and scrutiny arrangements to oversee matters arising from East West Rail and the proposed Universal development. The Leader acknowledged the merits of the proposal and undertook to discuss it with partners and officers.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 1 December 2026: Councillors' Questions",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34228#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "establishing a permanent cross-party Cabinet Advisory Group and associated scrutiny arrangements to oversee matters arising from the East West Rail project",
+        "page": 2,
+        "finding_id": "4397e7bea9b3"
+      }
+    },
+    {
+      "id": "mk-oxford-to-milton-keynes-rail-service",
+      "name": "Oxford to Milton Keynes rail service",
+      "region": "mk",
+      "status": "A councillor asked the Leader to set up a cross-party delegation to the Secretary of State for Transport over delays to the start of the Oxford to Milton Keynes rail service. The Leader said she had met East West Rail's Operating Director, said issues between Chiltern Railways and the trade unions remained outstanding, and agreed to share her correspondence and keep a meeting as an option.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 18 November 2026: CL59 Councillors' Questions",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "she had recently met East West Rail’s Operating Director at a parliamentary event and that issues between Chiltern Railways and the trade unions remained outstanding",
+        "page": 4,
+        "finding_id": "ff9716eb7c62"
+      }
+    },
+    {
+      "id": "mk-h10-bletcham-way-extension",
+      "name": "H10 Bletcham Way Extension",
+      "region": "mk",
+      "status": "Residents petitioned about parking and highway safety during the H10 Bletcham Way Extension works, including the closure of roundabout access to Gregories Drive. The Cabinet member agreed to ask officers to keep parking, traffic and temporary bus stop arrangements under review as the works progress.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 18 November 2026: CL57 Petitions",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Nick Costin presented a petition on behalf of local residents about parking and highway safety during the H10 Bletcham Way Extension works.",
+        "page": 1,
+        "finding_id": "17ebcec15f9f"
+      }
+    }
+  ]
+}

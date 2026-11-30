@@ -1,0 +1,320 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "bel",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "bel-belfast-stories",
+      "changes": {
+        "status": "The Council noted the legal opinion that the reasons stated for call-in were not considered to have merit on either procedural grounds or community impact grounds.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "Belfast City Council, 1 December 2026: Call-in - Belfast Stories",
+        "url": "https://minutes.belfastcity.gov.uk/documents/s130857/cu02.11.26.pdf#page=4"
+      },
+      "evidence": {
+        "quote": "The Council noted the contents of the legal opinion and that the reasons stated for call-in were not considered to have merit",
+        "page": 4,
+        "finding_id": "1fd7bc59eb23",
+        "summary": "The Council considered Counsel's opinion on the call-in of its 1st July 2026 decision on the Belfast Stories project. It noted the opinion, which found the reasons for call-in had no merit on either procedural or community impact grounds."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-city-centre",
+      "changes": {
+        "status": "Officers would examine how the Council could, on a stand-alone basis or with other statutory bodies or agencies, provide further assistance and support to independent SMEs across the city, particularly in locating alternative premises for the Keats and Chapman book shop.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "Belfast City Council, 1 December 2026: Vacant to Vibrant Programme",
+        "url": "https://minutes.belfastcity.gov.uk/documents/s130857/cu02.11.26.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "provide further assistance and support to small and medium-sized independent business enterprises across the city",
+        "page": 7,
+        "finding_id": "81bfc2452e98",
+        "summary": "The Council amended the City Growth and Regeneration Committee decision on the Vacant to Vibrant programme. Officers will examine how the Council, alone or with other statutory bodies, could give more support to small and medium-sized independent businesses, including finding new premises for the Keats and Chapman book shop in Lower North Street."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-amic",
+      "changes": {
+        "status": "Planning permission granted subject to conditions, with delegated authority to the Director of Planning and Building Control to finalise conditions and deal with outstanding DfI Roads and NIEA consultation responses, provided the issues are not substantive.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "Belfast City Council, 1 December 2026: LA04/2026/1262/F - Demolition of buildings to south-west of main building, erection of double height extension on south-west side facing Airport Road (18.08m height with roof top plant on portion of roof at 21.6m height) with triple height extension (22m height with roof top plant on portion of roof at 25.1m height) to rear on south-west side, erection of double height extension (12.07m height) on north-east side (total additional 6,754m² floorspace Use Class (B1)(c). PV panels, access from Airport Road, car parking, cycle parking, boundary fencing and all other associated works (amended description to include additional roof plant and alterations to elevations and internal road layout). - AMIC Harbour Building, 5 Airport Road",
+        "url": "https://minutes.belfastcity.gov.uk/documents/g12414/Public reports pack 01st-Dec-2026 18.00 Council.pdf?T=10#page=75"
+      },
+      "evidence": {
+        "quote": "the proposal was for extensions to the Advanced Manufacturing Innovation Centre (AMIC) which was being led by Queen’s University",
+        "page": 75,
+        "finding_id": "73c5c407114f",
+        "summary": "The Planning Committee granted planning permission for extensions to the Advanced Manufacturing Innovation Centre at the AMIC Harbour Building, adding 6,754m² of floorspace. The scheme is led by Queen's University and is described as a £41milliion investment by the Aerospace Technology Institute, Invest NI and Queen's University."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-pbgf",
+      "changes": {
+        "status": "Noted the update on the Belfast Place-Based Growth Fund Proposition and the continued role of Members in supporting political engagement and advocacy.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "Belfast City Council, 1 December 2026: Belfast Place-Based Growth Proposition",
+        "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=130882#page=8"
+      },
+      "evidence": {
+        "quote": "including the ongoing engagement with the UK Government and the Northern Ireland Executive in support of the proposed Belfast Place-Based Growth Fund",
+        "page": 8,
+        "finding_id": "d60c97deb69f",
+        "summary": "The Committee noted an update on the proposed Belfast Place-Based Growth Fund, including ongoing engagement with the UK Government and the Northern Ireland Executive. The update also covered alignment with a forthcoming innovation proposition and Members' role in political advocacy at local, MP and ministerial level."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-brcd",
+      "changes": {
+        "status": "The Department for Infrastructure reports that extending the Glider to north and south Belfast, with links to Queen's University and Belfast City Hospital, is estimated at £124.5m, but only £35m from the Belfast Region City Deal and £13 million from the Department is secured. The project is being phased because of the shortfall; the Outline Business Case was approved in December 2025 and design consultants were appointed in April 2026.",
+        "status_date": "2026-11-25"
+      },
+      "source": {
+        "title": "Belfast City Council, 25 November 2026: 5.2 Belfast Rapid Transit Phase 2 – BRT2",
+        "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=65"
+      },
+      "evidence": {
+        "quote": "To date, £35m of funding has been secured through Belfast Region City Deal and an additional £13 million allocated from the Department of Infrastructure.",
+        "page": 65,
+        "finding_id": "87f2e7de27cf",
+        "summary": "The Department for Infrastructure reports that extending the Glider to north and south Belfast, with links to Queen's University and Belfast City Hospital, is estimated at £124.5m, but only £35m from the Belfast Region City Deal and £13 million from the Department is secured. The project is being phased because of the shortfall; the Outline Business Case was approved in December 2025 and design consultants were appointed in April 2026."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-funding-clarity",
+      "changes": {
+        "status": "The Vacant to Vibrant scheme is rated red at mid-year, with £217,000 awarded against a year-end target of £700,000. Total committed spend to city-wide traders since the programme opened is £822,500, using extra funding from DfC and LGF.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Amount of funding awarded citywide traders through the Vacant to Vibrant scheme.",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=82"
+      },
+      "evidence": {
+        "quote": "Total committed spend to city wide traders since the City-wide programme opened is £822,500 through additional funding secured through DfC and LGF.",
+        "page": 82,
+        "finding_id": "12a2130738de",
+        "summary": "The Vacant to Vibrant scheme is rated red at mid-year, with £217,000 awarded against a year-end target of £700,000. Total committed spend to city-wide traders since the programme opened is £822,500, using extra funding from DfC and LGF."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "bel-belfast-rapid-transit-phase-2-brt2",
+      "name": "Belfast Rapid Transit Phase 2 – BRT2",
+      "region": "bel",
+      "status": "The Department for Infrastructure reports that extending the Glider to north and south Belfast, with links to Queen's University and Belfast City Hospital, is estimated at £124.5m, but only £35m from the Belfast Region City Deal and £13 million from the Department is secured. The project is being phased because of the shortfall; the Outline Business Case was approved in December 2025 and design consultants were appointed in April 2026.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.2 Belfast Rapid Transit Phase 2 – BRT2",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=65"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "To date, £35m of funding has been secured through Belfast Region City Deal and an additional £13 million allocated from the Department of Infrastructure.",
+        "page": 65,
+        "finding_id": "87f2e7de27cf"
+      }
+    },
+    {
+      "id": "bel-york-street-interchange",
+      "name": "York Street Interchange",
+      "region": "bel",
+      "status": "The York Street Interchange would replace signalised junctions with direct links between Westlink, M2 and M3, at an estimated £120m-£165m (2015 estimate, under review). No funding was identified, so scheme development is paused apart from placemaking and active travel work, and options were submitted to the Minister in July 2025.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.1 York Street Interchange",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=64"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "No funding was identified for this scheme, and the decision was made to pause the scheme development",
+        "page": 64,
+        "finding_id": "8b0f89351268"
+      }
+    },
+    {
+      "id": "bel-roads-recovery-fund",
+      "name": "Roads Recovery Fund",
+      "region": "bel",
+      "status": "DfI Roads reports an opening indicative structural maintenance allocation of approximately £98m, about £30m higher than the previous year, although the Executive has not yet agreed a formal Budget. Approximately £12.5m of this has been targeted towards a Roads Recovery Fund for the highest priority resurfacing, roadside stability and drainage projects.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Belfast City Council, 25 November 2026: Department for Infrastructure (DfI) Roads - Annual Report 2026/27",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "an opening indicative allocation for structural maintenance of approximately £98m is being provided, which is approximately £30m higher",
+        "page": 6,
+        "finding_id": "7b3d2dfd1de4"
+      }
+    },
+    {
+      "id": "bel-belfast-late-night-weekend-bus-pilot",
+      "name": "Belfast late-night weekend bus pilot",
+      "region": "bel",
+      "status": "Agreed funding of up to £41,895, subject to confirmation of Executive funding; agreed to write to the Executive requesting that the Thursday to Sunday late-night bus service be made permanent with long-term funding; agreed to invite Translink representatives to the January meeting.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Belfast City Council, 1 December 2026: Late Night Bus Services - Proposal for Extension of Funding until 31st March 2027",
+          "url": "https://minutes.belfastcity.gov.uk/documents/s130888/pr20.11.26.pdf#page=23"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Agreed to write to the Executive requesting that the late-night bus service in Belfast, operating from Thursday to Sunday, be established on a permanent basis",
+        "page": 23,
+        "finding_id": "b7b06b833162"
+      }
+    },
+    {
+      "id": "bel-switch-together-solar-pv-group-buying-scheme-bel",
+      "name": "Switch Together solar PV group-buying scheme (Belfast and NI councils)",
+      "region": "bel",
+      "status": "Subject to the Council's due diligence, Switch Together will be invited to present to a future meeting. Only after due diligence will officers engage other NI councils on the target number of households, with a further report before any commitment to proceed.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Belfast City Council, 1 December 2026: Scaling Solar PV (photovoltaics) through a group-buying scheme",
+          "url": "https://minutes.belfastcity.gov.uk/documents/s130880/ccr12.11.26.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Officers were seeking approval to engage with other councils across NI to assess viability and submit a further report to the Committee",
+        "page": 3,
+        "finding_id": "6c0228d3b9b4"
+      }
+    },
+    {
+      "id": "bel-lagan-pedestrian-cycle-bridge",
+      "name": "Lagan Pedestrian & Cycle Bridge",
+      "region": "bel",
+      "status": "A 143m cable-stayed pedestrian and cycle bridge from the Gasworks site to Ormeau Embankment is at procurement stage, with an estimated cost of £23 to £28m. Progress had been held up by the A5 legal proceedings, and delivery is expected to take up to 24 months once a design-and-build contract is awarded.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.3 Lagan Pedestrian & Cycle Bridge",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=66"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Upon completion of the procurement process, a design-and-build contract will be awarded to the successful contractor",
+        "page": 66,
+        "finding_id": "2ef43c6dcb50"
+      }
+    },
+    {
+      "id": "bel-peaceplus-belfast-local-community-action-plan",
+      "name": "PEACEPLUS Belfast Local Community Action Plan",
+      "region": "bel",
+      "status": "The Partnership noted the report and recommended that the Strategic Policy and Resources Committee also note it.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Local Community Action Plan – Secretariat Update",
+          "url": "https://minutes.belfastcity.gov.uk/documents/s130603/Appendix 1 - Minutes scp 04.11.26.pdf#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Period 11 claim of £795,625 had been submitted early to the Special EU Programmes Body (SEUPB)",
+        "page": 4,
+        "finding_id": "60cebdc0aabc"
+      }
+    },
+    {
+      "id": "bel-peaceplus-belfast-local-community-action-plan-ca",
+      "name": "PEACEPLUS Belfast Local Community Action Plan capital projects",
+      "region": "bel",
+      "status": "The Partnership received an update on PEACEPLUS-funded capital regeneration projects, including the LGBTQIA+ Hub, Annadale Open Space, Distillery Street, Access to the Hills and Sanctuary Theatre. Contractor procurement is progressing, and most works are expected to start between January and April 2027, with the LGBTQIA+ Hub delayed by roof repairs.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Community Regeneration and Transformation - Thematic Update",
+          "url": "https://minutes.belfastcity.gov.uk/documents/s130603/Appendix 1 - Minutes scp 04.11.26.pdf#page=18"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "it is anticipated the contractor will be on site in January 2027, with works taking 10 months",
+        "page": 18,
+        "finding_id": "a548a3bf3e20"
+      }
+    },
+    {
+      "id": "bel-belfast-late-night-bus-service",
+      "name": "Belfast late night bus service",
+      "region": "bel",
+      "status": "The Strategic Director of Place & Economy reported correspondence from the Minister for Infrastructure about extending funding for the late night bus service through the Christmas and New Year period. Members noted the resource request from the Council as part of the current collaborative funding package, and a report will go to the November SP&R Committee.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: 6. Late Night Bus Services",
+          "url": "https://minutes.belfastcity.gov.uk/documents/s130618/Item 8 a Minutes of PGLCF 12 November 2026 Final.pdf#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "correspondence received from the Minister for Infrastructure in relation to the extension of funding for the late night bus service",
+        "page": 4,
+        "finding_id": "04dd7bb05f97"
+      }
+    },
+    {
+      "id": "bel-former-sirocco-works",
+      "name": "former Sirocco Works",
+      "region": "bel",
+      "status": "An application to renew outline planning permission for a large mixed-use development at the former Sirocco Works is under consideration. The scheme includes offices, homes, a hotel, leisure uses, public realm works and a replacement pedestrian bridge.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Planning Information",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=99"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Renewal of outline planning permission LA04/2018/0811/O. Mixed use development comprising offices, residential apartments (including affordable), hotel and serviced apartments",
+        "page": 99,
+        "finding_id": "56a644f6e7f1"
+      }
+    }
+  ]
+}

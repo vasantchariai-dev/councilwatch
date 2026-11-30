@@ -1,0 +1,318 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "wm",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "wm-crsts",
+      "changes": {
+        "status": "The progress made on the CRSTS programme during Quarter 1 of 2026/2027 was noted; future reports will explain milestone slippage of 40 days or more and quarterly variances above 10%.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Update Report - City Region Sustainable Transport Settlement",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=2"
+      },
+      "evidence": {
+        "quote": "Quarter 1 spend was £75.4m, with £10.5m of additional approvals made during the period.",
+        "page": 2,
+        "finding_id": "3ddda0446f3e",
+        "summary": "The CRSTS programme was reported as on track against the £1.055bn spend forecast agreed with the Department for Transport, with Quarter 1 spend of £75.4m and £10.5m of additional approvals. Cumulative approvals stood at £1.287 bn against the £1.182 bn settlement under an overprogramming approach, and local contributions of about £125m exceed the £120m Department for Transport requirement."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-investment-programme",
+      "changes": {
+        "status": "The programme funding status, affordable limit and delivery update were noted.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=1"
+      },
+      "evidence": {
+        "quote": "approved grant funding within the Regional Investment Programme stood at £835.2m on 30 September 2026",
+        "page": 1,
+        "finding_id": "625db2529fee",
+        "summary": "Approved grant funding within the Regional Investment Programme stood at £835.2m on 30 September 2026, unchanged from the previous meeting, with £757.5m used to fund eligible expenditure to 31 August 2026. Eleven schemes were rated red for completion dates, and the assurance team is working with sponsors on Change Requests to extend those dates."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-cif-rif",
+      "changes": {
+        "status": "A loan of £9,000,000.00 for a term of 2 years was approved, with final terms delegated to the Director of Commercial and Investment.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Bridges & Graftongate 95 JV- CIF loan",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=4"
+      },
+      "evidence": {
+        "quote": "bringing back 4.9 acres of brownfield land back into economic use at a key employment location",
+        "page": 4,
+        "finding_id": "bc5576a99aae",
+        "summary": "The board approved a £9,000,000.00 Commercial Investment Fund/Residential Investment Fund loan over 2 years to support an industrial and office development. The scheme would bring 4.9 acres of brownfield land back into economic use at a key employment location, which is not named in the minutes."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "wm-futures-fund",
+      "changes": {
+        "status": "Delegated acceptance of investment tools up to £700m to the Section 73 Officer; approved increased Investment Team capacity; delegated approval of the Programme Business Case to the Investment Board; noted deployment will not commence until that case is approved.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: WMCA Enhanced Investment Tools and Delivery Requirements",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=3"
+      },
+      "evidence": {
+        "quote": "acceptance and future deployment of new debt and grant-based investment tools with a potential total value of up to £700m",
+        "page": 3,
+        "finding_id": "e16b0da3d1c6",
+        "summary": "The Board delegated authority to accept new debt and grant-based investment tools worth up to £700m and approved more capacity in the WMCA Investment Team. Deployment will not start until a Programme Business Case is approved by the Investment Board, and the wider West Midlands Futures Fund may support a broader investment pipeline."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-investment-zone",
+      "changes": {
+        "status": "The minutes of the Investment Zone Board held on 29 July 2026 were approved.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Zone Board - 29 July 2026",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=7"
+      },
+      "evidence": {
+        "quote": "The board considered the minutes of the inquorate Investment Zone Board held on 29 July 2026.",
+        "page": 7,
+        "finding_id": "46c28b5423f8",
+        "summary": "The Board approved the minutes of the Investment Zone Board meeting of 29 July 2026, which was inquorate. No details of the Investment Zone business are given in these minutes."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-coventry-station",
+      "changes": {
+        "status": "The Coventry Station Masterplan has moved from green to red status because delivery of the bay platform is being delayed by funding and programme challenges. This follows an earlier transfer of £10 million from the bay platform budget to complete the station building.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=2"
+      },
+      "evidence": {
+        "quote": "delivery of the bay platform is now being delayed due to funding and programme challenges, resulting in a change to the project's risk status",
+        "page": 2,
+        "finding_id": "1055c55753bf",
+        "summary": "The Coventry Station Masterplan has moved from green to red status because delivery of the bay platform is being delayed by funding and programme challenges. This follows an earlier transfer of £10 million from the bay platform budget to complete the station building."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-construction-skills",
+      "changes": {
+        "status": "The Chief Executive undertook to provide a briefing note and to work with the Local Scrutiny Committee Chair on strengthening local authority influence over skills outcomes.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=2"
+      },
+      "evidence": {
+        "quote": "a significant construction skills programme, attracting around £70 million of funding, has been developed to help residents",
+        "page": 2,
+        "finding_id": "0daa9fdbab60",
+        "summary": "The Chief Executive reported that a construction skills programme attracting around £70 million of funding has been developed to help residents, especially young people, access jobs created by investment projects. The Chair proposed referring the question of stronger local authority influence over skills and apprenticeships to the Local Scrutiny Committee."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "wm-wmca-enhanced-investment-tools-west-midlands-fut",
+      "name": "WMCA Enhanced Investment Tools / West Midlands Futures Fund",
+      "region": "wm",
+      "status": "Delegated acceptance of investment tools up to £700m to the Section 73 Officer; approved increased Investment Team capacity; delegated approval of the Programme Business Case to the Investment Board; noted deployment will not commence until that case is approved.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: WMCA Enhanced Investment Tools and Delivery Requirements",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps wm-futures-fund: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "acceptance and future deployment of new debt and grant-based investment tools with a potential total value of up to £700m",
+        "page": 3,
+        "finding_id": "e16b0da3d1c6"
+      }
+    },
+    {
+      "id": "wm-transport-for-city-regions-capital-programme-ros",
+      "name": "Transport for City Regions capital programme (Rosewell Review)",
+      "region": "wm",
+      "status": "Approved allocation of £0.216bn for Category 2A schemes and £0.406bn to portfolios; noted £1.558bn previously approved; approved first tranche of Independent Advisory Panel members; approved £58.5m revenue allocation and delegated distribution of remaining £21.5m to the Chief Finance Officer; noted Birmingham highways maintenance funding position.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Rosewell Review Phase 2 / Transport for City Regions Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the implementation of the Rosewell Review and the allocation of the remaining Transport for City Regions capital and revenue resources",
+        "page": 2,
+        "finding_id": "d208736b3045"
+      }
+    },
+    {
+      "id": "wm-a45-coventry-road-cycle-route-phase-2",
+      "name": "A45 Coventry Road Cycle Route Phase 2",
+      "region": "wm",
+      "status": "Approved a £12.8m CRSTS/TCR funding allocation to Birmingham City Council, delegated authority to agree grant terms, requested a progress report on delivery and cross-authority collaboration, and noted funding changes to the East Birmingham to Solihull Corridor (Bordesley Green) and Birmingham Snow Hill Growth schemes.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: A45 Coventry Road Cycle Route Phase 2",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A funding allocation of £12.8m from the City Regions Sustainable Transport Settlement (CRSTS) and the Transport for the City Regions (TCR) programmes",
+        "page": 5,
+        "finding_id": "68c2ce21c8a1"
+      }
+    },
+    {
+      "id": "wm-chelmsley-wood-town-centre-regeneration",
+      "name": "Chelmsley Wood Town Centre regeneration",
+      "region": "wm",
+      "status": "The OBC submission deadline extension to December 2028 was approved, on condition that any use of contingency needs WMCA's prior written agreement and that Solihull MBC agrees milestones with the Investment Programme Team. Authority was delegated to agree grant terms.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Chelmsley Wood Town Centre Change Request",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "The extension of the Outline Business Case (OBC) submission deadline for the Chelmsley Wood Town Centre Phase 1 North-west Quarter project",
+        "page": 6,
+        "finding_id": "31aea325aeac"
+      }
+    },
+    {
+      "id": "wm-public-sector-innovation-reserve",
+      "name": "Public Sector Innovation Reserve",
+      "region": "wm",
+      "status": "Authority delegated to the Executive Director of Policy & Strategy, in consultation with local authority chief executives, to approve allocation and use of the £3.3m Public Sector Innovation Reserve.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: 2026/27 First Quarter Financial Monitoring Report",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "approve the allocation and use of the £3.3m Public Sector Innovation Reserve, with decisions and expenditure to be reported to the board",
+        "page": 5,
+        "finding_id": "68e2af6f346f"
+      }
+    },
+    {
+      "id": "wm-west-midlands-spatial-development-strategy",
+      "name": "West Midlands Spatial Development Strategy",
+      "region": "wm",
+      "status": "The update was noted. Members' comments on infrastructure ahead of growth, housing and regeneration, the Green Belt and the link with local plans will inform the strategy, and a further update will come to the committee ahead of key decisions.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: West Midland Spatial Development Strategy Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37932#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The strategy would provide a regional tier of strategic planning policy intended to guide local plans, support co-ordinated investment",
+        "page": 4,
+        "finding_id": "38d289e67f7a"
+      }
+    },
+    {
+      "id": "wm-west-midlands-bus-franchising-programme",
+      "name": "West Midlands Bus Franchising Programme",
+      "region": "wm",
+      "status": "Progress and forthcoming milestones noted; a future report to cover the franchising commercial and operating model, customer service and contact arrangements, the passenger journey and day-one benefits, and engagement and consultation on future network changes.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Bus Reform Update (Bus Franchising)",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37930#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Officers confirmed that restrictions had been built into the procurement process to promote competition",
+        "page": 4,
+        "finding_id": "558eec48e2f5"
+      }
+    },
+    {
+      "id": "wm-east-birmingham-bus-depot",
+      "name": "East Birmingham Bus Depot",
+      "region": "wm",
+      "status": "The report was noted.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Briefing note -East Birmingham Bus Depot Development Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "The briefing note was requested by Investment Board following approval of the scheme at its meeting on 23 February 2026.",
+        "page": 5,
+        "finding_id": "e0fa15606dbb"
+      }
+    },
+    {
+      "id": "wm-wednesbury-to-brierley-hill-metro-extension",
+      "name": "Wednesbury to Brierley Hill Metro Extension",
+      "region": "wm",
+      "status": "Recommended to the WMCA Board that the audit activity, including the Wednesbury to Brierley Hill Metro Extension review, be noted. The meeting was inquorate.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Internal Audit Annual Outturn Report 2025/26 & Update Report",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37938#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "The review of the Wednesbury to Brierley Hill Metro Extension also received Reasonable Assurance, highlighting strong controls across programme governance",
+        "page": 6,
+        "finding_id": "3679b1519eb4"
+      }
+    }
+  ]
+}
