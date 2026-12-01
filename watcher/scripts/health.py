@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import sqlite3
+import subprocess
 import sys
 from pathlib import Path
 
@@ -21,8 +22,8 @@ from watcher.sources import ROOT, load_settings  # noqa: E402
 
 STATE = ROOT / "state"
 # How long each job can go without running before it counts as missed.
-EXPECTED = {"fetch": dt.timedelta(hours=26), "read": dt.timedelta(hours=26), "digest": dt.timedelta(days=8)}
-NAMES = {"fetch": "Fetching papers", "read": "Reading papers", "digest": "The weekly digest"}
+EXPECTED = {"fetch": dt.timedelta(hours=26), "read-night": dt.timedelta(hours=26), "read": dt.timedelta(hours=26), "read-weekend": dt.timedelta(days=8), "digest": dt.timedelta(days=8)}
+NAMES = {"fetch": "Fetching papers", "read-night": "Overnight reading", "read": "Reading papers", "read-weekend": "Weekend reading", "digest": "The weekly digest"}
 
 
 def problems(now: dt.datetime) -> list:
@@ -45,6 +46,16 @@ def problems(now: dt.datetime) -> list:
             out.append(f"{NAMES[job]} started {started:%d %b at %H:%M} and never finished.")
         elif now - started > gap:
             out.append(f"{NAMES[job]} last ran {started:%d %b at %H:%M}: it seems to have missed a run.")
+    # The scheduled jobs run whatever code is in this folder. If GitHub Desktop has switched it to another
+    # branch (it does when you open a pull request's branch), they run that branch's code instead of main's.
+    try:
+        branch = subprocess.run(["/usr/bin/git", "branch", "--show-current"], cwd=str(ROOT), capture_output=True,
+                                text=True, timeout=30).stdout.strip()
+        if branch and branch != "main":
+            out.append(f"This folder is on the branch '{branch}', not main, so the jobs are running that branch's "
+                       f"code. In GitHub Desktop, choose Current Branch > main.")
+    except (OSError, subprocess.SubprocessError):
+        pass
     conn = sqlite3.connect(ROOT / "watcher.db")
     last_ok = conn.execute("SELECT MAX(last_ok) FROM sources WHERE tier=1").fetchone()[0]
     if last_ok and now - dt.datetime.fromisoformat(last_ok) > dt.timedelta(days=3):

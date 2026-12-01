@@ -98,14 +98,22 @@ the login screen, and the watcher doesn't run until you log in. Missed jobs then
 cd ~/"Documents/Claude agent/Council intelligence/watcher" && make install
 ```
 
-This sets up four jobs:
+This sets up six jobs:
 
 | Job | When | What it does |
 |---|---|---|
+| read-night | every day, 01:00 | Claude reads what's waiting from the day before (50 at most) |
 | fetch | every day, 05:30 | downloads new papers, scans local council agendas |
-| read | every day, 06:15 | Claude reads what matters (60 at most a day); sends a same-day alert if needed |
+| read | every day, 06:15 | Claude reads what matters (50 at most); sends a same-day alert if needed |
+| read-weekend | Saturdays and Sundays, 14:00 | extra reading (50 at most), only while a backlog "boost" is on in `config/settings.json` |
 | digest | Mondays, 07:00 | proposes map updates, then sends the weekly digest |
 | health | every day, 08:00 | emails you a one-line warning if anything has gone wrong; silent otherwise |
+
+**Why reading is split in two.** Your Claude plan allows a set amount of use in each 5-hour window, and the
+watcher shares it with you. The two reading runs are more than 5 hours apart, so each has its own window,
+and each stops after 50 papers, well short of the limit, so you aren't locked out in the morning. Reading
+uses Sonnet; the quick title checks use Haiku. All of this is under `"read"` in `config/settings.json`:
+`model`, `per_run` (each run), `cap` (each day) and a temporary `boost` for clearing a backlog.
 
 Then run the health check once by hand, **while you're at the Mac**:
 

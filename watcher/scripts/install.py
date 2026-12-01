@@ -1,7 +1,9 @@
 """Set up (or remove) the watcher's daily schedule with launchd. Used by `make install` and `make uninstall`.
 
-Writes four files to ~/Library/LaunchAgents and loads them:
+Writes six files to ~/Library/LaunchAgents and loads them:
+  read-night  every day at 01:00 (more than 5 hours before the morning read, so each has its own usage window)
   fetch   every day at 05:30    read    every day at 06:15
+  read-weekend  Saturdays and Sundays at 14:00 (reads only while a backlog "boost" is on)
   digest  Mondays at 07:00      health  every day at 08:00
 launchd runs a job that was missed while the Mac was asleep as soon as it wakes.
 """
@@ -20,7 +22,9 @@ LOGS = Path.home() / "Library" / "Logs" / "watcher"
 LABEL = "uk.org.cpc.council-watcher.{}"
 SCHEDULE = {
     "fetch": {"Hour": 5, "Minute": 30},
+    "read-night": {"Hour": 1, "Minute": 0},
     "read": {"Hour": 6, "Minute": 15},
+    "read-weekend": [{"Weekday": 6, "Hour": 14, "Minute": 0}, {"Weekday": 0, "Hour": 14, "Minute": 0}],
     "digest": {"Weekday": 1, "Hour": 7, "Minute": 0},
     "health": {"Hour": 8, "Minute": 0},
 }
@@ -53,7 +57,7 @@ def install() -> int:
         launchctl("bootout", domain, str(path))          # replace any earlier version
         path.write_bytes(plistlib.dumps(plist))
         r = launchctl("bootstrap", domain, str(path))
-        print(f"  {job:<7} {'installed' if r.returncode == 0 else 'FAILED: ' + r.stderr.strip()}")
+        print(f"  {job:<10} {'installed' if r.returncode == 0 else 'FAILED: ' + r.stderr.strip()}")
     contact = os.environ.get("WATCHER_CONTACT_EMAIL", "").strip()
     local = ROOT / "config" / "local.env"
     if contact and not local.exists():
@@ -73,7 +77,7 @@ def uninstall() -> int:
         launchctl("bootout", domain, str(path))
         if path.exists():
             path.unlink()
-        print(f"  {job:<7} removed")
+        print(f"  {job:<10} removed")
     (ROOT / "state" / "installed").unlink(missing_ok=True)
     return 0
 

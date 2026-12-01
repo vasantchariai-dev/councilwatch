@@ -24,11 +24,13 @@ STATE = ROOT / "state"
 JOBS = {
     # Each step runs even if the one before failed; the job counts as failed if any step did.
     "fetch": [["scripts/refresh_watch_terms.py", "--scheduled"], ["scripts/fetch.py"], ["scripts/scan_tier2.py"]],
+    "read-night": [["scripts/read.py"]],                    # 01:00; no alert, so the day's one alert comes after the morning read
     "read": [["scripts/read.py"], ["scripts/alert.py", "--send"]],
+    "read-weekend": [["scripts/read.py", "--backlog-only"]],   # Sat and Sun 14:00, only while a backlog boost is on
     "digest": [["scripts/map_updates.py"], ["scripts/digest.py", "--send"]],   # updates first, so the digest can say where they are
     "health": [["scripts/health.py"]],
 }
-TIMEOUTS = {"fetch": 3 * 3600, "read": 4 * 3600, "digest": 3600, "health": 600}
+TIMEOUTS = {"fetch": 3 * 3600, "read-night": 4 * 3600, "read": 4 * 3600, "read-weekend": 4 * 3600, "digest": 3600, "health": 600}
 
 
 def environment() -> dict:

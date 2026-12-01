@@ -15,13 +15,15 @@ Order under the daily cap: anything mentioning CPC, then priority regions, then 
 then local councils; newest meetings first. Whatever doesn't fit is carried over to the next run.
 
 Usage (from the watcher folder):
-    .venv/bin/python scripts/read.py                 # normal daily run (cap 60 reads a day)
+    .venv/bin/python scripts/read.py                 # normal run (see "read" in config/settings.json)
     .venv/bin/python scripts/read.py --cap 20        # smaller run
     .venv/bin/python scripts/read.py --dry-run       # show what would be read, don't call Claude
     .venv/bin/python scripts/read.py --triage-only   # run the quick title check only, and list its choices
 
-The daily limit comes from config/settings.json ("read": {"cap": 60}), with an optional temporary
-"boost" ({"cap": 120, "until": "YYYY-MM-DD"}) for clearing a backlog.
+Limits come from config/settings.json "read": "cap" reads a day (with an optional temporary "boost",
+{"cap": 120, "until": "YYYY-MM-DD"}, for clearing a backlog), and at most "per_run" reads in any one run.
+It runs twice a night (01:00 and 06:15), plus Saturday and Sunday at 14:00 while a backlog boost is on, more than 5 hours apart, so each run has its own usage window.
+"model" is the model for full reads (e.g. "sonnet"); the title checks always use haiku.
 """
 from __future__ import annotations
 
@@ -99,12 +101,21 @@ def chunks(pages, size=CHUNK):
 def build_units(conn, rules, tiers, t2reg):
     """Everything that could be read, with a priority. Units already read (same content) are skipped."""
     done = {r[0] for r in conn.execute("SELECT key FROM reads WHERE ok=1")}
+    # The same content can turn up at two addresses (a different spelling of the web address, or one paper
+    # filed under two items): read it once. Tier 1 keys end "#<content hash>#p<first page>".
+    same = {k.rsplit("#", 2)[1] + "#" + k.rsplit("#", 2)[2] for k in done if k.count("#") >= 2}
     bodies = {b["region"]: b for b in load_tier1()}
     units = []
 
     def add(unit):
-        if unit["key"] not in done:
-            units.append(unit)
+        if unit["key"] in done:
+            return
+        if unit["key"].count("#") >= 2 and not unit["key"].startswith(("t2doc:", "decisions:")):
+            content = unit["key"].rsplit("#", 2)[1] + "#" + unit["key"].rsplit("#", 2)[2]
+            if content in same:
+                return
+            same.add(content)
+        units.append(unit)
 
     # Tier 1 documents with text
     q = """SELECT d.*, m.date AS meeting_date, s.body AS body FROM documents d
@@ -232,6 +243,10 @@ def daily_cap(override=None) -> int:
     return int(cfg.get("cap", 60))
 
 
+def read_settings() -> dict:
+    return json.loads((ROOT / "config" / "settings.json").read_text()).get("read", {})
+
+
 def triage_reports(conn, reader, units, run_id, log):
     """Quick title check for tier 1 reports. Returns (units to keep, papers checked, papers kept).
     A paper's verdict is kept, so it's only checked once (a changed paper is checked again)."""
@@ -299,10 +314,20 @@ def triage_maybes(conn, reader, run_id, log):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cap", type=int, default=None, help="maximum reads today (default: config/settings.json)")
+    ap.add_argument("--per-run", type=int, default=None, help="maximum reads this run (default: config/settings.json)")
+    ap.add_argument("--model", default=None, help="model for full reads (default: config/settings.json, e.g. sonnet)")
     ap.add_argument("--triage-only", action="store_true", help="run the quick title check only and list its choices")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--backlog-only", action="store_true",
+                    help="read only while a backlog boost is on (the weekend run); otherwise do nothing")
     ap.add_argument("--no-title-triage", action="store_true", help="skip the cheap-model title triage this run")
     args = ap.parse_args()
+
+    if args.backlog_only:
+        boost = read_settings().get("boost") or {}
+        if not (boost.get("until") and dt.date.today().isoformat() <= boost["until"]):
+            print("No backlog boost on, so the weekend run has nothing extra to do.")
+            return 0
 
     conn = dbm.connect(ROOT / "watcher.db")
     conn.executescript(SCHEMA_SQL)
@@ -318,7 +343,11 @@ def main() -> int:
     today = dt.date.today().isoformat()
     used = conn.execute("SELECT COUNT(*) FROM reads WHERE started LIKE ? AND key NOT LIKE 'triage:%' AND ok=1",
                         (today + "%",)).fetchone()[0]
-    budget = max(0, daily_cap(args.cap) - used)
+    cfg = read_settings()
+    # Each run stops well short of the plan's 5-hour allowance: at most per_run reads, within the daily cap.
+    per_run = args.per_run if args.per_run is not None else int(cfg.get("per_run", 50))
+    budget = max(0, min(per_run, daily_cap(args.cap) - used))
+    model = args.model or cfg.get("model") or None
     # WATCHER.md section 10: if the last run hit the plan's usage limit, cut back in this order:
     # 1. local council (tier 2) reads; 2. tier 1 reports to their first two pages; never tier 1 minutes.
     last = conn.execute("SELECT notes FROM runs WHERE job='read' AND finished IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
@@ -335,7 +364,7 @@ def main() -> int:
         return 0
 
     try:
-        reader = Reader(threshold=rules.money_threshold)
+        reader = Reader(model=model, threshold=rules.money_threshold)
     except ReaderUnavailable as e:
         print(f"Not reading: {e}")
         return 1
@@ -419,7 +448,7 @@ def main() -> int:
         dropped_total += len(dropped)
         conn.execute("""INSERT OR REPLACE INTO reads (key, source_id, doc_url, model, started, seconds, ok, findings, kept, run_id)
                         VALUES (?,?,?,?,?,?,?,?,?,?)""",
-                     (u["key"], u["source_id"], u["doc_url"], "default", dbm.now(), secs, 1, len(findings), len(kept), run_id))
+                     (u["key"], u["source_id"], u["doc_url"], model or "default", dbm.now(), secs, 1, len(findings), len(kept), run_id))
         conn.commit()
         print(f"read {reads:>3}/{budget}: {u['body'][:22]:<22} {(u['title'] or '')[:45]:<45} "
               f"{len(kept)} kept, {len(dropped)} dropped ({secs:.0f}s)", flush=True)
