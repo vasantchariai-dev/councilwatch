@@ -32,3 +32,4 @@ watcher/reports/alert_preview.html
 watcher/reports/alert_preview_map.png
 watcher/state/
 watcher/config/local.env
+watcher/reports/previews/

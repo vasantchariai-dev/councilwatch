@@ -92,6 +92,35 @@ class Digest:
     audience: Optional[dict] = None       # a tailored copy: {"name", "regions": [ids], "note"}; None for the full digest
 
 
+_STOP = {"the", "and", "of", "for", "to", "a", "an", "in", "on", "update", "report", "item", "part", "fund",
+         "appendix", "app", "programme", "approval", "approvals", "paper"}
+
+
+def _words(f: "Finding") -> set:
+    return {w for w in re.findall(r"[a-z]{3,}", (f.item or "").lower()) if w not in _STOP}
+
+
+def pick_top(found: List["Finding"], n: int) -> List["Finding"]:
+    """The highest-scoring findings, but at most one about any scheme or watch term, and none whose item title
+    is mostly the same words as one already picked (the same fund often turns up in several papers)."""
+    top, used = [], set()
+    for f in found:
+        keys = set(f.schemes + f.watch)
+        w = _words(f)
+        if keys & used or any(w and len(w & _words(t)) / len(w | _words(t)) >= 0.4 for t in top):
+            continue
+        top.append(f)
+        used |= keys
+        if len(top) == n:
+            break
+    for f in found:                       # a quiet week: fill up with the next best
+        if len(top) == n:
+            break
+        if f not in top:
+            top.append(f)
+    return top
+
+
 def week_ending(today: dt.date) -> dt.date:
     """The last Sunday on or before today."""
     return today - dt.timedelta(days=(today.weekday() + 1) % 7)
@@ -186,7 +215,7 @@ class Builder:
         d.finding_ids = [f.id for f in found]
         cap = int(self.cfg.get("max_per_region", 6))
 
-        d.top = found[:5]
+        d.top = pick_top(found, 5)
         top_ids = {f.id for f in d.top}
         for rid, reg in self.regions.items():
             mine = [f for f in found if f.region == rid and f.id not in top_ids]
@@ -377,8 +406,9 @@ def title_of(f: Finding) -> str:
     t = (f.item or "Item not named").strip()
     letters = [c for c in t if c.isalpha()]
     if letters and sum(c.isupper() for c in letters) / len(letters) > 0.8 and len(letters) > 6:
+        small = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with"}
         words = t.lower().split()
-        t = " ".join(w if i else w.capitalize() for i, w in enumerate(words))
+        t = " ".join(w if (i and w in small) else w[:1].upper() + w[1:] for i, w in enumerate(words))
         t = re.sub(r"\b(wmca|symca|emcca|gmca|wyca|tvca|lcrca|ynyca|cpc|uk|mdc|mdz|crsts|tcr)\b",
                    lambda m: m.group(1).upper(), t)
     return t
@@ -480,7 +510,7 @@ def render_html(d: Digest, map_src: str = None) -> str:
     if not d.regions:
         body.append(p("No new findings by region this week."))
     for r in d.regions:
-        if r["tier"] != "priority" and not watching_started:
+        if r["tier"] != "priority" and not watching_started and not aud:
             watching_started = True
             body.append(h2("Regions we're watching"))
         body.append(h3(r["name"]).replace("</h3>", on_map("region", r["id"]) + "</h3>"))
@@ -595,7 +625,7 @@ def render_text(d: Digest) -> str:
     h("By region")
     watching_started = False
     for r in d.regions:
-        if r["tier"] != "priority" and not watching_started:
+        if r["tier"] != "priority" and not watching_started and not aud:
             watching_started = True
             h("Regions we're watching")
         h(r["name"], "-")
