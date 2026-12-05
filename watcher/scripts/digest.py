@@ -77,7 +77,7 @@ def main() -> int:
                                            audience={"name": person["name"], "regions": person["regions"], "note": note})
         slug = re.sub(r"[^a-z0-9]+", "-", person["name"].lower()).strip("-")
         try:
-            ppng = mapimage.render(pd.region_counts, tiers)
+            ppng = mapimage.area(person["regions"], tiers)     # drawn once, then reused every week
         except Exception:                        # noqa: BLE001
             ppng = None
         if ppng:

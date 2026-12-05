@@ -115,20 +115,40 @@ def _dashed(draw, pts, fill, width, dash=16, gap=10):
                 left = dash if on else gap
 
 
-def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings this week") -> Optional[bytes]:
+def area(region_ids: List[str], tiers: Dict[str, str]) -> Optional[bytes]:
+    """A fixed picture of some regions (a colleague's area), drawn once and kept in cache/map/.
+    It has no counts, so it doesn't change from week to week."""
+    path = CACHE / f"area-{'-'.join(sorted(region_ids))}.png"
+    if path.exists():
+        return path.read_bytes()
+    png = render({}, tiers, focus=region_ids)
+    if png:
+        path.write_bytes(png)
+    return png
+
+
+def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings this week",
+           focus: Optional[List[str]] = None) -> Optional[bytes]:
+    """focus: zoom to these regions, name only them, and draw no counts (see area())."""
     data = boundaries()
     if not data:
         return None
     regions, others = data
     feats = [f for f in regions["features"] if f["properties"]["id"] in tiers]
     xs, ys = [], []
-    for f in feats:
+    for f in (feats if not focus else [f for f in feats if f["properties"]["id"] in focus]):
         for ring in _rings(f["geometry"]):
             for p in ring:
                 x, y = _merc(*p)
                 xs.append(x)
                 ys.append(y)
     x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+    if focus:                                         # room round the area, and not too long and thin
+        pad = 0.25 * max(x1 - x0, y1 - y0)
+        x0, x1, y0, y1 = x0 - pad, x1 + pad, y0 - pad, y1 + pad
+        if (y1 - y0) < 0.6 * (x1 - x0):
+            extra = (0.6 * (x1 - x0) - (y1 - y0)) / 2
+            y0, y1 = y0 - extra, y1 + extra
     scale = (W - 2 * MARGIN) / (x1 - x0)
     h_map = int((y1 - y0) * scale) + 2 * MARGIN
     H = h_map + LEGEND
@@ -141,6 +161,10 @@ def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings 
             pts = [to_px(p) for p in ring]
             draw.polygon(pts, fill=(229, 230, 231, 255), outline=(190, 193, 195, 255))
     for f in feats:
+        if focus and f["properties"]["id"] not in focus:     # other watched regions: plain grey, like the rest
+            for ring in _rings(f["geometry"]):
+                draw.polygon([to_px(p) for p in ring], fill=(229, 230, 231, 255), outline=(190, 193, 195, 255))
+            continue
         tier = tiers[f["properties"]["id"]]
         c = TIER.get(tier, GREY)
         for ring in _rings(f["geometry"]):
@@ -154,11 +178,19 @@ def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings 
     num, label = _font(30, bold=True), _font(25, bold=True)
     for f in feats:
         rid = f["properties"]["id"]
+        if focus and rid not in focus:
+            continue
         cx, cy = _centre(_rings(f["geometry"]))
         px, py = MARGIN + (cx - x0) * scale, MARGIN + (y1 - cy) * scale
         n = counts.get(rid, 0)
         c = TIER.get(tiers[rid], GREY)
         r = 27
+        if focus:
+            r = 0
+            at, anchor = (px, py), "mm"
+            draw.text(at, SHORT.get(rid, f["properties"]["name"]), font=_font(34, bold=True), fill=INK, anchor=anchor,
+                      stroke_width=6, stroke_fill=WHITE)
+            continue
         if n:
             draw.ellipse([px - r, py - r, px + r, py + r], fill=c + (255,), outline=WHITE, width=3)
             draw.text((px, py), str(n), font=num, fill=WHITE, anchor="mm")
@@ -191,9 +223,13 @@ def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings 
                     dash=8, gap=5)
         draw.text((x + 56, y + 17), words, font=key, fill=INK, anchor="lm")
         x += 56 + int(draw.textlength(words, font=key)) + 48
-    draw.ellipse([MARGIN, y + 48, MARGIN + 36, y + 84], fill=GREY + (255,))
-    draw.text((MARGIN + 18, y + 66), "n", font=_font(22, bold=True), fill=WHITE, anchor="mm")
-    draw.text((MARGIN + 50, y + 66), f"{what}. Grey areas aren't watched.", font=key, fill=INK, anchor="lm")
+    if focus:
+        draw.text((MARGIN, y + 66), "Grey areas are outside your regions. Click the map to open the live version.",
+                  font=key, fill=INK, anchor="lm")
+    else:
+        draw.ellipse([MARGIN, y + 48, MARGIN + 36, y + 84], fill=GREY + (255,))
+        draw.text((MARGIN + 18, y + 66), "n", font=_font(22, bold=True), fill=WHITE, anchor="mm")
+        draw.text((MARGIN + 50, y + 66), f"{what}. Grey areas aren't watched.", font=key, fill=INK, anchor="lm")
 
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)

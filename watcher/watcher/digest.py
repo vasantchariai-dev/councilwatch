@@ -454,13 +454,15 @@ def render_html(d: Digest, map_src: str = None) -> str:
               "before it was included.", f"{MUTED}font-size:14px;")]
     if aud and aud.get("note"):
         body.append(p(E(aud["note"]), "font-size:15px;padding:10px 12px;background:#f3f2f1;border-left:4px solid #505a5f;"))
+    live = (f"{d.map_url}#region={aud['regions'][0]}" if aud and d.map_url else d.map_url)
     if map_src:
-        img = (f'<img src="{E(map_src)}" width="600" alt="{E(map_alt(d))}" '
+        alt = (f"Map of {region_list(aud['regions'])}." if aud else map_alt(d))
+        img = (f'<img src="{E(map_src)}" width="600" alt="{E(alt)}" '
                f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid #b1b4b6;">')
-        body.append(p(a_img(d.map_url, img), "margin:16px 0 4px 0;"))
-        if d.map_url:
-            body.append(p(f"{a(d.map_url, 'Open the live map')} (it asks for the team password).",
-                          f"{MUTED}font-size:14px;"))
+        body.append(p(a_img(live, img), "margin:16px 0 4px 0;"))
+    if live:
+        body.append(p(f"{a(live, 'Open the live map')} (it asks for the team password"
+                      + (": ask Vasant if you don't have it" if aud else "") + ").", f"{MUTED}font-size:14px;"))
 
     body.append(h2("The five that matter"))
     if not d.top:
@@ -583,7 +585,7 @@ def render_text(d: Digest) -> str:
     if aud and aud.get("note"):
         L += ["", aud["note"]]
     if d.map_url:
-        L += ["", f"Live map: {d.map_url}"]
+        L += ["", f"Live map: {d.map_url}" + (f"#region={aud['regions'][0]}" if aud else "")]
     h("The five that matter")
     if not d.top:
         L.append("Nothing new this week.")
