@@ -491,8 +491,7 @@ def render_html(d: Digest, map_src: str = None) -> str:
                f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid #b1b4b6;">')
         body.append(p(a_img(live, img), "margin:16px 0 4px 0;"))
     if live:
-        body.append(p(f"{a(live, 'Open the live map')} (it asks for the team password"
-                      + (": ask Vasant if you don't have it" if aud else "") + ").", f"{MUTED}font-size:14px;"))
+        body.append(p(f"{a(live, 'Open the live map')}.", f"{MUTED}font-size:14px;"))
 
     body.append(h2("The five that matter"))
     if not d.top:
