@@ -29,5 +29,6 @@ watcher/watcher.db-shm
 watcher/config/recipients.yaml
 watcher/digests/
 watcher/reports/alert_preview.html
+watcher/reports/alert_preview_map.png
 watcher/state/
 watcher/config/local.env

@@ -115,7 +115,7 @@ def _dashed(draw, pts, fill, width, dash=16, gap=10):
                 left = dash if on else gap
 
 
-def render(counts: Dict[str, int], tiers: Dict[str, str]) -> Optional[bytes]:
+def render(counts: Dict[str, int], tiers: Dict[str, str], what: str = "Findings this week") -> Optional[bytes]:
     data = boundaries()
     if not data:
         return None
@@ -193,7 +193,7 @@ def render(counts: Dict[str, int], tiers: Dict[str, str]) -> Optional[bytes]:
         x += 56 + int(draw.textlength(words, font=key)) + 48
     draw.ellipse([MARGIN, y + 48, MARGIN + 36, y + 84], fill=GREY + (255,))
     draw.text((MARGIN + 18, y + 66), "n", font=_font(22, bold=True), fill=WHITE, anchor="mm")
-    draw.text((MARGIN + 50, y + 66), "Findings this week. Grey areas aren't watched.", font=key, fill=INK, anchor="lm")
+    draw.text((MARGIN + 50, y + 66), f"{what}. Grey areas aren't watched.", font=key, fill=INK, anchor="lm")
 
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)

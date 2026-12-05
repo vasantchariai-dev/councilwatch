@@ -10,12 +10,15 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from watcher import mailer                                         # noqa: E402
+from watcher import mapimage                                       # noqa: E402
 from watcher.db import connect, now                                 # noqa: E402
 from watcher.digest import (E, FONT, LINK, MUTED, Builder, d_region_name, title_of,  # noqa: E402
                             nice_date)
@@ -29,6 +32,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--send", action="store_true")
+    ap.add_argument("--last", action="store_true", help="with --test: resend the most recent alert's findings")
     args = ap.parse_args()
     settings = load_settings()
     threshold = float(settings.get("digest", {}).get("alert_money_gbp_m", 50))
@@ -38,8 +42,12 @@ def main() -> int:
     b = Builder(conn, settings)
 
     since = (today - dt.timedelta(days=LOOKBACK_DAYS)).isoformat()
-    rows = conn.execute("""SELECT * FROM findings WHERE status='verified' AND tier IN ('priority','watching')
-                           AND created >= ? AND id NOT IN (SELECT finding_id FROM alert_log)""", (since,)).fetchall()
+    if args.last and args.test:
+        rows = conn.execute("""SELECT * FROM findings WHERE id IN (SELECT finding_id FROM alert_log
+                               WHERE alert_date=(SELECT MAX(alert_date) FROM alert_log))""").fetchall()
+    else:
+            rows = conn.execute("""SELECT * FROM findings WHERE status='verified' AND tier IN ('priority','watching')
+                               AND created >= ? AND id NOT IN (SELECT finding_id FROM alert_log)""", (since,)).fetchall()
     hits = []
     for r in rows:
         f = b._enrich(r)
@@ -73,20 +81,38 @@ def main() -> int:
             f'<p style="margin:0 0 4px 0;{MUTED}">“{E(f.quote)}”</p>'
             f'<p style="margin:0 0 16px 0;font-size:14px;"><a href="{E(f.link)}" style="{LINK}">{E(f.link_label)}</a></p>')
     text_lines.append("The full picture follows in Monday's digest.")
+    # A small map of where today's alerts are, as in the weekly digest. If it can't be drawn, the alert goes without it.
+    counts = dict(Counter(f.region for f in hits if f.region))
+    tiers = {r["id"]: r.get("tier", "priority")
+             for r in json.loads((ROOT.parent / "data" / "regions.json").read_text())["regions"]}
+    try:
+        png = mapimage.render(counts, tiers, what="Items in this alert")
+    except Exception as e:                       # noqa: BLE001
+        print(f"  map picture not drawn: {e}")
+        png = None
+    map_url = settings.get("digest", {}).get("map_url", "")
+    map_html = ""
+    if png:
+        img = (f'<img src="cid:regionmap" width="600" alt="Map of the 13 regions showing where the items in this '
+               f'alert are." style="display:block;width:100%;max-width:600px;height:auto;border:1px solid #b1b4b6;">')
+        map_html = (f'<p style="margin:0 0 16px 0;">' + (f'<a href="{E(map_url)}">{img}</a>' if map_url else img) + '</p>')
     text = "\n".join(text_lines)
     html = (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" '
             f'content="width=device-width, initial-scale=1"></head><body style="margin:0;padding:0;background:#fff;">'
             f'<div style="max-width:640px;margin:0 auto;padding:16px;{FONT}color:#0b0c0c;font-size:16px;line-height:1.45;">'
             f'<h1 style="font-size:20px;margin:0 0 12px 0;">{E(subject.replace("[Test] ", ""))}</h1>'
-            + "".join(html_parts) +
+            + map_html + "".join(html_parts) +
             f'<p style="{MUTED}font-size:13px;">The full picture follows in Monday\'s digest.</p></div></body></html>')
 
-    (ROOT / "reports" / "alert_preview.html").write_text(html)
+    (ROOT / "reports" / "alert_preview.html").write_text(html.replace("cid:regionmap", "alert_preview_map.png"))
+    if png:
+        (ROOT / "reports" / "alert_preview_map.png").write_bytes(png)
     print(f"{subject}\n  {len(hits)} finding{'s' * (len(hits) != 1)}; preview in reports/alert_preview.html")
     if not (args.test or args.send):
         return 0
     try:
-        sent = mailer.send(settings, subject, text, html, mailer.recipients("test" if args.test else "alerts"))
+        sent = mailer.send(settings, subject, text, html, mailer.recipients("test" if args.test else "alerts"),
+                           images=[("regionmap", png)] if png else None)
     except mailer.MailNotSetUp as e:
         print(f"Not sent: {e}")
         return 2
