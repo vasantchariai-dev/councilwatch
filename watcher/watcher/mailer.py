@@ -54,12 +54,40 @@ def recipients(list_name: str) -> List[str]:
     return found
 
 
+def people() -> List[dict]:
+    """Colleagues who get their own copy of the digest, from the 'people:' list in config/recipients.yaml:
+
+        people:
+          - name: Jo Bloggs
+            email: jo.bloggs@example.org
+            regions: [wm, em]          # region ids from data/regions.json
+            active: false              # true once they should start getting it
+
+    Only active entries with an address and at least one region are returned."""
+    if not RECIPIENTS.exists():
+        return []
+    data = yaml.safe_load(RECIPIENTS.read_text()) or {}
+    out = []
+    for p in data.get("people") or []:
+        if not isinstance(p, dict):
+            continue
+        email = str(p.get("email") or "").strip()
+        regions = [str(r) for r in (p.get("regions") or [])]
+        if "@" in email and regions:
+            out.append({"name": str(p.get("name") or email.split("@")[0]).strip(), "email": email,
+                        "regions": regions, "active": bool(p.get("active"))})
+    return out
+
+
 def send(settings: dict, subject: str, text: str, html: str, to: List[str],
          images: List[Tuple[str, bytes]] = None) -> List[str]:
     """Send one message per recipient (so nobody sees the others' addresses). Returns who it went to."""
     smtp = settings.get("smtp", {})
     sender, password = credentials(smtp.get("keychain_service", "council-watcher-smtp"))
     host, port = smtp.get("host", "smtp.gmail.com"), int(smtp.get("port", 465))
+    # Replies go to a real person rather than the sending account, if 'reply_to:' is set in config/recipients.yaml.
+    data = yaml.safe_load(RECIPIENTS.read_text()) if RECIPIENTS.exists() else {}
+    reply_to = str((data or {}).get("reply_to") or "").strip()
     sent = []
     with smtplib.SMTP_SSL(host, port, context=ssl.create_default_context(), timeout=60) as s:
         s.login(sender, password)
@@ -68,6 +96,8 @@ def send(settings: dict, subject: str, text: str, html: str, to: List[str],
             msg["Subject"] = subject
             msg["From"] = formataddr((smtp.get("from_name", "Regional intelligence"), sender))
             msg["To"] = addr
+            if "@" in reply_to:
+                msg["Reply-To"] = reply_to
             msg["Date"] = formatdate(localtime=True)
             msg["Message-ID"] = make_msgid(domain=sender.split("@")[-1])
             msg.set_content(text)

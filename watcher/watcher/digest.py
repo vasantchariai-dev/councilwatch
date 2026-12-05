@@ -89,6 +89,7 @@ class Digest:
     counts: Dict[str, int] = field(default_factory=dict)
     region_counts: Dict[str, int] = field(default_factory=dict)  # findings per region, for the map picture
     map_url: str = ""
+    audience: Optional[dict] = None       # a tailored copy: {"name", "regions": [ids], "note"}; None for the full digest
 
 
 def week_ending(today: dt.date) -> dt.date:
@@ -173,9 +174,15 @@ class Builder:
         return kept
 
     # -- the sections ------------------------------------------------------------------------------
-    def build(self, week_end: dt.date, include_sent: bool = False) -> Digest:
-        d = Digest(week_end - dt.timedelta(days=6), week_end, dt.datetime.now())
+    def build(self, week_end: dt.date, include_sent: bool = False, audience: Optional[dict] = None) -> Digest:
+        """audience: build a tailored copy for one person, with only the findings and meetings in their regions."""
+        if audience and audience.get("note"):
+            audience = dict(audience, note=audience["note"].replace("{regions}", region_list(audience["regions"]))
+                            .replace("{name}", audience.get("name", "").split(" ")[0]))
+        d = Digest(week_end - dt.timedelta(days=6), week_end, dt.datetime.now(), audience=audience)
         found = self.candidates(week_end, include_sent)
+        if audience:
+            found = [f for f in found if f.region in audience["regions"]]
         d.finding_ids = [f.id for f in found]
         cap = int(self.cfg.get("max_per_region", 6))
 
@@ -232,12 +239,18 @@ class Builder:
         d.region_counts = dict(Counter(f.region for f in found if f.region))
         d.map_url = self.cfg.get("map_url", "")
         d.coming_up = self.coming_up(week_end)
-        d.coverage = self.coverage(d, found)
+        if audience:
+            d.coming_up = [m for m in d.coming_up if m["region_id"] in audience["regions"]]
+            bodies = [self.tier1[r]["body"] for r in audience["regions"] if r in self.tier1]
+            d.coverage = [f"This copy covers {region_list(audience['regions'])}: committee papers from "
+                          f"{', '.join(bodies)}, and from the local councils in the area whose papers we can read."]
+        else:
+            d.coverage = self.coverage(d, found)
         n_dec = sum(1 for f in found if f.kind == "decision" and (_date(f.meeting_date) or week_end) <= week_end)
         n_risk = sum(1 for f in found if f.at_risk)
         d.counts = dict(findings=len(found), decisions=n_dec, at_risk=n_risk, cpc=sum(f.cpc for f in found))
-        d.subject = (f"Regional intelligence: week to {nice_date(week_end)} – "
-                     f"{n_dec} decision{'s' * (n_dec != 1)}, {n_risk} at risk")
+        d.subject = (f"Regional intelligence{': ' + region_list(audience['regions']) + ',' if audience else ':'} "
+                     f"week to {nice_date(week_end)} – {n_dec} decision{'s' * (n_dec != 1)}, {n_risk} at risk")
         return d
 
     def coming_up(self, week_end: dt.date) -> List[dict]:
@@ -265,7 +278,7 @@ class Builder:
             hits = [t for t in hits if not ROUTINE.match(t)]
             body, cl = m["body"], committee.lower()
             label = (committee if body.lower() in cl else body if cl in body.lower() else f"{body}: {committee}")
-            out.append(dict(date=m["date"], body=body, committee=committee, label=label, url=m["url"], region=reg.get("name", ""),
+            out.append(dict(region_id=m["source_id"], date=m["date"], body=body, committee=committee, label=label, url=m["url"], region=reg.get("name", ""),
                             tier=reg.get("tier", ""), items=hits[:3], more_items=max(0, len(hits) - 3), note=note))
         out.sort(key=lambda x: (x["date"], x["tier"] != "priority"))
         return out
@@ -398,7 +411,7 @@ def _tags(f: Finding) -> List[str]:
     return tags
 
 
-def map_alt(d: Digest) -> str:
+def map_alt(d: Digest) -> str:  # noqa: D401
     parts = [f"{REGION_NAMES.get(r, r)} {n}" for r, n in sorted(d.region_counts.items(), key=lambda kv: -kv[1])]
     return ("Map of the 13 regions, priority regions in green and regions we're watching in orange. Findings this "
             "week: " + (", ".join(parts) if parts else "none") + ".")
@@ -432,11 +445,15 @@ def render_html(d: Digest, map_src: str = None) -> str:
         out.append(p(a(f.link, f.link_label), "margin-bottom:16px;font-size:14px;"))
         return "".join(out)
 
-    body = [f'<h1 style="{FONT}{COLOUR}font-size:24px;line-height:1.25;margin:0 0 6px 0;">Regional intelligence</h1>',
+    aud = d.audience
+    body = [f'<h1 style="{FONT}{COLOUR}font-size:24px;line-height:1.25;margin:0 0 6px 0;">Regional intelligence'
+            + (f": {E(region_list(aud['regions']))}" if aud else "") + '</h1>',
             p(f"Week to {E(nice_date(d.week_end, year=True))}. {d.counts.get('findings', 0)} checked findings from "
               f"council and combined authority papers.", f"{MUTED}"),
             p("Every item links to the paper it came from. Each finding was checked against the paper's text "
               "before it was included.", f"{MUTED}font-size:14px;")]
+    if aud and aud.get("note"):
+        body.append(p(E(aud["note"]), "font-size:15px;padding:10px 12px;background:#f3f2f1;border-left:4px solid #505a5f;"))
     if map_src:
         img = (f'<img src="{E(map_src)}" width="600" alt="{E(map_alt(d))}" '
                f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid #b1b4b6;">')
@@ -486,16 +503,18 @@ def render_html(d: Digest, map_src: str = None) -> str:
         body.append(p("", "margin-bottom:12px;"))
 
     body.append(h2("New schemes spotted"))
-    body.append(p("Possible additions to the map. Check before adding.", f"{MUTED}font-size:14px;"))
+    body.append(p("Named in the papers but not yet on the map." if aud else
+                  "Possible additions to the map. Check before adding.", f"{MUTED}font-size:14px;"))
     if not d.new_schemes:
         body.append(p("None this week."))
     for f in d.new_schemes:
         body.append(p(f"<strong>{E(f.new_scheme)}</strong> ({E(d_region_name(d, f))}): {E(f.headline)} "
                       f"{a(f.link, f.link_label)}", "margin-bottom:10px;"))
 
-    body.append(h2("Language this week"))
-    body.append(p("This section starts once four weeks of papers have built up, so the watcher can compare "
-                  "this week with the last four.", f"{MUTED}"))
+    if not aud:
+        body.append(h2("Language this week"))
+        body.append(p("This section starts once four weeks of papers have built up, so the watcher can compare "
+                      "this week with the last four.", f"{MUTED}"))
 
     body.append(h2("Coming up"))
     body.append(p("Strategic body meetings in the next 14 days.", f"{MUTED}font-size:14px;"))
@@ -511,7 +530,7 @@ def render_html(d: Digest, map_src: str = None) -> str:
         body.append(p(f"<strong>{E(nice_date(m['date']))}</strong>: {a(m['url'], m['label'])}"
                       f" <span style=\"{MUTED}\">({E(m['region'])})</span>{extra}", "margin-bottom:10px;"))
 
-    body.append(h2("Coverage"))
+    body.append(h2("About this copy" if aud else "Coverage"))
     body.append("".join(p(E(line), "font-size:14px;") for line in d.coverage))
     body.append(p("Sent by the council papers watcher. It reads public committee papers only. "
                   "Findings are summaries: check the paper before quoting them.", f"{MUTED}font-size:13px;margin-top:24px;"))
@@ -525,6 +544,11 @@ def render_html(d: Digest, map_src: str = None) -> str:
 
 
 REGION_NAMES = {r["id"]: r["name"] for r in json.loads((PROJECT / "data" / "regions.json").read_text())["regions"]}
+
+
+def region_list(ids: List[str]) -> str:
+    names = [REGION_NAMES.get(i, i) for i in ids]
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
 def d_region_name(d: Digest, f: Finding) -> str:
@@ -551,9 +575,13 @@ def render_text(d: Digest) -> str:
         L.append(f"  {f.link_label}: {f.link}")
         L.append("")
 
-    L += [f"Regional intelligence: week to {nice_date(d.week_end, year=True)}", "",
+    aud = d.audience
+    L += [f"Regional intelligence{': ' + region_list(aud['regions']) if aud else ''}: week to "
+          f"{nice_date(d.week_end, year=True)}", "",
           f"{d.counts.get('findings', 0)} checked findings from council and combined authority papers. Every item "
           "links to the paper it came from."]
+    if aud and aud.get("note"):
+        L += ["", aud["note"]]
     if d.map_url:
         L += ["", f"Live map: {d.map_url}"]
     h("The five that matter")
@@ -591,8 +619,9 @@ def render_text(d: Digest) -> str:
         L += [f"* {f.new_scheme} ({d_region_name(d, f)}): {f.headline} {f.link}"]
     if not d.new_schemes:
         L.append("None this week.")
-    h("Language this week")
-    L.append("This section starts once four weeks of papers have built up.")
+    if not aud:
+        h("Language this week")
+        L.append("This section starts once four weeks of papers have built up.")
     h("Coming up")
     L += ["Strategic body meetings in the next 14 days.", ""]
     for m in d.coming_up:
@@ -604,7 +633,7 @@ def render_text(d: Digest) -> str:
             L.append(f"  {m['note'].capitalize()}.")
     if not d.coming_up:
         L.append("No meetings found.")
-    h("Coverage")
+    h("About this copy" if aud else "Coverage")
     L += [f"* {line}" for line in d.coverage]
     L += ["", "Sent by the council papers watcher. It reads public committee papers only. Findings are summaries: "
               "check the paper before quoting them.", ""]

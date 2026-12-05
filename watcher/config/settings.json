@@ -12,7 +12,8 @@
   "digest": {
     "max_per_region": 6,
     "alert_money_gbp_m": 50,
-    "map_url": "https://vasantchariai-dev.github.io/uk-intel-map-v2/"
+    "map_url": "https://vasantchariai-dev.github.io/uk-intel-map-v2/",
+    "tailored_note": "DRAFT: You're getting this because you cover {regions}. Each Monday it summarises last week's public committee papers from the combined authority and councils there. The summaries are written by AI and checked against each paper's wording, but check the paper before quoting or sharing. For internal use. Questions or suggestions: reply to Vasant."
   },
   "read": {
     "model": "sonnet",
