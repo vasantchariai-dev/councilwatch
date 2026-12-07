@@ -1,0 +1,464 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "ne",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "ne-crown-works",
+      "changes": {
+        "status": "Cabinet gave unanimous in-principle approval in March 2026 for Phase 1; the Delegated Decision Record was published on 25th November and the Grant Funding Agreement has been completed.",
+        "status_date": "2026-12-08"
+      },
+      "source": {
+        "title": "North East MSA, 8 December 2026: Crown Works Studios",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=4"
+      },
+      "evidence": {
+        "quote": "Cabinet’s decision in March 2026 saw £38.5million allocated to support delivery of the first phase of Crown Works Studios",
+        "page": 4,
+        "finding_id": "0c63cbf2b53c",
+        "summary": "Cabinet allocated £38.5million in March 2026 to deliver Phase 1 of Crown Works Studios, with planning permission granted in October 2026 and the Grant Funding Agreement with Sunderland City Council completed. Site construction is due to start early in 2027."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-forth-yards",
+      "changes": {
+        "status": "Forth Yards is about 36 hectares of largely brownfield land along the River Tyne, with £121.8 million approved by Government for planning, enabling and de-risking works, land assembly and strategic infrastructure. Homes England acquired the 7.9-hectare Quayside West site in 2024, and the next phase is Homes England appointing a development partner.",
+        "status_date": "2026-12-08"
+      },
+      "source": {
+        "title": "North East MSA, 8 December 2026: Newcastle Gateshead Mayoral Development Zone",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=2"
+      },
+      "evidence": {
+        "quote": "including £121.8 million approved by Government to support planning, enabling and de-risking works, further land assembly and strategic infrastructure",
+        "page": 2,
+        "finding_id": "28cd3175aeea",
+        "summary": "Forth Yards is about 36 hectares of largely brownfield land along the River Tyne, with £121.8 million approved by Government for planning, enabling and de-risking works, land assembly and strategic infrastructure. Homes England acquired the 7.9-hectare Quayside West site in 2024, and the next phase is Homes England appointing a development partner."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-gateshead-quays",
+      "changes": {
+        "status": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "North East MSA, 24 November 2026: 2027/28 Draft Budget and Medium-Term Financial Plan",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1914#page=14"
+      },
+      "evidence": {
+        "quote": "Works are also progressing on our MDZ strategic sites, including on-site work funded by the £38m investment in Crown Works in Sunderland.",
+        "page": 14,
+        "finding_id": "e9a43e9606c6",
+        "summary": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-mdz-newcastle-gateshead",
+      "changes": {
+        "status": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "North East MSA, 24 November 2026: 2027/28 Draft Budget and Medium-Term Financial Plan",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1914#page=14"
+      },
+      "evidence": {
+        "quote": "Works are also progressing on our MDZ strategic sites, including on-site work funded by the £38m investment in Crown Works in Sunderland.",
+        "page": 14,
+        "finding_id": "e9a43e9606c6",
+        "summary": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "ne-north-east-regional-investment-fund-nerif",
+      "name": "North East Regional Investment Fund (NERIF)",
+      "region": "ne",
+      "status": "Recommended that Cabinet endorse the NERIF concept and objectives, endorse the principles for pipeline development, prioritisation, governance and assurance, and delegate authority to officers to mobilise. Nothing is yet agreed, and the report authorises no borrowing, capital commitments or individual project approvals.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Building the North East Regional Investment Fund: A Strategic Approach for Regional Investment and Delivery",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1921#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The ambition is to align at least £1bn of MSA, public, institutional and private capital over time",
+        "page": 2,
+        "finding_id": "5b29a3e57455"
+      }
+    },
+    {
+      "id": "ne-aykley-heads-durham",
+      "name": "Aykley Heads, Durham",
+      "region": "ne",
+      "status": "Cabinet allocated £25m to the Aykley Heads site in Durham, which is now at business case stage, with works expected to start in 2027/28 to deliver Grade A office space. The paper also gives a £70m investment in the North East Fund and a £1bn Regional Investment Fund in development, intended to draw in private and institutional capital.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: 2027/28 Draft Budget and Medium-Term Financial Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1914#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Cabinet also allocated £25m investment into the Aykley Heads site in Durham; this is now at business case stage",
+        "page": 14,
+        "finding_id": "bca298b263f8"
+      }
+    },
+    {
+      "id": "ne-northumberland-growth-fund",
+      "name": "Northumberland Growth Fund",
+      "region": "ne",
+      "status": "The Northumberland Growth Fund is a new investment fund unlocked by the £10billion QTS Blackstone investment in the Cambois data centre campus, with funding released in phases up to a maximum of £110m. To date, £18.25m has been received and allocated, with the rest tied to completion of building phases.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Northumberland Growth Fund",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Funding will be unlocked in phases linked to key milestones on the site, up to a maximum value of £110m.",
+        "page": 3,
+        "finding_id": "948b8aedd298"
+      }
+    },
+    {
+      "id": "ne-qts-data-centre-campus-cambois",
+      "name": "QTS data centre campus, Cambois",
+      "region": "ne",
+      "status": "Enabling works have started on the £10bn QTS data centre campus at Cambois, expected to create more than 1,600 jobs. It forms part of the North East AI Growth Zone.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Economic Development and Growth update",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the start of enabling works on the £10bn QTS data centre campus at Cambois, expected to create more than 1,600 jobs",
+        "page": 2,
+        "finding_id": "06be967fdfad"
+      }
+    },
+    {
+      "id": "ne-gateshead-central-integrated-transport-improveme",
+      "name": "Gateshead Central Integrated Transport Improvements",
+      "region": "ne",
+      "status": "The pipeline lists the Gateshead Central Integrated Transport Improvements (GA02) at £100,000,000, covering remediation of the A167 Flyover/Viaduct and reconfiguration of the road network around Gateshead town centre. It aims to reduce severance and facilitate economic growth and regeneration, and Gateshead Interchange refurbishment is separately listed at £50,000,000.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Delivering the Mayor's Local Transport Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Reconfiguration of road network in and around Gateshead town centre to reduce severance and facilitate economic growth and regeneration",
+        "page": 1,
+        "finding_id": "666c3d698533"
+      }
+    },
+    {
+      "id": "ne-msa-apprenticeship-brokerage-pilot",
+      "name": "MSA Apprenticeship Brokerage Pilot",
+      "region": "ne",
+      "status": "Approved the approach for the North East MSA to become an Apprenticeship Brokerage Pilot area, and delegated approval of the delivery plan, including up to £10m of DWP pilot funding, to the Chief Executive in consultation with the portfolio holder.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Delivering a North East Apprenticeship Brokerage Pilot to Create Real AOpportunity for Young People and Employers",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1913#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "seeking the maximum £10m allocation over three years. It aimed to deliver 1,500 additional apprenticeship starts for young people aged 16–24 by March 2029",
+        "page": 3,
+        "finding_id": "fa78727c7a5d"
+      }
+    },
+    {
+      "id": "ne-energy-central-institute-blyth",
+      "name": "Energy Central Institute, Blyth",
+      "region": "ne",
+      "status": "JDR Cable Systems has opened a £130m+ facility at Northumberland Energy Park, and construction has started on the £25m Energy Central Institute in Blyth. The Energy Central Institute is also one of the investments progressing under the Growth Fund.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Economic Development and Growth update",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the opening of JDR Cable Systems’ £130m+ facility at Northumberland Energy Park and the start of construction on the £25m Energy Central Institute in Blyth",
+        "page": 2,
+        "finding_id": "f2df6d5285f4"
+      }
+    },
+    {
+      "id": "ne-international-advanced-manufacturing-park-iamp-i",
+      "name": "International Advanced Manufacturing Park (IAMP) infrastructure",
+      "region": "ne",
+      "status": "The pipeline includes IAMP infrastructure (ST15) at £15,000,000 to build roads and a bridge over the River Don, plus a further £35,000,000 item for additional highway infrastructure to accommodate growth. Active travel measures to the IAMP are also listed, alongside a £6,000,000 non-motorised user package (SU26).",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Delivering the Mayor's Local Transport Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Build roads and related infrastructure to support development at the International Advanced Manufacturing Park, including a bridge over the River Don and connecting roads.",
+        "page": 4,
+        "finding_id": "5c921f9d8361"
+      }
+    },
+    {
+      "id": "ne-hirst-masterplan",
+      "name": "Hirst Masterplan",
+      "region": "ne",
+      "status": "Recommended: approve expanding the pilot area to Chestnut Street (Woodhorn Road to First Avenue), and consider £3.790m council capital funding in the February 2027 Budget and MTFP, conditional on the RIBA Stage 2 approvals.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Hirst Masterplan: Expansion of Pilot Area, Capital Funding and Home Loss and Disturbance Policy",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34520#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "To seek capital funding of £3.790m to contribute to the overall costs of this project which totals £11.227m.",
+        "page": 2,
+        "finding_id": "c389fead923f"
+      }
+    },
+    {
+      "id": "ne-national-housing-delivery-fund-nhdf",
+      "name": "National Housing Delivery Fund (NHDF)",
+      "region": "ne",
+      "status": "The Hirst team was notified in May 2026 that the North East MSA and Homes England had agreed the demonstrator street as a housing priority site aimed at the National Housing Delivery Fund, a £143m regional fund. An application for £5.630m has been submitted, but the fund does not cover construction costs, so other funding is needed for that phase.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Hirst Masterplan: Expansion of Pilot Area, Capital Funding and Home Loss and Disturbance Policy",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34520#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This is a £143m regional fund which will be used to unlock housing growth.",
+        "page": 8,
+        "finding_id": "a51e6f773a04"
+      }
+    },
+    {
+      "id": "ne-bebside-to-town-centre-active-travel-route",
+      "name": "Bebside to Town Centre Active Travel Route",
+      "region": "ne",
+      "status": "Recommended that authority be delegated to the s151 Officer and the Executive Director for Place & Regeneration to enter into a Grant Funding Agreement of £4,836,169, to update the Capital Medium Term Financial Plan, and to execute project contracts subject to funding and procurement rules.",
+      "status_date": "2026-11-10",
+      "sources": [
+        {
+          "title": "Northumberland, 10 November 2026: Bebside to Town Centre Active Travel Route - Full Business Case",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=33786#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Bebside to Town Centre Active Travel Route will create a new walking, wheeling and cycling corridor linking Blyth Bebside Station on the Northumberland Line",
+        "page": 2,
+        "finding_id": "8a60922d2b78"
+      }
+    },
+    {
+      "id": "ne-energising-blyth-programme",
+      "name": "Energising Blyth Programme",
+      "region": "ne",
+      "status": "The route is a significant part of the £95m Energising Blyth Programme, a placemaking 'whole town' programme supported by UK Government, Northumberland County Council and the North East Mayoral Strategic Authority. The route is also expected to support future connectivity to the Chase Farm Link, proposed as part of the Blyth Relief Road.",
+      "status_date": "2026-11-10",
+      "sources": [
+        {
+          "title": "Northumberland, 10 November 2026: Bebside to Town Centre Active Travel Route - Full Business Case",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=33786#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This project is a significant part of the £95m Energising Blyth Programme supported by UK Government, Northumberland County Council (“NCC”) and North East Mayoral Strategic…",
+        "page": 1,
+        "finding_id": "2fd0780699d9"
+      }
+    },
+    {
+      "id": "ne-hadrian-s-wall-visitor-exploration-northumberlan",
+      "name": "Hadrian's Wall Visitor Exploration Northumberland Project",
+      "region": "ne",
+      "status": "Cabinet is recommended to approve expenditure of up to £4.975 million, funded in full by the Borderlands Inclusive Growth Deal, and to note that £0.339 million has already been spent and funded by revenue.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Borderlands – Hadrian's Wall Visitor Exploration Northumberland Project",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34534#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Delivery of a new 1.94km segregated cycleway alongside the Military Road; and, Installation of 41 consistent, digitally enabled waymarkers and interpretation points",
+        "page": 3,
+        "finding_id": "aeb83657f4b6"
+      }
+    },
+    {
+      "id": "ne-aykley-heads-durham-innovation-district",
+      "name": "Aykley Heads / Durham Innovation District",
+      "region": "ne",
+      "status": "Cabinet agreed a £27 million package in March 2026 to support phase one of Aykley Heads.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "North East MSA, 8 December 2026: Durham Innovation District and Aykley Heads",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Cabinet agreed a package of £27 million to support phase one of the development of Aykley Heads",
+        "page": 5,
+        "finding_id": "b9900d8ab212"
+      }
+    },
+    {
+      "id": "ne-regional-digital-twin-and-monitoring-package",
+      "name": "Regional Digital Twin and Monitoring package",
+      "region": "ne",
+      "status": "The pipeline includes a transport innovation programme (MSA56) to deliver technology and innovation projects responding to community-identified problems, with cost TBC. Related items include a £7,484,495.67 regional digital twin, demand responsive micromobility trials, and autonomous vehicle tests on the strategic network.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Delivering the Mayor's Local Transport Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Deliver technology and innovation projects that respond to transport problems identified by communities.",
+        "page": 9,
+        "finding_id": "6d64c9c6b6f1"
+      }
+    },
+    {
+      "id": "ne-blyth-to-st-mary-s-lighthouse-cycle-path-upgrade",
+      "name": "Blyth to St Mary's Lighthouse cycle path upgrade",
+      "region": "ne",
+      "status": "Members explored public consultation on transport schemes, noting opposition from Seaton Sluice residents to a proposed £14m cycle path upgrade between Blyth and St Mary's Lighthouse. They asked for further information on the business case and rationale for the upgrade.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "North East MSA, 8 December 2026: OSC19/10/26 Transport Investment Programme",
+          "url": "https://northeast-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=1938#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "residents in Seaton Sluice, Northumberland who had expressed opposition to a proposed £14m cycle path upgrade",
+        "page": 2,
+        "finding_id": "26716b6e1296"
+      }
+    },
+    {
+      "id": "ne-events-fund",
+      "name": "Events Fund",
+      "region": "ne",
+      "status": "The Mayor announced the launch of the Events Fund, investing £6 million over two years in major and grassroots events, with expressions of interest due by 26 November 2026. She also said the authority is seeking greater funding flexibility ahead of the Government's Budget.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Mayor's Announcements",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1913#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Events Fund had been launched, which would invest £6 million of funding over two years to support major and grassroots events",
+        "page": 2,
+        "finding_id": "34b2852bec9b"
+      }
+    },
+    {
+      "id": "ne-creative-places-and-spaces-programme",
+      "name": "Creative Places and Spaces Programme",
+      "region": "ne",
+      "status": "The Council plans to seek further funding from the NE MSA Events Fund, which has £7.6m available over the next two financial years, and from the £4.2m Creative Places and Spaces Programme. Several major cultural and heritage projects are moving towards delivery or funding applications.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Northumberland Cultural Investment Programme",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34538#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the NE MSA Events Fund, which has £7.6m available over the next two financial years, alongside funding for place-based cultural development through the £4.2m Creative…",
+        "page": 5,
+        "finding_id": "024b8ea3dbe5"
+      }
+    },
+    {
+      "id": "ne-energising-blyth-culture-and-placemaking-program",
+      "name": "Energising Blyth Culture and Placemaking Programme",
+      "region": "ne",
+      "status": "The paper sets out external funding secured for culture and placemaking, including £1.5m through the Town Deal for Energising Blyth, £0.355m via the North East Mayoral Strategic Authority for the Festival of Energy with ORE Catapult and others, and £0.215m from the NE MSA Events Programme. It also reports £0.597m over four years for the Pride in Place Culture and Placemaking 2 project and £2.34m attracted by Create Berwick.",
+      "status_date": "2026-12-08",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Northumberland Cultural Investment Programme",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34538#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A further £0.355m was secured through the North East Mayoral Strategic Authority (NE MSA) to deliver the Festival of Energy",
+        "page": 5,
+        "finding_id": "a4ad6401b6ae"
+      }
+    }
+  ]
+}

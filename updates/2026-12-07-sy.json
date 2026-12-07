@@ -1,0 +1,202 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "sy",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "sy-tcr",
+      "changes": {
+        "status": "Highways maintenance in 2026/27 draws on SYMCA funding routed through the City Region Sustainable Transport Settlement, including £3.3 million a year for Transport Network Asset Management and £1.1 million a year for the Local and Neighbourhood Complementary Transport Programme. The Local Highway Maintenance Fund also reached the Council via SYMCA, at £1.94 million.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "Barnsley, 1 December 2026: Highways Capital Programme",
+        "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139595#page=4"
+      },
+      "evidence": {
+        "quote": "From 2022/23 to 2026/27 this integrated transport settlement was named locally as City Region Sustainable Transport Settlement (CRSTS).",
+        "page": 4,
+        "finding_id": "7c4482767510",
+        "summary": "Highways maintenance in 2026/27 draws on SYMCA funding routed through the City Region Sustainable Transport Settlement, including £3.3 million a year for Transport Network Asset Management and £1.1 million a year for the Local and Neighbourhood Complementary Transport Programme. The Local Highway Maintenance Fund also reached the Council via SYMCA, at £1.94 million."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-don-valley-corridor",
+      "changes": {
+        "status": "Recommended: approve up to £1.2m Gainshare revenue over three years; Sheffield City Council to act as Accountable Body for the Sheffield element; delegate authority to the Executive Director, with Finance and Legal, to finalise funding and governance arrangements and approve work packages.",
+        "status_date": "2026-11-11"
+      },
+      "source": {
+        "title": "Sheffield, 11 November 2026: Don Valley Corridor Investment Programme",
+        "url": "https://democracy.sheffield.gov.uk/mgConvert2PDF.aspx?ID=89104#page=3"
+      },
+      "evidence": {
+        "quote": "Approve the use of up to £1.2m Gainshare Revenue over a three year period to contribute to the Don Valley Corridor development programme.",
+        "page": 3,
+        "finding_id": "354e37d62ea7",
+        "summary": "The committee is asked to approve up to £1.2m of Sheffield Gainshare revenue over three years towards an initial £5.4m Don Valley Corridor programme led by SYMCA with Sheffield and Rotherham councils. The funding will pay for capacity, feasibility, masterplanning, technical assessment and business-case work to build an investable pipeline."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "sy-investment-zone",
+      "changes": {
+        "status": "The paper says the corridor lies within the core of the South Yorkshire Investment Zone and is one of four regionally significant Growth Areas. It sets out innovation projects including the Sheffield Innovation Spine, Waverley and Advanced Manufacturing Park expansion, and a Rotherham Gateway Innovation Campus, with more than 18,000 jobs and an estimated £1.3bn GVA.",
+        "status_date": "2026-11-11"
+      },
+      "source": {
+        "title": "Sheffield, 11 November 2026: Don Valley Corridor Investment Programme",
+        "url": "https://democracy.sheffield.gov.uk/mgConvert2PDF.aspx?ID=89104#page=5"
+      },
+      "evidence": {
+        "quote": "Waverley & Advance Manufacturing Park Expansion: Growth of the UK’s leading advanced manufacturing innovation district, adding 2,000 jobs and 1.5m sq ft of new R&D…",
+        "page": 5,
+        "finding_id": "d1cd18d30adc",
+        "summary": "The paper says the corridor lies within the core of the South Yorkshire Investment Zone and is one of four regionally significant Growth Areas. It sets out innovation projects including the Sheffield Innovation Spine, Waverley and Advanced Manufacturing Park expansion, and a Rotherham Gateway Innovation Campus, with more than 18,000 jobs and an estimated £1.3bn GVA."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-amp",
+      "changes": {
+        "status": "The paper says the corridor lies within the core of the South Yorkshire Investment Zone and is one of four regionally significant Growth Areas. It sets out innovation projects including the Sheffield Innovation Spine, Waverley and Advanced Manufacturing Park expansion, and a Rotherham Gateway Innovation Campus, with more than 18,000 jobs and an estimated £1.3bn GVA.",
+        "status_date": "2026-11-11"
+      },
+      "source": {
+        "title": "Sheffield, 11 November 2026: Don Valley Corridor Investment Programme",
+        "url": "https://democracy.sheffield.gov.uk/mgConvert2PDF.aspx?ID=89104#page=5"
+      },
+      "evidence": {
+        "quote": "Waverley & Advance Manufacturing Park Expansion: Growth of the UK’s leading advanced manufacturing innovation district, adding 2,000 jobs and 1.5m sq ft of new R&D…",
+        "page": 5,
+        "finding_id": "d1cd18d30adc",
+        "summary": "The paper says the corridor lies within the core of the South Yorkshire Investment Zone and is one of four regionally significant Growth Areas. It sets out innovation projects including the Sheffield Innovation Spine, Waverley and Advanced Manufacturing Park expansion, and a Rotherham Gateway Innovation Campus, with more than 18,000 jobs and an estimated £1.3bn GVA."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-outcomes-lnrs",
+      "changes": {
+        "status": "Recommended that Cabinet endorse the LNRS and delegate authority to the Executive Director for Place to approve and formally adopt the final version, including minor amendments.",
+        "status_date": "2026-11-04"
+      },
+      "source": {
+        "title": "Barnsley, 4 November 2026: South Yorkshire Local Nature Recovery Strategy",
+        "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=138937#page=2"
+      },
+      "evidence": {
+        "quote": "Delegate authority to the Executive Director for Place, in consultation with the Cabinet Spokesperson for Regeneration and Assets, to approve and formally adopt the final…",
+        "page": 2,
+        "finding_id": "f42066b05c6e",
+        "summary": "Barnsley Cabinet is asked to endorse the South Yorkshire Local Nature Recovery Strategy and delegate final adoption to the Executive Director for Place, in consultation with the Cabinet Spokesperson for Regeneration and Assets. Adoption would allow the Strategy to be published as the agreed framework for nature recovery across Barnsley, Doncaster, Rotherham and Sheffield."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "sy-goldthorpe-town-deal-programme",
+      "name": "Goldthorpe Town Deal programme",
+      "region": "sy",
+      "status": "The Goldthorpe Town Deal secured £23.1m of Government funding for 2022/23 to 2027/28, now fully allocated across Goldthorpe, Thurnscoe and Bolton upon Dearne. Projects include the Goldthorpe Housing Project and the ES10 employment site, and the paper notes weak property values, high vacancy and substantial private investment in major housing allocation sites.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Barnsley, 2 December 2026: Barnsley Dearne 2040 Vision and Masterplan",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Council secured £23.1m of Government funding to be delivered over the period 2022/23 to 2027/28.",
+        "page": 2,
+        "finding_id": "9c964584bbb0"
+      }
+    },
+    {
+      "id": "sy-pride-in-place-programme-rotherham-and-maltby-ea",
+      "name": "Pride in Place programme (Rotherham and Maltby East)",
+      "region": "sy",
+      "status": "Rotherham's Pride in Place programme is a 10 year, £19.5million government programme, split 75% capital and 25% revenue across three investment periods. The Council acts as Accountable Body, and Rotherham's plan was approved by MHCLG in March 2026.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Rotherham, 1 December 2026: Update on Pride in Place programme",
+          "url": "https://moderngov.rotherham.gov.uk/mgConvert2PDF.aspx?ID=161037#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "10 Year programme - £19.5million • 75% Capital / 25% Revenue • Divided into three investment periods – 4years, 3 years, 3 years",
+        "page": 3,
+        "finding_id": "ced326067eab"
+      }
+    },
+    {
+      "id": "sy-barnsley-dearne-2040-vision-and-masterplan",
+      "name": "Barnsley Dearne 2040 Vision and Masterplan",
+      "region": "sy",
+      "status": "Recommended that Cabinet approves publication of the Vision and Masterplan and the development of a phased delivery plan and investment programme.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Barnsley, 2 December 2026: Barnsley Dearne 2040 Vision and Masterplan",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approves publication of the Barnsley Dearne 2040 Vision and Masterplan as the strategic framework for future regeneration and investment in the Dearne",
+        "page": 1,
+        "finding_id": "d55974d724f4"
+      }
+    },
+    {
+      "id": "sy-10m-investment-in-barnsley-s-highway-network",
+      "name": "£10m investment in Barnsley's highway network",
+      "region": "sy",
+      "status": "Cabinet to note that officers will work up detailed proposals for the £10m, with a future Cabinet report to approve the Highways Capital Programme 2027/28.",
+      "status_date": "2026-11-04",
+      "sources": [
+        {
+          "title": "Barnsley, 4 November 2026: £10m investment in Barnsley's highway network (Cab.04.11.2026/9)",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=138877#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "proposed £10m will cover the period from 2027/28 to 2030/31",
+        "page": 4,
+        "finding_id": "8697c7613a92"
+      }
+    },
+    {
+      "id": "sy-impact-fund-pride-in-place-rotherham",
+      "name": "Impact Fund (Pride in Place, Rotherham)",
+      "region": "sy",
+      "status": "The Impact Fund brings £1.5m to RMBC, made up of £604,000 for community facilities and £896,000 for a children's playground programme. It is aimed at community spaces, public spaces and high street and town centre revitalisation.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Rotherham, 1 December 2026: Update on Pride in Place programme",
+          "url": "https://moderngov.rotherham.gov.uk/mgConvert2PDF.aspx?ID=161037#page=16"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Impact Fund - £1.5m to RMBC Objectives • Community Spaces • Public Spaces • High St & Town Centre revitalisation",
+        "page": 16,
+        "finding_id": "40685bff6f33"
+      }
+    }
+  ]
+}

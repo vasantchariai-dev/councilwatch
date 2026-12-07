@@ -1,0 +1,1140 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "wm",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "wm-investment-programme",
+      "changes": {
+        "status": "The Q2 Investment Programme dashboard reports 44 projects with 41 still in delivery, and project funding of £835.19 m against £759.51m total spend. It also reports headline outcomes including 74,658 total jobs delivered and GVA of £8,417,478,264.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38633#page=1"
+      },
+      "evidence": {
+        "quote": "The West Midlands Investment Programme is underpinned by the Annual Devolution Deal Grant from Central Government to West Midlands Combined Authority",
+        "page": 1,
+        "finding_id": "2f0c8a546c00",
+        "summary": "The Q2 Investment Programme dashboard reports 44 projects with 41 still in delivery, and project funding of £835.19 m against £759.51m total spend. It also reports headline outcomes including 74,658 total jobs delivered and GVA of £8,417,478,264."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-city-centre-south",
+      "changes": {
+        "status": "Coventry City Centre South has moved from demolition to construction in 2026 now that the Development Agreement is unconditional. An additional £12.24m of housing investment was approved earlier for a second stair core in response to new legislation.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38632#page=5"
+      },
+      "evidence": {
+        "quote": "The scheme has now moved from the Demolition phase to Construction in 2026 following the Development Agreement moving to unconditional.",
+        "page": 5,
+        "finding_id": "3463e15d542b",
+        "summary": "Coventry City Centre South has moved from demolition to construction in 2026 now that the Development Agreement is unconditional. An additional £12.24m of housing investment was approved earlier for a second stair core in response to new legislation."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-crsts",
+      "changes": {
+        "status": "Investment Board asked to endorse the Programme Business Case; WMCA Board to be asked to approve a £42,328,131 development budget and delegated authority for contracts above £5m.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Sports Quarter Connectivity Programme Programme Business Case & Funding Draw Down",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38669#page=1"
+      },
+      "evidence": {
+        "quote": "Approve that a programme of budget £42,328,131 is established (inclusive of the previously approved £8,595,192) to facilitate the required phases of development work",
+        "page": 1,
+        "finding_id": "5b18ab412d32",
+        "summary": "The Investment Board is asked to endorse the Sports Quarter Connectivity Programme Business Case as the framework for further development, ahead of consideration by WMCA Board. WMCA Board will be asked to establish a programme budget of £42,328,131, including the previously approved £8,595,192, drawn from existing CRSTS and TCR allocations for development work only."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-arden-cross",
+      "changes": {
+        "status": "The Outline Business Case for the renamed 'M42 & WCML Infrastructure to Interchange' project, previously the CRSTS West Coast Mainline M42 Bridge, was approved by DSO on 27 August 2026. The full IP allocation of £510,000 has been rolled forward into the CRSTS programme to develop the Full Business Case.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37911#page=2"
+      },
+      "evidence": {
+        "quote": "The OBC was approved by DSO on 27 August 2026 and the Strategic Outline Case (SOC) element of the project is now closed",
+        "page": 2,
+        "finding_id": "793a85c7541c",
+        "summary": "The Outline Business Case for the renamed 'M42 & WCML Infrastructure to Interchange' project, previously the CRSTS West Coast Mainline M42 Bridge, was approved by DSO on 27 August 2026. The full IP allocation of £510,000 has been rolled forward into the CRSTS programme to develop the Full Business Case."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-cif-rif",
+      "changes": {
+        "status": "Approved a 24-month loan with final terms delegated to the Director of Commercial and Investment.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Harker Commercial - Hall Street",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38433#page=6"
+      },
+      "evidence": {
+        "quote": "the scheme was expected to support approximately 98 jobs and bring a vacant 2.5-acre site back into economic use",
+        "page": 6,
+        "finding_id": "40eed6978f77",
+        "summary": "The board approved a loan of £3,570,000 from the Commercial and Residential Investment Funds for 17 commercial units at Hall Street, Dudley. The scheme is expected to support about 98 jobs and bring a vacant 2.5-acre site back into use."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "wm-bus",
+      "changes": {
+        "status": "Investment Board recommended to endorse the Full Business Case for submission to the WMCA Board, with approval of the purchase of 266 battery electric buses, the default funding position and delegated contracting authority.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Bus Fleet Investment 2028 - Full Business Case",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38659#page=1"
+      },
+      "evidence": {
+        "quote": "approval of the Full Business Case for Bus Fleet Investment – 2028/29 and the purchase of 266 new battery electric buses",
+        "page": 1,
+        "finding_id": "4909c880225c",
+        "summary": "The Investment Board is asked to endorse the Full Business Case for 266 new battery electric buses and charging infrastructure, to replace the fleet at Walsall and provide a new fleet for the Kitts Green depot. The case goes to the WMCA Board for approval, including delegation to the Executive Director of TfWM to enter into contracts."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-futures-fund",
+      "changes": {
+        "status": "The Midlands Mindforge equity fund has made 6 investments, with £3.65m deployed and £18m attracted in co-investment and funding, and has a pipeline of 79 opportunities from 8 universities. The board is optimistic about a First Close, with cornerstone investment being sought from the British Business Bank and the Local Government Pension Scheme.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38553#page=5"
+      },
+      "evidence": {
+        "quote": "6 investments, with £3.65m deployed and £18m attracted in co-investment and funding.",
+        "page": 5,
+        "finding_id": "69ec38ca7327",
+        "summary": "The Midlands Mindforge equity fund has made 6 investments, with £3.65m deployed and £18m attracted in co-investment and funding, and has a pipeline of 79 opportunities from 8 universities. The board is optimistic about a First Close, with cornerstone investment being sought from the British Business Bank and the Local Government Pension Scheme."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-investment-zone",
+      "changes": {
+        "status": "Board recommended to approve alternative approaches to running the Investment Zone Board; not yet decided in the paper.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "WMCA, 9 December 2026: West Midlands Investment Zone Board Meeting Review",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38556#page=2"
+      },
+      "evidence": {
+        "quote": "maintain quarterly meetings, whilst moving to an alternating cycle as follows",
+        "page": 2,
+        "finding_id": "cb0d020f6566",
+        "summary": "The Board is asked to approve a revised alternating cycle of quarterly in-person and hybrid meetings, with deep-dive sessions on key topics. This does not alter the formal governance arrangements or Terms of Reference."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-gigapark",
+      "changes": {
+        "status": "Capital works at GreenPower Park are advancing, with electrical ducting complete and an additional 30 MVA power supply due to go live in the latter part of 2027. Spanish firm CMZ is planning a UK headquarters and Technology Centre at Vulcan Technology Park, an investment of over £7.5 million, and a business rates investment proposal is likely in early 2027.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38555#page=3"
+      },
+      "evidence": {
+        "quote": "Spanish machine tool manufacturer CMZ is advancing plans for a new UK headquarters and Technology Centre at Vulcan Technology Park within CWIZ",
+        "page": 3,
+        "finding_id": "54b8be99140e",
+        "summary": "Capital works at GreenPower Park are advancing, with electrical ducting complete and an additional 30 MVA power supply due to go live in the latter part of 2027. Spanish firm CMZ is planning a UK headquarters and Technology Centre at Vulcan Technology Park, an investment of over £7.5 million, and a business rates investment proposal is likely in early 2027."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-gic",
+      "changes": {
+        "status": "The Wolverhampton Green Innovation Corridor is rated GREEN, but Six Mile Green enabling works face risk from previously unknown Severn Trent Water assets in the Brick Hut and on unregistered land. The project is also seeking a private sector delivery partner, with soft market testing underway and interest from Safran and a local advanced manufacturing entrepreneur.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38553#page=4"
+      },
+      "evidence": {
+        "quote": "Being unable to secure a private sector delivery partner to progress the Green Innovation Corridor, including Six Mile Green which may lead to programme delays.",
+        "page": 4,
+        "finding_id": "6c04a43fe006",
+        "summary": "The Wolverhampton Green Innovation Corridor is rated GREEN, but Six Mile Green enabling works face risk from previously unknown Severn Trent Water assets in the Brick Hut and on unregistered land. The project is also seeking a private sector delivery partner, with soft market testing underway and interest from Safran and a local advanced manufacturing entrepreneur."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-west-bromwich",
+      "changes": {
+        "status": "Recommended that Council adopt the Plan incorporating the Main Modifications, approve the Revised Policies Map, and delegate authority to officers to issue the adoption statement and make minor amendments.",
+        "status_date": "2026-12-08"
+      },
+      "source": {
+        "title": "Sandwell, 8 December 2026: Sandwell Local Plan",
+        "url": "https://Sandwell.moderngov.co.uk/mgConvert2PDF.aspx?ID=48698#page=2"
+      },
+      "evidence": {
+        "quote": "Adopt the Sandwell Local Plan 2024-2041 in accordance with Inspectors’ Report, incorporating the Main Modifications and Additional Modifications as contained at Appendix 3.",
+        "page": 2,
+        "finding_id": "7d53d520feb8",
+        "summary": "Council is asked to adopt the Sandwell Local Plan 2024-2041 with the Inspectors' Main Modifications, after the Inspectors found it sound and legally compliant. It will replace the Black Country Core Strategy (2011), the 2012 Site Allocations and Delivery plan and the Smethwick, Tipton and West Bromwich Area Action Plans."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-wolverhampton-city-centre",
+      "changes": {
+        "status": "Cabinet is due to approve a preferred option for the new Box Space/Food Hall project on 18 November 2026. The project sits within the city centre regeneration work.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "Wolverhampton, 24 November 2026: Thriving Economy: New City Centre Box Space",
+        "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334679#page=14"
+      },
+      "evidence": {
+        "quote": "Approval of a preferred option in relation to the new Box Space/Food Hall (“Box Space”) project.",
+        "page": 14,
+        "finding_id": "96a8d2650af0",
+        "summary": "Cabinet is due to approve a preferred option for the new Box Space/Food Hall project on 18 November 2026. The project sits within the city centre regeneration work."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-construction-skills",
+      "changes": {
+        "status": "Cabinet is due to approve the Get Wolves Working employment, skills and education strategy on 20 January 2027. It sets the council's approach to getting local people into jobs and training.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "Wolverhampton, 24 November 2026: Get Wolves Working: Employment, Skills and Education Strategy",
+        "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334679#page=14"
+      },
+      "evidence": {
+        "quote": "To approve the Get Wolves Working: Employment, Skills and Education Strategy.",
+        "page": 14,
+        "finding_id": "d32f8b6efb08",
+        "summary": "Cabinet is due to approve the Get Wolves Working employment, skills and education strategy on 20 January 2027. It sets the council's approach to getting local people into jobs and training."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-sports-quarter",
+      "changes": {
+        "status": "Investment Board asked to endorse the Programme Business Case; WMCA Board to be asked to approve a £42,328,131 development budget and delegated authority for contracts above £5m.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Sports Quarter Connectivity Programme Programme Business Case & Funding Draw Down",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38669#page=1"
+      },
+      "evidence": {
+        "quote": "Approve that a programme of budget £42,328,131 is established (inclusive of the previously approved £8,595,192) to facilitate the required phases of development work",
+        "page": 1,
+        "finding_id": "5b18ab412d32",
+        "summary": "The Investment Board is asked to endorse the Sports Quarter Connectivity Programme Business Case as the framework for further development, ahead of consideration by WMCA Board. WMCA Board will be asked to establish a programme budget of £42,328,131, including the previously approved £8,595,192, drawn from existing CRSTS and TCR allocations for development work only."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-bemdc",
+      "changes": {
+        "status": "Investment Board asked to endorse the Programme Business Case; WMCA Board to be asked to approve a £42,328,131 development budget and delegated authority for contracts above £5m.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Sports Quarter Connectivity Programme Programme Business Case & Funding Draw Down",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38669#page=1"
+      },
+      "evidence": {
+        "quote": "Approve that a programme of budget £42,328,131 is established (inclusive of the previously approved £8,595,192) to facilitate the required phases of development work",
+        "page": 1,
+        "finding_id": "5b18ab412d32",
+        "summary": "The Investment Board is asked to endorse the Sports Quarter Connectivity Programme Business Case as the framework for further development, ahead of consideration by WMCA Board. WMCA Board will be asked to establish a programme budget of £42,328,131, including the previously approved £8,595,192, drawn from existing CRSTS and TCR allocations for development work only."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-metro-sports-quarter",
+      "changes": {
+        "status": "Investment Board asked to endorse the Programme Business Case; WMCA Board to be asked to approve a £42,328,131 development budget and delegated authority for contracts above £5m.",
+        "status_date": "2026-12-14"
+      },
+      "source": {
+        "title": "WMCA, 14 December 2026: Sports Quarter Connectivity Programme Programme Business Case & Funding Draw Down",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38669#page=1"
+      },
+      "evidence": {
+        "quote": "Approve that a programme of budget £42,328,131 is established (inclusive of the previously approved £8,595,192) to facilitate the required phases of development work",
+        "page": 1,
+        "finding_id": "5b18ab412d32",
+        "summary": "The Investment Board is asked to endorse the Sports Quarter Connectivity Programme Business Case as the framework for further development, ahead of consideration by WMCA Board. WMCA Board will be asked to establish a programme budget of £42,328,131, including the previously approved £8,595,192, drawn from existing CRSTS and TCR allocations for development work only."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    }
+  ],
+  "new": [
+    {
+      "id": "wm-strategic-sites-accelerator",
+      "name": "Strategic Sites Accelerator",
+      "region": "wm",
+      "status": "The Budget of October 2026 added a £700 million Strategic Sites Accelerator and £1 billion for UKRI priority innovation clusters over four years, alongside greater National Wealth Fund and British Business Bank capacity. The paper says these could help with site viability and research commercialisation, but access depends on credible investment propositions and demonstrable investor demand.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38555#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "alongside a £700 million Strategic Sites Accelerator and £1 billion for UKRI priority innovation clusters over four years",
+        "page": 6,
+        "finding_id": "a64dac1e161a"
+      }
+    },
+    {
+      "id": "wm-bus-fleet-acquisition-cohort-1-2028-2029",
+      "name": "Bus Fleet Acquisition Cohort 1 (2028/2029)",
+      "region": "wm",
+      "status": "The Full Business Case seeks approval to procure and deploy 266 new electric buses from the Walsall and Kitts Green depots, with supporting charging infrastructure, as the first tranche of the franchised bus fleet programme. The total whole-life cost is estimated at £402.17m over 15 years, of which £14m is subject to approval through this business case and £14.19m is already secured through existing grant funding.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Bus Fleet Investment 2028 - Full Business Case",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38660#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "procure, commission, and deploy 266 new electric buses operating from the Walsall and Kitts Green depots, alongside the supporting charging and electrical infrastructure",
+        "page": 2,
+        "finding_id": "a9251711b36e"
+      }
+    },
+    {
+      "id": "wm-sports-quarter-connectivity-programme",
+      "name": "Sports Quarter Connectivity Programme",
+      "region": "wm",
+      "status": "The programme brings together Metro extension, Adderley Park station improvements, Eastern Ring Road, Bordesley Neighbourhood Major Scheme, Cross City Bus Package 6E and East Birmingham to North Solihull rapid transit development. Development funding requested in the Programme Business Case is £33.7m, with the Metro extension taking the largest share at 22 and Adderley Park station at 5.3.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Sports Quarter Connectivity Programme Programme Business Case & Funding Draw Down",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38669#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps wm-sports-quarter: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "Sports Quarter Development funding requested in PBC",
+        "page": 10,
+        "finding_id": "304ac192544b"
+      }
+    },
+    {
+      "id": "wm-building-retrofit-programme",
+      "name": "Building Retrofit Programme",
+      "region": "wm",
+      "status": "Approved the change request, subject to formal award by DSENZ and acceptance of the funding terms; noted the revised total programme allocation.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Building Retrofit Programme: Incorporation of Additional Warm Homes Social Housing Fund Allocations",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38433#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "an additional £7.8m Warm Homes Social Housing Fund allocation to the Building Retrofit Programme",
+        "page": 3,
+        "finding_id": "fb1be1171bdf"
+      }
+    },
+    {
+      "id": "wm-metro-birmingham-eastside-extension",
+      "name": "Metro Birmingham Eastside Extension",
+      "region": "wm",
+      "status": "Phase 1 of the Metro Birmingham Eastside Extension opened to passengers in April 2026, and the full scheme is due to open by May 2028. The WMCA Board previously approved an additional (estimated) £107m from CRSTS 1 re-prioritisation and HS2 compensation, with a CRSTS 2 pre-commitment of £44.2m for costs after March 2027.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37911#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The route is being implemented in two phases, with Phase 1 now operational for passenger services as of April 2026",
+        "page": 6,
+        "finding_id": "f795f3018442"
+      }
+    },
+    {
+      "id": "wm-total-developments-bentley-drive-walsall",
+      "name": "Total Developments - Bentley Drive Walsall",
+      "region": "wm",
+      "status": "The largest live commitments include Total Developments at Bentley Drive, Walsall, with a £20,000,000 loan and nothing yet drawn. A hotel scheme in Birmingham has a £17,290,000 loan with nothing drawn, and Birmingham Property Group at Gracechurch has a £13,750,000 loan.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38581#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Total Developments - Bentley Drive Walsall",
+        "page": 2,
+        "finding_id": "4406e5279194"
+      }
+    },
+    {
+      "id": "wm-building-retrofit-pilot",
+      "name": "Building Retrofit Pilot",
+      "region": "wm",
+      "status": "WMCA's Investment Board is asked to accept a further £12.8m of DESNZ Warm Homes Social Housing Fund money, made up of £7.8m for Solar PV & Batteries and £5.0m for Plug-in Solar. This would take the Building Retrofit Pilot's total grant allocation to £202.910m, with the decision recorded as TBC and the funding still subject to formal sign-off of the DESNZ Business Case.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Building Retrofit Programme : Incorporation of Additional Warm Homes Social Housing Fund Allocations",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37884#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Investment Board is asked to approve the acceptance of £12.8m as the Additional WHSHF Funding Amount from the Warm Homes Plan",
+        "page": 2,
+        "finding_id": "c5fddbf8e288"
+      }
+    },
+    {
+      "id": "wm-midlands-mindforge",
+      "name": "Midlands Mindforge",
+      "region": "wm",
+      "status": "The Midlands Mindforge equity fund has six investments, with £3.65m deployed and £18m attracted in co-investment and funding. The Board is optimistic about a first close, with potential funding indicated in early 2027, and 79 potential opportunities exist across eight universities.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38555#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The portfolio comprises six investments, with £3.65m deployed and £18m attracted in co-investment and funding.",
+        "page": 4,
+        "finding_id": "be43d4fbae5c"
+      }
+    },
+    {
+      "id": "wm-midlands-mindforge-equity-fund",
+      "name": "Midlands Mindforge Equity Fund",
+      "region": "wm",
+      "status": "The Midlands Mindforge equity fund has made 6 investments, with £3.65m deployed and £18m attracted in co-investment and funding, and has a pipeline of 79 opportunities from 8 universities. The board is optimistic about a First Close, with cornerstone investment being sought from the British Business Bank and the Local Government Pension Scheme.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38553#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "6 investments, with £3.65m deployed and £18m attracted in co-investment and funding.",
+        "page": 5,
+        "finding_id": "69ec38ca7327"
+      }
+    },
+    {
+      "id": "wm-west-midlands-apprenticeship-accelerator",
+      "name": "West Midlands Apprenticeship Accelerator",
+      "region": "wm",
+      "status": "Recommended to approve the BJC and to delegate commissioning, agreements, future business cases and change requests to the Interim Executive Director of Policy & Strategy, in consultation with the Section 73 Officer and Monitoring Officer.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: West Midlands Apprenticeship Accelerator - Business Justification Case",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38683#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Funded through DWP the WMCA have secured £10m to establish and deliver this programme, with anticipated activity going live in January 2027",
+        "page": 2,
+        "finding_id": "f88ac98802be"
+      }
+    },
+    {
+      "id": "wm-supply-chain-transition-programme",
+      "name": "Supply Chain Transition Programme",
+      "region": "wm",
+      "status": "The Supply Chain Transition programme announced its first nine businesses to receive support from its £6 million R&D grant fund, securing £1.3 million in grants and leveraging a further £1.4 million of private match funding. Interest is growing in defence and nuclear supply chains, and WMCA, Coventry and Warwick Business Solutions and the Growth Company are exploring transferring programme management to the Growth Company.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "WMCA, 9 December 2026: Programme Progress Report - Q3 2026/27",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38555#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "announcing the first nine businesses to receive support from its £6 million R&D grant fund. They secured £1.3 million in grants",
+        "page": 4,
+        "finding_id": "41e1ab3d5868"
+      }
+    },
+    {
+      "id": "wm-witton-and-aston-stations-enhancement-project",
+      "name": "Witton and Aston Stations enhancement project",
+      "region": "wm",
+      "status": "The Investment Board is due to approve the Full Business Case for the Witton and Aston stations enhancement project and the associated funding drawdown on 22 Mar 2027. It involves £12,200,000 of IP funding, and commercially sensitive parts will be put in an appendix.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Witton and Aston Stations Full Business Case and Funding",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38648#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "For approval of the Full Business Case of the Witton and Aston stations enhancement project and associated funding drawdown.",
+        "page": 4,
+        "finding_id": "6d9d7e9e108a"
+      }
+    },
+    {
+      "id": "wm-wavensmere-homes-wolverhampton",
+      "name": "Wavensmere Homes - Wolverhampton",
+      "region": "wm",
+      "status": "The largest live RIF loan is £20,000,000 to Wavensmere Homes in Wolverhampton, of which £19,627,841 has been drawn. The scheme is recorded as delivering 533 homes, 150 jobs, 17 acres of brownfield land, 14,402 sq ft of commercial space and £50,000 a year in business rates.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Residential Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37880#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Wavensmere Homes - Wolverhampton Residential Property 150 17 533 14,402 £50,000 Wolverhampton CC £20,000,000 £20,000,000 £19,627,841",
+        "page": 2,
+        "finding_id": "3b2aba5f9ef4"
+      }
+    },
+    {
+      "id": "wm-new-city-centre-box-space-wolverhampton-st-peter",
+      "name": "New city centre Box Space, Wolverhampton (St Peter's Car Park)",
+      "region": "wm",
+      "status": "Recommended that Cabinet approves moving from full procurement to a land transaction and grant agreement, and delegates authority to enter into the agreement for lease, grant funding agreement and lease following successful marketing.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Thriving Economy: New City Centre Box Space",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334608#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approve changing from the proposed full procurement process for a new city centre Box Space to a land transaction and grant agreement.",
+        "page": 1,
+        "finding_id": "013f5ee70844"
+      }
+    },
+    {
+      "id": "wm-morris-co-stadium-point",
+      "name": "Morris & Co - Stadium Point",
+      "region": "wm",
+      "status": "Morris & Co's Stadium Point Phase 1 in Shropshire has a CIF loan of £14,020,000, now reduced to £8,095,000, with £6,765,633 drawn, for 136,557 sq ft of industrial space and 566 jobs. Two further Morris & Co loans, for Stadium Point Zone 2 (£6,350,000) and Ketley (£4,015,000), are also live.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Morris & Co - Stadium Point - Phase 1 Industrial 566 6.81 0 136,557 £596,000 Shropshire £14,020,000",
+        "page": 2,
+        "finding_id": "c81f2fcfe501"
+      }
+    },
+    {
+      "id": "wm-birmingham-property-group-gracechurch",
+      "name": "Birmingham Property Group - Gracechurch",
+      "region": "wm",
+      "status": "Birmingham Property Group's Gracechurch retail scheme in Birmingham has a CIF loan of £13,750,000, of which £12,212,528 has been drawn. The scheme is reported to cover 250,000 sq ft and 250 jobs.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Birmingham Property Group - Gracechurch Retail 250 0 0 250,000 £1,090,000 Birmingham CC £13,750,000",
+        "page": 2,
+        "finding_id": "c5798998b09e"
+      }
+    },
+    {
+      "id": "wm-urban-splash-homes-port-loop-2",
+      "name": "Urban Splash Homes - Port Loop 2",
+      "region": "wm",
+      "status": "Urban Splash Homes has a £13,350,000 RIF loan for Port Loop 2 in Birmingham, of which £3,373,540 has been drawn, for 308 homes on 3 acres of brownfield land. An earlier £10,000,000 loan for the first Port Loop phase is shown as repaid.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Residential Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37880#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Urban Splash Homes - Port Loop 2 Residential Property 0 3 308 0 £0 Birmingham CC £13,350,000",
+        "page": 2,
+        "finding_id": "4e2ad7ba1684"
+      }
+    },
+    {
+      "id": "wm-kingshurst-village-centre-phase-2",
+      "name": "Kingshurst Village Centre Phase 2",
+      "region": "wm",
+      "status": "Investment Board approved £8m of IP funds for Phase 2 (excluding Phase 2a).",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38632#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "approved at Investment Board on 20 July 2026",
+        "page": 3,
+        "finding_id": "8769374a0ac2"
+      }
+    },
+    {
+      "id": "wm-goold-estates-ltd-bilston-urban-village",
+      "name": "Goold Estates Ltd - Bilston Urban Village",
+      "region": "wm",
+      "status": "Goold Estates' Bilston Urban Village industrial scheme in Wolverhampton has a CIF loan of £12,500,000, with only £2,681,364 drawn so far. The scheme is expected to deliver 83,000 sq ft and 165 jobs.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Goold Estates Ltd - Bilston Urban Village Industrial 165 0 0 83,000 £816,000 Wolverhampton CC £12,500,000",
+        "page": 2,
+        "finding_id": "411596175d49"
+      }
+    },
+    {
+      "id": "wm-pendeford-park-limited-pendeford",
+      "name": "Pendeford Park Limited - Pendeford",
+      "region": "wm",
+      "status": "Pendeford Park Limited has a £12,200,000 CIF loan for an industrial scheme at Pendeford, Wolverhampton, of 160,000 sq ft on 10 acres, with 300 jobs. No drawdown is yet shown against this loan.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Pendeford Park Limited - Pendeford Industrial 300 10 0 160,000 £1,052,413 Wolverhampton CC £12,200,000",
+        "page": 2,
+        "finding_id": "1a41f41d7d50"
+      }
+    },
+    {
+      "id": "wm-bilston-health-hub-bilston-health-and-wellbeing",
+      "name": "Bilston Health Hub (Bilston Health and Wellbeing Facility with Community Diagnostic Centre)",
+      "region": "wm",
+      "status": "Recommended that Cabinet approve the scheme change to include a CDC, the progression of the enhanced scheme, the capital budget increase and delegated authority to agree contracts, leases and funding agreements. Approval is subject to confirmation of funding, affordability, occupier commitments and procurement outcomes.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Bilston Health Hub",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334580#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approval is sought in this report to increase the capital budget for the enhanced scheme to £37.2 million with the £16.3 million increase in budget…",
+        "page": 7,
+        "finding_id": "745b3a67f53b"
+      }
+    },
+    {
+      "id": "wm-city-densification-fund",
+      "name": "City Densification Fund",
+      "region": "wm",
+      "status": "Three recently announced funding streams have not yet been built into the budget: the City Densification Fund (£150m over five years), the Mayoral Regeneration Growth Fund (£110m over 20 years) and the Housing Accelerator Fund (£200m over 10 years). Their implications will be assessed once funding conditions are confirmed.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Draft Budget 2027/28 and Medium Term Financial Plan and 2026/27 Financial Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37937#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the City Densification Fund (£150m over five years), Mayoral Regeneration Growth Fund (£110m over 20 years), and Housing Accelerator Fund (£200m over 10 years)",
+        "page": 9,
+        "finding_id": "acbb88f1fbdc"
+      }
+    },
+    {
+      "id": "wm-cornerstone-partnership-ltd",
+      "name": "Cornerstone Partnership Ltd",
+      "region": "wm",
+      "status": "Cornerstone Partnership Ltd has a fully drawn RIF loan of £9,000,000 in Tamworth, delivering 35 homes, 8 jobs and 2 acres of brownfield land. It is one of two live loans outside the core metropolitan boroughs, the other being £3,740,000 to Central & Country in Telford & Wrekin, which has not yet been drawn.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Residential Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37880#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Cornerstone Partnership Ltd Residential Property 8 2 35 0 £0 Tamworth CC £9,000,000 £9,000,000 £9,000,000",
+        "page": 2,
+        "finding_id": "254fa2dd8c83"
+      }
+    },
+    {
+      "id": "wm-lease-method-management-harborne",
+      "name": "Lease Method Management - Harborne",
+      "region": "wm",
+      "status": "Lease Method Management has a £7,500,000 RIF loan for a scheme in Harborne, Birmingham, of which £2,131,309 has been drawn. The scheme is recorded as delivering 45 homes, 43 jobs and 5,577 sq ft of commercial space.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Residential Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37880#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Lease Method Management - Harborne Residential Property 43 1 45 5,577 £0 Birmingham CC £7,500,000 £7,500,000 £2,131,309",
+        "page": 2,
+        "finding_id": "bf7c6d186dc0"
+      }
+    },
+    {
+      "id": "wm-metro-wednesbury-to-brierley-hill-extension-phas",
+      "name": "Metro Wednesbury to Brierley Hill Extension (Phases 1 & 2)",
+      "region": "wm",
+      "status": "Construction of the Metro Wednesbury to Brierley Hill Extension is complete, but technical and operational issues must be resolved before passenger service can start. Entry into Service has slipped from the re-baselined August 2026 date to Autumn 2026, and the project is reported as off track for delivery.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37911#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Entry into Service is now anticipated in Autumn 2026.",
+        "page": 6,
+        "finding_id": "685394022d63"
+      }
+    },
+    {
+      "id": "wm-west-midlands-co-invest-equity-fund",
+      "name": "West Midlands Co-Invest Equity Fund",
+      "region": "wm",
+      "status": "Investment Programme spend between April and September 2026 included £0.94m for the West Midlands Co-Invest Equity Fund, £1.02m for Brownfield Land & Property Development and £0.84m for the Black Country Land and Property Investment Fund. Part of the Co-Invest Equity Fund commitment is expected to be recoverable or recyclable.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37909#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "West Midlands Co-Invest Equity Fund (£0.94m); and Black Country Land and Property Investment Fund (£0.84m).",
+        "page": 4,
+        "finding_id": "a6e8a0b9760b"
+      }
+    },
+    {
+      "id": "wm-redford-developments-charles-green-ltd",
+      "name": "Redford Developments (Charles Green) Ltd",
+      "region": "wm",
+      "status": "Redford Developments (Charles Green) Ltd had an original RIF loan of £6,950,000 in Birmingham, now reduced to a current amount of £2,979,835, with £2,669,731 drawn. The scheme is recorded as delivering 39 homes, 25 jobs and 6,760 sq ft of commercial space.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Residential Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37880#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Redford Developments (Charles Green) Ltd Residential Property 25 0.33 39 6,760 £0 Birmingham CC £6,950,000 £2,979,835 £2,669,731",
+        "page": 2,
+        "finding_id": "e48244b5a8c3"
+      }
+    },
+    {
+      "id": "wm-walsall-to-wolverhampton-local-enhancements-pack",
+      "name": "Walsall to Wolverhampton Local Enhancements - Package 1",
+      "region": "wm",
+      "status": "Rail – Walsall to Wolverhampton Local Enhancements Package 1 drew £0.99m of Investment Programme funding between April and September 2026. It is the only transport scheme named among the significant spending items.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37909#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Rail - Walsall to Wolverhampton Local Enhancements - Package 1 (£0.99m);",
+        "page": 4,
+        "finding_id": "58d9b440cf47"
+      }
+    },
+    {
+      "id": "wm-coventry-electric-bus-city",
+      "name": "Coventry Electric Bus City",
+      "region": "wm",
+      "status": "Coventry Electric Bus City has approved commitments of 5,000 (£'000). Actual spend to September 2026 is only 977 (£'000), so most of the allocation remains unspent.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37910#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Business and Tourism Project - BATP Coventry Electric Bus City Regional Recovery & Risks",
+        "page": 1,
+        "finding_id": "97966e77e6f7"
+      }
+    },
+    {
+      "id": "wm-coventry-uk-central-plus",
+      "name": "Coventry UK Central Plus",
+      "region": "wm",
+      "status": "Coventry UK Central Plus is listed at 94,727 and 94,365, in £'000, the first line of the HS2 Growth Strategy group. The two figures are very close, which suggests the funding is almost fully used, though the column meanings are unclear.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38631#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps wm-arden-cross: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "Programme Coventry UK Central Plus Sprint Programme Rail Programme Metro Programme",
+        "page": 1,
+        "finding_id": "1401f6b91d84"
+      }
+    },
+    {
+      "id": "wm-bilston-health-and-wellbeing-facility-community",
+      "name": "Bilston Health and Wellbeing Facility (Community Diagnostic Centre)",
+      "region": "wm",
+      "status": "The programme assumes approval of the enhanced Bilston Health and Wellbeing Facility scheme, which is subject to a separate Cabinet report; if the budget is not approved, the programme will be reduced accordingly.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Our Future Council: Investing in Our City - Capital Investment Programme 2026-2027 to 2030-2031 Quarter Two Review",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334523#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Construction on the new state-of-the-art facility is expected to start mid-2027.",
+        "page": 14,
+        "finding_id": "d511448e15d4"
+      }
+    },
+    {
+      "id": "wm-innovation-programme",
+      "name": "Innovation Programme",
+      "region": "wm",
+      "status": "The Innovation Programme within the Investment Programme has approved commitments of 16,131 (£'000). Actual spend to September 2026 is 16,018 (£'000), so it is almost fully spent.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37910#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Coventry City Centre South Regeneration Innovation Programme Land Reclamation and Remediation",
+        "page": 1,
+        "finding_id": "21dafdbf6508"
+      }
+    },
+    {
+      "id": "wm-land-reclamation-and-remediation",
+      "name": "Land Reclamation and Remediation",
+      "region": "wm",
+      "status": "Land Reclamation and Remediation has approved commitments of 103,040 (£'000). Actual spend to September 2026 is 98,304 (£'000).",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37910#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Innovation Programme Land Reclamation and Remediation Commonwealth Games 2022",
+        "page": 1,
+        "finding_id": "0d4832cdcdca"
+      }
+    },
+    {
+      "id": "wm-metro-programme",
+      "name": "Metro Programme",
+      "region": "wm",
+      "status": "The Metro Programme is the largest single line in the table at 208,530 and 204,355, in £'000, so most of it appears to be spent or committed. The table does not say which figure is which.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38631#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Rail Programme Metro Programme UK Central Infrastructure Package UK Central HS2 Interchange",
+        "page": 1,
+        "finding_id": "283f6fd0b6f8"
+      }
+    },
+    {
+      "id": "wm-metro-wednesbury-to-brierley-hill-extension",
+      "name": "Metro Wednesbury to Brierley Hill Extension",
+      "region": "wm",
+      "status": "Construction of the Wednesbury to Brierley Hill Metro extension is complete, but technical and operational requirements still need resolving before passenger service can start. Entry into Service is shown as Autumn 2026 and the project is off track, with an update requested.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38632#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Entry into Service is now anticipated in Autumn 2026",
+        "page": 6,
+        "finding_id": "51ccfe8c7c79"
+      }
+    },
+    {
+      "id": "wm-bilston-community-diagnostic-centre-nhs-investme",
+      "name": "Bilston Community Diagnostic Centre (NHS investment)",
+      "region": "wm",
+      "status": "The NHS has secured £25 million in total investment for the Bilston Community Diagnostic Centre. This covers construction of the accommodation and also specialist diagnostic equipment and fit-out.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Bilston Health Hub",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334580#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the total NHS investment secured for the Bilston CDC is £25 million. The wider funding allocation also provides for the specialist diagnostic equipment",
+        "page": 7,
+        "finding_id": "baeea984b9e6"
+      }
+    },
+    {
+      "id": "wm-tipton-regeneration-programme",
+      "name": "Tipton Regeneration Programme",
+      "region": "wm",
+      "status": "The Tipton Regeneration Programme is funded by £20 million from the Local Regeneration Fund (formerly Levelling Up Fund) and £8.502m from the council's Housing Revenue Account. The contractor's administration has created extra cost pressures, and completion may need funding above the original approved budget, with options still being evaluated.",
+      "status_date": "2026-11-11",
+      "sources": [
+        {
+          "title": "Sandwell, 11 November 2026: Tipton Regeneration Scheme - Appointment of New Main Contractor",
+          "url": "https://Sandwell.moderngov.co.uk/mgConvert2PDF.aspx?ID=47572#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Tipton Regeneration Programme currently comprises of two funding pots. £20 million derived from Local Regeneration Fund (formerly Levelling Up Fund)",
+        "page": 5,
+        "finding_id": "18ca027be615"
+      }
+    },
+    {
+      "id": "wm-bilston-market-re-development",
+      "name": "Bilston Market Re-Development",
+      "region": "wm",
+      "status": "Bilston Market re-opened on 2 July 2026 after regeneration in which £2.5 million of council funds supported a further £6.6 million of external funding. The scheme delivered a full regeneration rather than a reduced refurbishment and is expected to stimulate economic activity and generate future income.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Our Future Council: Investing in Our City - Capital Investment Programme 2026-2027 to 2030-2031 Quarter Two Review",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334523#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "£2.5 million of council funds has supported the investment of a further £6.6 million external funding and facilitated a full regeneration of the area",
+        "page": 13,
+        "finding_id": "5288bfeaaf15"
+      }
+    },
+    {
+      "id": "wm-metro-line-1-enhancements",
+      "name": "Metro Line 1 Enhancements",
+      "region": "wm",
+      "status": "The WMCA Board will consider a programme business case for Metro Line 1 enhancements on 22 January 2027. The item is open and is led by Transport for West Midlands.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Metro Line 1 Enhancements PBC Programme Business Case",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37934#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Metro Line 1 Enhancements PBC Programme Business Case WMCA Board 22 January 2027",
+        "page": 2,
+        "finding_id": "7d29dcc44139"
+      }
+    },
+    {
+      "id": "wm-local-net-zero-accelerator",
+      "name": "Local Net Zero Accelerator",
+      "region": "wm",
+      "status": "A Local Net Zero Accelerator is due to come to the WMCA Board as an open key decision on 19 March 2027. It is led by the Interim Executive Director of Policy and Strategy, and the forward plan gives no further detail.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Local Net Zero Accelerator",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37934#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Local Net Zero Accelerator WMCA Board 19 March 2027 Open",
+        "page": 3,
+        "finding_id": "9b419aa8db67"
+      }
+    },
+    {
+      "id": "wm-wolverhampton-art-gallery-improvements-dcms-muse",
+      "name": "Wolverhampton Art Gallery improvements (DCMS Museum Estate Development Fund)",
+      "region": "wm",
+      "status": "The council has secured £1.7 million from the DCMS Museum Estate Development Fund for essential improvements to Wolverhampton Art Gallery, and the paper also gives the figure as £1,695,758. In 2025/26, council investment of £1.7 million in controllable service costs leveraged £760,000 in additional income.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Wolverhampton, 25 November 2026: Supporting Wolverhampton's Visitor Economy: Cultural Strategy and 5-Year Events Plan",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334875#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "£1.7 million has been secured through the DCMS Museum Estate Development Fund for essential improvements to Wolverhampton Art Gallery.",
+        "page": 6,
+        "finding_id": "3f5b6d0f20ac"
+      }
+    },
+    {
+      "id": "wm-wolverhampton-arts-centre-transformation-bilston",
+      "name": "Wolverhampton arts centre transformation (Bilston Market Square arts centre / City Learning Quarter Phase 2 Arts Park)",
+      "region": "wm",
+      "status": "A council agreed to underwrite more than £500,000 to safeguard funding for the £6m arts centre transformation.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Wolverhampton, 20 November 2026: Communications Plan Overview",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334992#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A council has agreed to underwrite more than £500,000 to safeguard funding for a £6m transformation of an arts centre in Wolverhampton.",
+        "page": 1,
+        "finding_id": "bc05a7202587"
+      }
+    }
+  ]
+}

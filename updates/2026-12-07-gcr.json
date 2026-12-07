@@ -1,0 +1,410 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "gcr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "gcr-amids",
+      "changes": {
+        "status": "Year 1 funding transfers have largely slipped into 2026/27 because of the timing of the February 2026 MoU, and most Grant Pass-Down Agreements are expected to be executed in Q3 2026/27. Neuranics is the first project to draw down funding, with £1,713,596 reimbursed, and the Tax Site has made a first claim of £95,950; actual private investment to date is £0 against a 10-year forecast of £305,071,718.",
+        "status_date": "2026-11-17"
+      },
+      "source": {
+        "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+        "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=36"
+      },
+      "evidence": {
+        "quote": "Neuranics has successfully executed its agreements and transitioned into delivery, with eligible expenditure claims",
+        "page": 36,
+        "finding_id": "abf2be53d0b4",
+        "summary": "Year 1 funding transfers have largely slipped into 2026/27 because of the timing of the February 2026 MoU, and most Grant Pass-Down Agreements are expected to be executed in Q3 2026/27. Neuranics is the first project to draw down funding, with £1,713,596 reimbursed, and the Tax Site has made a first claim of £95,950; actual private investment to date is £0 against a 10-year forecast of £305,071,718."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "gcr-neuranics",
+      "name": "Neuranics",
+      "region": "gcr",
+      "status": "Year 1 funding transfers have largely slipped into 2026/27 because of the timing of the February 2026 MoU, and most Grant Pass-Down Agreements are expected to be executed in Q3 2026/27. Neuranics is the first project to draw down funding, with £1,713,596 reimbursed, and the Tax Site has made a first claim of £95,950; actual private investment to date is £0 against a 10-year forecast of £305,071,718.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=36"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Neuranics has successfully executed its agreements and transitioned into delivery, with eligible expenditure claims",
+        "page": 36,
+        "finding_id": "abf2be53d0b4"
+      }
+    },
+    {
+      "id": "gcr-glasgow-city-region-good-growth-fund",
+      "name": "Glasgow City Region Good Growth Fund",
+      "region": "gcr",
+      "status": "The framework proposes a Glasgow City Region Good Growth Fund, modelled on English city regions, that would combine grant from an integrated settlement with National Wealth Fund, SNIB, institutional and private capital. The illustration assumes £1 billion of grant alongside £2 billion of wider finance, a £3bn investment pot over ten years.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Regional Empowerment Draft Framework - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81T1#page=25"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps gcr-empowerment: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "it assumes £1 billion of grant from the integrated settlement alongside £2 billion of",
+        "page": 25,
+        "finding_id": "e6ae7b54a5b3"
+      }
+    },
+    {
+      "id": "gcr-ministry-of-defence-s-small-and-medium-sized-ent",
+      "name": "Ministry of Defence's Small and Medium-sized Enterprise (SME) action plan",
+      "region": "gcr",
+      "status": "The paper targets a share of the Ministry of Defence's planned extra £2.5 billion spend with SMEs by 2028. It would build on dual-use research and industrial assets, including the Advanced Manufacturing Innovation District Scotland and the National Manufacturing Institute Scotland.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Regional Empowerment Draft Framework - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81T1#page=39"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Ministry of Defence has set out its intention to spend an additional £2.5 billion with small and medium-sized enterprises by 2028.",
+        "page": 39,
+        "finding_id": "880614e4ff71"
+      }
+    },
+    {
+      "id": "gcr-glasgow-city-region-city-deal",
+      "name": "Glasgow City Region City Deal",
+      "region": "gcr",
+      "status": "The paper cites the Glasgow City Region City Deal, agreed in 2014, as a £1.13 billion programme that has funded Balgray Station, the Govan-Partick Bridge and the Greenock cruise ship terminal among other projects. It says the councils are now responsible for a regional programme worth more than £2 billion, including advanced manufacturing, innovation and business support.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Regional Empowerment Draft Framework - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTZ381#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Glasgow City Region City Deal, agreed in 2014, is a £1.13 billion programme of investment across all eight council areas.",
+        "page": 2,
+        "finding_id": "995d6268a06c"
+      }
+    },
+    {
+      "id": "gcr-malin-scottish-maritime-technology-park",
+      "name": "Malin (Scottish Maritime Technology Park)",
+      "region": "gcr",
+      "status": "The Malin project's Strategic Business Case for the Scottish Maritime Technology Park was approved by CEG on 18 June 2026, with total costs of £171.87m including an IZ grant of £20m. Remediation works are now under way, Heavy Lift Quay design has reached RIBA Stage 3, and an Outline Business Case is expected by the end of 2026/27.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=42"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "At Malin, remediation works are now underway following the securing of planning consent and external funding",
+        "page": 42,
+        "finding_id": "f5ae3cc1496e"
+      }
+    },
+    {
+      "id": "gcr-laser-supply-chain-and-advanced-packaging",
+      "name": "Laser Supply Chain and Advanced Packaging",
+      "region": "gcr",
+      "status": "The University of Glasgow-led Laser Supply Chain and Advanced Packaging project had its Full Business Case approved by CEG on 17 September 2026, with indicative total costs of £78.34m including an IZ grant of £23m. It will move into delivery once its Grant Pass Down Agreement and Year 1 Grant Offer Letter are signed and a Year 1 claim is submitted.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=27"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Laser Supply Chain and Advanced Packaging project remains at an early stage of delivery following approval of its Full Business Case",
+        "page": 27,
+        "finding_id": "e26caf7622a8"
+      }
+    },
+    {
+      "id": "gcr-amids-south",
+      "name": "AMIDS South",
+      "region": "gcr",
+      "status": "At AMIDS South, a £59 million infrastructure project is under way to connect Paisley town centre to AMIDS and Glasgow Airport, funded by £38.7 million from the UK Levelling Up Fund and £18.8 million from Renfrewshire Council, with completion expected by 2028. Tech Terrace Phase 1, about 30,000 sq ft of flexible space for advanced manufacturing firms and SMEs, is out to tender with construction expected to start in November 2026, and Phase 2 is moving to design.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Quarterly Performance Report (Q2) - 2026/27 - Report by Executive Director of Regional Economic Growth.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81DN#page=34"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps gcr-amids: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "At AMIDs South, a £59 million infrastructure project is underway to connect Paisley town centre to AMIDS and Glasgow Airport.",
+        "page": 34,
+        "finding_id": "48f106962a80"
+      }
+    },
+    {
+      "id": "gcr-city-deal-infrastructure-fund",
+      "name": "City Deal Infrastructure Fund",
+      "region": "gcr",
+      "status": "Cabinet is asked to approve Change Control Requests on the £1.134bn City Deal Infrastructure Fund, including eight Significant CCRs that delay projects such as Glasgow's Clyde Street, Broomielaw, High Street and Dobbies Loan, and South Lanarkshire's East Kilbride Town Centre and Stewartfield Way, by more than a year in several cases. CEG recommends approval on condition that no further extensions are granted and interim milestones are agreed with the PMO, with Broomielaw's construction end now December 2029, the programme end date.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Quarterly Performance Report (Q2) - 2026/27 - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81DN#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Eight CCRs have been assessed as Significant and CEG has referred these to Cabinet for consideration.",
+        "page": 13,
+        "finding_id": "e436b7be7765"
+      }
+    },
+    {
+      "id": "gcr-gcr-innovation-fund",
+      "name": "GCR Innovation Fund",
+      "region": "gcr",
+      "status": "Work on the proposed £33.7 million Investment Zone Investment Fund and the Non-Domestic Rates Income Re-Investment Strategy has been combined into one workstream, which will shape a new GCR Innovation Fund under the Regional Empowerment Programme's Investment workstream. The National Wealth Fund will chair a Short Life Working Group on the fund's design, and proposals will go to GCR Cabinet in March 2027 with the aim of the fund operating by the end of 2026/27.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2U0G#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Work on the Investment Fund and Non-Domestic Rates Income Re-Investment Strategy has been brought together as a single workstream",
+        "page": 4,
+        "finding_id": "f2959b4a2dc1"
+      }
+    },
+    {
+      "id": "gcr-enabling-commercial-space-ecs-programme",
+      "name": "Enabling Commercial Space (ECS) Programme",
+      "region": "gcr",
+      "status": "The Enabling Commercial Space Programme, set up to use £64.57m of reallocated City Deal funds, has been extended with an extra £20m of Local Growth Fund capital. The extra money has been shared out on the same basis as the original City Deal programme funding.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Assurance Framework - Report by Executive Director of Regional Economic Growth; and  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTDNNT#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps gcr-lgf: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "This ECS Programme has been extended with an additional allocation of £20m of LGF",
+        "page": 7,
+        "finding_id": "97a6d2bbbc7a"
+      }
+    },
+    {
+      "id": "gcr-ncasp",
+      "name": "NCASP",
+      "region": "gcr",
+      "status": "NCASP is led by the University of Strathclyde, and the project table lists Catapult as a delivery partner, with total costs of £71.25m including an IZ grant of £29.8m. Its Outline Business Case was approved by CEG on 26 March 2026, and the table indicates a Full Business Case submission on 5 November 2026, with CEG consideration in December 2026 if compliant.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=31"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "NCASP is led by the University of Strathclyde, while PRISM is also led by the University",
+        "page": 31,
+        "finding_id": "4e73a69714a4"
+      }
+    },
+    {
+      "id": "gcr-enabling-commercial-space-programme",
+      "name": "Enabling Commercial Space Programme",
+      "region": "gcr",
+      "status": "£20m of Local Growth Fund money is allocated to the Enabling Commercial Space Programme across all eight member authorities, with £4,232,835 forecast for 2026/27 and no spend yet by Q2. Three Full Business Cases are expected to be approved by the end of December 2026, with construction starting in January 2027.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Fund Update - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTDNUT#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps gcr-lgf: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "Three Full Business Case are expected to be approved by the end of Dec 2026 with construction commencing in Jan 2027 for these projects.",
+        "page": 6,
+        "finding_id": "f2c84c65317d"
+      }
+    },
+    {
+      "id": "gcr-paisley-centre",
+      "name": "Paisley Centre",
+      "region": "gcr",
+      "status": "Cabinet is asked to approve Paisley Centre (£10m) as one of two Regional Projects of Scale funded from the £20m Local Growth Fund allocation. Planning permission in principle covers a mixed-use quarter with about 200 new homes, a hotel and over 8,000m2 of improved commercial space, and a further £5.8 million remains for projects to come before Cabinet by the end of 2026/27.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Fund Update - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTDNUT#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Planning permission in principle has been secured for a mixed-use residential quarter that could include approximately 200 new homes",
+        "page": 8,
+        "finding_id": "afb48c6efcc4"
+      }
+    },
+    {
+      "id": "gcr-local-innovation-partnership-fund",
+      "name": "Local Innovation Partnership Fund",
+      "region": "gcr",
+      "status": "UKRI has approved the region's proposed £50m Local Innovation Partnership Fund portfolio, which focuses on Life Sciences (drug discovery and diagnostics). The team is now working with the projects to mobilise them and to host a launch event.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Quarterly Performance Report (Q2) - 2026/27 - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81DN#page=75"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The proposed portfolio totalling £50m to support a range of projects focussed on Life Sciences (drug discovery and diagnostics)",
+        "page": 75,
+        "finding_id": "d2d36bbd22b3"
+      }
+    },
+    {
+      "id": "gcr-uk-shared-prosperity-fund",
+      "name": "UK Shared Prosperity Fund",
+      "region": "gcr",
+      "status": "Glasgow City Region's end-of-programme UK Shared Prosperity Fund report shows spend of £29,422,965 against an allocation of £29,422,968 across the eight member authorities and regional delivery, which is 100% of the budget. An ERC underspend of £7,132 was absorbed by NLC and WDC, and the Cabinet is asked to note the report and approve it for submission to the UK Government.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: GCR UK Shared Prosperity Fund (Q2) 2026/27- Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UDX#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "As noted in Table 1, the overall UKSPF spend across GCR MAs achieved 100% of the available budget.",
+        "page": 2,
+        "finding_id": "82b001c3f1af"
+      }
+    },
+    {
+      "id": "gcr-local-innovation-partnerships-fund",
+      "name": "Local Innovation Partnerships Fund",
+      "region": "gcr",
+      "status": "The early opportunities identified include seeking devolution of the Local Innovation Partnerships Fund, testing a regional approach to skills and progressing proposals for urban development corporation powers. These remain proposals for discussion with government, not agreed transfers of powers or resources.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Regional Empowerment Draft Framework - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTZ32U#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Early opportunities include seeking devolution of the Local Innovation Partnerships Fund, testing a regional approach to skills, progressing proposals for urban development corporation powers",
+        "page": 3,
+        "finding_id": "d92073082243"
+      }
+    },
+    {
+      "id": "gcr-scottish-maritime-technology-park",
+      "name": "Scottish Maritime Technology Park",
+      "region": "gcr",
+      "status": "The Malin project is developing the Scottish Maritime Technology Park in West Dunbartonshire and is in talks with the National Wealth Fund, Scottish National Investment Bank and Scottish Futures Trust about funding. The paper says the park will create over 700 accessible, well-paid jobs, but it gives no £ figure for it.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=21"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The proposed Scottish Maritime Technology Park will create over 700 accessible, well-paid jobs",
+        "page": 21,
+        "finding_id": "cb5ba016e82e"
+      }
+    },
+    {
+      "id": "gcr-heat-in-buildings-area-based-schemes-programme-2",
+      "name": "Heat in Buildings: Area Based Schemes Programme 2026/27",
+      "region": "gcr",
+      "status": "The committee noted Glasgow's Area Based Schemes programme of works for 2026/27.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City, 17 November 2026: Glasgow's Affordable Warmth Programme - Delivery Update - Report by Executive Director of Neighbourhoods, Regeneration and Sustainability.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUTNTDNUTZL#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "had accepted the Scottish Government’s “Offer of Grant” of £6.845m from the Heat in Buildings: Area Based Schemes Programme 2026/27",
+        "page": 1,
+        "finding_id": "abcfbe943605"
+      }
+    },
+    {
+      "id": "gcr-cowlairs",
+      "name": "Cowlairs",
+      "region": "gcr",
+      "status": "Cowlairs in north Glasgow, empty for around 30 years, is given as an example site with plans for around 1,000 homes involving the council, government and private investors. The councils could jointly designate a small number of major regional sites where the partnership agrees in advance what can be built, to avoid a long series of separate approvals.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Regional Empowerment Draft Framework - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTZ381#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "There are now plans for around 1,000 homes, involving the council, government and private investors.",
+        "page": 2,
+        "finding_id": "f258fb84e179"
+      }
+    }
+  ]
+}

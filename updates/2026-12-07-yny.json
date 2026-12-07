@@ -1,0 +1,460 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "yny",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "yny-transport-settlement",
+      "changes": {
+        "status": "Executive is recommended to approve the programme and delegations; the paper does not record the outcome.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "York, 1 December 2026: Transport Capital Programme",
+        "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=18"
+      },
+      "evidence": {
+        "quote": "The anticipated funding requirement from the Local Transport Delivery Plan is estimated to be between £40 million and £60 million over the four-year programme period",
+        "page": 18,
+        "finding_id": "0b259b14297f",
+        "summary": "The Executive is asked to approve City of York Council's Transport Capital Programme for 2026-2030, with wide delegated powers for the Director of City Development to bid for and accept funding, procure, buy land and add or remove projects. The anticipated Local Transport Delivery Plan funding requirement is estimated at between £40 million and £60 million over four years."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-carbon-negative",
+      "changes": {
+        "status": "Agreed to raise concerns with Full Council and to hold a dedicated future scrutiny session on delivery and options for accelerating progress; date still to be scheduled.",
+        "status_date": "2026-11-18"
+      },
+      "source": {
+        "title": "North Yorkshire, 18 November 2026: Climate Change Delivery Pathway",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98436#page=4"
+      },
+      "evidence": {
+        "quote": "a number of major renewable energy and carbon reduction projects remained at feasibility or development stages and that future progress would depend on securing external…",
+        "page": 4,
+        "finding_id": "e352bbf3eaa1",
+        "summary": "The committee expressed concern about the slow pace of progress towards net zero and asked that this be brought to the attention of Full Council. Officers said major renewable energy and carbon reduction projects remain at feasibility or development stages and depend on securing external investment."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-scarborough-mdz",
+      "changes": {
+        "status": "Recommendation to the Executive to approve the final budget, use of the ringfenced funds and the Scarborough Harbour reserve, and funding of the balance (currently estimated at £2.4m) from the Capital Contingencies Reserve, and to delegate authority to complete the agreements. The paper does not record the outcome.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "North Yorkshire, 1 December 2026: Scarborough Harbour West Pier Regeneration Scheme - Request for Funding",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98861#page=6"
+      },
+      "evidence": {
+        "quote": "additional capital funding of £4.2m is required to deliver the scheme",
+        "page": 6,
+        "finding_id": "477618e5cccf",
+        "summary": "The Executive is asked to approve a final budget for the revised West Pier Regeneration Scheme, which needs £4.2m of additional funding on top of £9.9M already in the Capital Plan. The balance of the Scarborough Harbour reserve (estimated at £1.8m) would be used first, with the remaining £2.4m coming from the Capital Contingencies Reserve."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-selby-growth-zone",
+      "changes": {
+        "status": "Officers recommend approving the Infrastructure Business Plan 2026 update, including the £2,000,000 allocation for Selby Gateway plaza and Bawtry Road underpass.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "North Yorkshire, 1 December 2026: Infrastructure Funding Statement (IFS) and Infrastructure Business Plan (IBP)",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98875#page=4"
+      },
+      "evidence": {
+        "quote": "These projects are part of a wider initiative to drive a modal shift through place-making and facilitating sustainable travel choices.",
+        "page": 4,
+        "finding_id": "6854a60ab0d6",
+        "summary": "Executive is asked to approve up to £2 million of CIL for the Selby Station Gateway project, covering the previously descoped Bawtry Underpass and a public plaza from the station into Selby Park. The aim is to drive modal shift through place-making and sustainable travel choices."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-york-central",
+      "changes": {
+        "status": "About £5 million of developer contributions is available for transport improvements linked to major development sites. Priority projects include bus priority at Langley Gates, York Stadium, Huntington Village and York Central.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "York, 1 December 2026: S106 Programme",
+        "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=10"
+      },
+      "evidence": {
+        "quote": "With approximately £5 million of developer contributions available, the programme will support the delivery of infrastructure improvements",
+        "page": 10,
+        "finding_id": "64af599d9e9f",
+        "summary": "About £5 million of developer contributions is available for transport improvements linked to major development sites. Priority projects include bus priority at Langley Gates, York Stadium, Huntington Village and York Central."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-bioyorkshire",
+      "changes": {
+        "status": "The Strategy highlights the region's strengths in the bioeconomy, including agri-tech, bio-based materials and biotechnology, and proposes scaling the supply chain for materials such as hemp and sheep wool. It also describes retrofit as an £8.7 billion supply chain opportunity that could create nearly 13,000 new jobs by the early 2030s.",
+        "status_date": "2026-11-06"
+      },
+      "source": {
+        "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+        "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=43"
+      },
+      "evidence": {
+        "quote": "York and North Yorkshire are also national leaders in the bioeconomy, hosting a significant workforce and businesses across agri-tech, bio-based materials, and sustainable food production",
+        "page": 43,
+        "finding_id": "41fe36a03a7d",
+        "summary": "The Strategy highlights the region's strengths in the bioeconomy, including agri-tech, bio-based materials and biotechnology, and proposes scaling the supply chain for materials such as hemp and sheep wool. It also describes retrofit as an £8.7 billion supply chain opportunity that could create nearly 13,000 new jobs by the early 2030s."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "yny-brunswick-centre-sq1-redevelopment",
+      "name": "Brunswick Centre (SQ1) redevelopment",
+      "region": "yny",
+      "status": "Recommended: approve £1m tranche 1 capital funding, a Grant Funding Agreement with North Yorkshire Council, and in-principle ringfencing of up to £6m for tranche 2, all subject to due diligence and subsidy control advice.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Scarborough Mayoral Development Zone Update",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2216#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approve an initial £1m MDZ capital funding to support tranche 1 preconstruction phase redevelopment of the Brunswick Centre",
+        "page": 3,
+        "finding_id": "1fbf3d75d6cc"
+      }
+    },
+    {
+      "id": "yny-local-growth-fund",
+      "name": "Local Growth Fund",
+      "region": "yny",
+      "status": "The Local Growth Plan unlocked a £40m Local Growth Fund, whose spend will now be managed across thematic areas such as business, skills and infrastructure. Sector work includes a Bio-Industrial cluster with Tees Valley CA, a Yorkshire Regional Defence & Security Cluster, £800,000 awarded through Great Ideas and Export Support grants totalling £1.2m.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Transport and Economy Half Year Delivery Update 26/27",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2206#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The previous development of the Local Growth Plan unlocked the allocation of a £40m Local Growth Fund.",
+        "page": 8,
+        "finding_id": "15a360c4c2df"
+      }
+    },
+    {
+      "id": "yny-scarborough-harbour-west-pier-regeneration-schem",
+      "name": "Scarborough Harbour West Pier Regeneration Scheme",
+      "region": "yny",
+      "status": "Recommendation to the Executive to approve the final budget, use of the ringfenced funds and the Scarborough Harbour reserve, and funding of the balance (currently estimated at £2.4m) from the Capital Contingencies Reserve, and to delegate authority to complete the agreements. The paper does not record the outcome.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "North Yorkshire, 1 December 2026: Scarborough Harbour West Pier Regeneration Scheme - Request for Funding",
+          "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98861#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "additional capital funding of £4.2m is required to deliver the scheme",
+        "page": 6,
+        "finding_id": "477618e5cccf"
+      }
+    },
+    {
+      "id": "yny-selby-station-gateway",
+      "name": "Selby Station Gateway",
+      "region": "yny",
+      "status": "Officers recommend approving the Infrastructure Business Plan 2026 update, including the £2,000,000 allocation for Selby Gateway plaza and Bawtry Road underpass.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "North Yorkshire, 1 December 2026: Infrastructure Funding Statement (IFS) and Infrastructure Business Plan (IBP)",
+          "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98875#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "These projects are part of a wider initiative to drive a modal shift through place-making and facilitating sustainable travel choices.",
+        "page": 4,
+        "finding_id": "6854a60ab0d6"
+      }
+    },
+    {
+      "id": "yny-schneider-electric-smart-factory-scarborough",
+      "name": "Schneider Electric smart factory, Scarborough",
+      "region": "yny",
+      "status": "Schneider Electric's new £42 million smart factory in Scarborough is cited as a blueprint for sustainable manufacturing, being net zero in scope 1 and 2 emissions. The paper also notes only 73.2% of premises in the region have gigabit-capable coverage, against 81.7% for the UK.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=95"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "as shown by Schneider Electric's new £42 million smart factory in Scarborough.",
+        "page": 95,
+        "finding_id": "13bf53c37ddc"
+      }
+    },
+    {
+      "id": "yny-york-and-north-yorkshire-rural-bus-reform-and-fr",
+      "name": "York and North Yorkshire Rural Bus Reform and Franchising Pilot",
+      "region": "yny",
+      "status": "The consultant's report estimates that bus services across the five rural pilot areas currently cost £16.7 million per year. This would rise to around £25.7 million with all level one improvements and £33.6 million with full level two implementation, with the Yorkshire Dales seeing the largest increase, from £1.1 million to approximately £8.1 million.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "YNYCA, 19 November 2026: York and North Yorkshire Rural Franchising Pilot Study",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2258#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Implementing all level one proposals will increase this to around £25.7 million, an additional £9 million.",
+        "page": 11,
+        "finding_id": "5571eae6cb39"
+      }
+    },
+    {
+      "id": "yny-rural-bus-franchising-pilot",
+      "name": "Rural Bus Franchising Pilot",
+      "region": "yny",
+      "status": "The draft final report costs the proposed bus improvements across the five rural pilot areas, with an estimated baseline cost of £16.7m rising by £9m to £25.7m for level one improvements, and to £33.6m if level two improvements are made. The largest step-change is proposed for the Yorkshire Dales, rising from £1.1m to £2m at level one and £8.1m at level two, and no fare revenue has been assumed to offset these costs.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "YNYCA, 19 November 2026: York and North Yorkshire Rural Franchising Pilot Study",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2258#page=108"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This figure will increase by £9m (54%) to £25.7m to include the level one enhancements.",
+        "page": 108,
+        "finding_id": "778b85fb7df3"
+      }
+    },
+    {
+      "id": "yny-brownfield-housing-programme",
+      "name": "Brownfield Housing Programme",
+      "region": "yny",
+      "status": "The Brownfield Housing Programme is forecast to underspend by £24.159m, which accounts for almost all of the capital underspend and a large part of the overall forecast underspend of £4.947m. Spend is being rephased because claims depend on start-on-site milestones, and several major schemes face viability, procurement and planning problems.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Capital Programmes",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2202#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This relates entirely to the Brownfield Housing Programme and reflects the rephasing of expenditure into future financial years.",
+        "page": 9,
+        "finding_id": "cbb3d0ebe39b"
+      }
+    },
+    {
+      "id": "yny-applefields-school-and-joseph-rowntree-school-se",
+      "name": "Applefields School and Joseph Rowntree School SEND expansion",
+      "region": "yny",
+      "status": "Recommended that Executive approves both expansions, the procurement of works contracts, delegated authority to the Director of Children's Services, and an increase to the Children's and Education Capital Programme of £2,312,000 of 2026/27 SEND Capital Grant plus £153,800 of S106 contribution.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Proposal to deliver additional SEND provision to meet the requirements of the Local Authority SEND reform plan",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196800#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Using up to £4,008,200 of DfE SEND capital grant, £438,000 of DfE Basic Need capital grant and £153,800 of S106 contributions",
+        "page": 2,
+        "finding_id": "9559e4fb69ec"
+      }
+    },
+    {
+      "id": "yny-york-outer-ring-road-phase-1a",
+      "name": "York Outer Ring Road Phase 1A",
+      "region": "yny",
+      "status": "Funding of £42 million is available for Phase 1A of the York Outer Ring Road (A19 to Wigginton Road), covering dualling, roundabout improvements, a new access north of Clifton Moor Roundabout and a 2.5km active travel route. Advanced works are planned for Spring 2027, followed by a Full Business Case to West Yorkshire Combined Authority.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Major Projects Update: York Outer Ring Road",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Funding of £42 million is available to the project to deliver Phase 1A (A19 to Wigginton Road)",
+        "page": 13,
+        "finding_id": "e5f1ad29c48b"
+      }
+    },
+    {
+      "id": "yny-energy-generation-accelerator-programme",
+      "name": "Energy Generation Accelerator Programme",
+      "region": "yny",
+      "status": "The Strategy sets out a £2.5 million Energy Generation Accelerator Programme, already underway, to build an investment-ready pipeline of renewable energy projects. It also describes Harewood Whin Green Energy Park, a former landfill site being developed as a solar-first project producing more than 5MW.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=36"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The £2.5 million programme is already underway and will provide an investment-ready pipeline of renewable energy projects, alongside unblocking key barriers in project development.",
+        "page": 36,
+        "finding_id": "643f6b0cc310"
+      }
+    },
+    {
+      "id": "yny-morgan-house-neighbourhood-health-centre-northal",
+      "name": "Morgan House Neighbourhood Health Centre, Northallerton",
+      "region": "yny",
+      "status": "Recommended for approval as part of the IBP spending recommendations.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "North Yorkshire, 1 December 2026: Infrastructure Funding Statement (IFS) and Infrastructure Business Plan (IBP)",
+          "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98875#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The monies would be used exclusively for reconfiguring the physical infrastructure, with the building itself being purchased by the CIC.",
+        "page": 4,
+        "finding_id": "b97d0933e9a6"
+      }
+    },
+    {
+      "id": "yny-york-outer-ring-road-yorr",
+      "name": "York Outer Ring Road (YORR)",
+      "region": "yny",
+      "status": "Projected in-year spend on the York Outer Ring Road is £2,563k, covering planning conditions, land negotiations and the full business case. Main construction of Phase 1A is now expected to start in 2028/29 and finish by the end of 2029/30, so most spend has slipped to those years.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "York, 3 November 2026: York Outer Ring Road (YORR)",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196316#page=29"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "main construction works (for Phase 1A) will now commence during 28/29 and be completed by the end of 29/30",
+        "page": 29,
+        "finding_id": "8dae98d60a95"
+      }
+    },
+    {
+      "id": "yny-castle-and-eye-of-york-castle-gateway",
+      "name": "Castle and Eye of York (Castle Gateway)",
+      "region": "yny",
+      "status": "The Castle and Eye of York scheme has secured planning approval, though tendering has been delayed and £500k of cost has moved from 2026/27 to 2027/28. A £1.1m WYCA allocation has been reconfirmed for the transport elements, and a £2m grant application has gone to YNYCA.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "York, 3 November 2026: Castle Gateway",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196316#page=31"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A recent grant application to YNYCA for 26/27 Local Transport Plan significant schemes fund includes £2m for Castle and Eye of York.",
+        "page": 31,
+        "finding_id": "c55a7bff4962"
+      }
+    },
+    {
+      "id": "yny-rough-sleeping-programme-rsp",
+      "name": "Rough Sleeping Programme (RSP)",
+      "region": "yny",
+      "status": "Recommended that Executive accept the £484,314 Rough Sleeping Programme funding, delegate authority for spending and grant agreements, and accept future rounds of funding under delegation.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Homelessness Strategy Update",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196811#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "Agree to accept the Rough Sleeping Programme funding of £484,314 and delegate authority for oversight and spending of the funding",
+        "page": 5,
+        "finding_id": "efa408d41ffb"
+      }
+    },
+    {
+      "id": "yny-haxby-york-north-station",
+      "name": "Haxby York North Station",
+      "region": "yny",
+      "status": "Network Rail has appointed a design and build contractor for the new Haxby York North Station, and a planning application is expected to be determined at the start of 2027. The council has previously allocated £4 million, currently used for direct council costs, surrounding works and land purchase or transfer.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Major Projects Update: Haxby York North Station",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Under previous decisions the council allocated £4 million of funding to support the delivery of Haxby York North",
+        "page": 14,
+        "finding_id": "4a8c780a1ea2"
+      }
+    },
+    {
+      "id": "yny-valour-recognised-veterans-support-centre-west-o",
+      "name": "VALOUR-recognised veterans support centre, West Offices",
+      "region": "yny",
+      "status": "York has received a government grant of £625,000 to set up a veterans support centre at West Offices. It is intended to be a central hub for veterans, their families and the wider Armed Forces Community.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Homelessness Strategy Update",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196811#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "York recently received a government grant of £625,000 to establish a new VALOUR-recognised veterans support centre at West Offices",
+        "page": 2,
+        "finding_id": "fb880e7b9f8b"
+      }
+    }
+  ]
+}

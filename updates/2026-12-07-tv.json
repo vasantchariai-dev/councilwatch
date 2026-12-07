@@ -1,0 +1,720 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "tv",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "tv-teesworks",
+      "changes": {
+        "status": "Agreed a comprehensive repayment profile for all STDC loans, with scope for STDC to make additional payments based on its cash position.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Treasury Management",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=232"
+      },
+      "evidence": {
+        "quote": "following a detailed review and advice from Arlingclose, its treasury advisors, a comprehensive repayment profile for all the STDC loans",
+        "page": 232,
+        "finding_id": "8629e786bc72",
+        "summary": "Cabinet agreed on 31 July 2026 a full repayment profile for the South Tees Development Corporation (STDC) loans, and the STDC Board has agreed it and the loan agreements have been signed. £4.314m of principal was received in Q1, with the rest due at year end, and the capital loan facility to STDC is £350m."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "tv-transport-plan",
+      "changes": {
+        "status": "Cabinet is recommended to agree the proposed allocation of the additional revenue funding and note that the other recommendations of the 25 September 2026 Cabinet paper remain valid.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Local Transport Delivery Plan 2026/27 – 2031/32 – additional revenue funding allocation",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=612"
+      },
+      "evidence": {
+        "quote": "TVCA has received notification that an additional £0.871m of revenue (RDEL) money will be received as a one-off payment for 2026/27 as part of the…",
+        "page": 612,
+        "finding_id": "e7c2e492697d",
+        "summary": "Cabinet is asked to approve allocating an additional £871,000 of one-off 2026/27 revenue (RDEL) funding within the Mayoral Transport Fund / Local Transport Delivery Plan. This lifts total revenue funding from £97.999m to £98.870m, split across digitising Traffic Regulation Orders, Local Electric Vehicle Infrastructure programme management and bus cost-of-living support."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "tv-freeport",
+      "changes": {
+        "status": "The Teesside Freeport is focused on the three tax sites at Teesworks East, Teesworks West and Wilton International, with ongoing engagement on live investment opportunities. The 5G Testbed run by Teesside University is showing reduced processing times in trials, and £0.147m is forecast as grant funding to the University for the Digital Testbed.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Quarter 2 Draft Revenue & Capital Outturn 2026/27",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=220"
+      },
+      "evidence": {
+        "quote": "The tax zones are attracting strong market interest, with ongoing engagement with landowners progressing a number of live investment opportunities.",
+        "page": 220,
+        "finding_id": "a7043e88f164",
+        "summary": "The Teesside Freeport is focused on the three tax sites at Teesworks East, Teesworks West and Wilton International, with ongoing engagement on live investment opportunities. The 5G Testbed run by Teesside University is showing reduced processing times in trials, and £0.147m is forecast as grant funding to the University for the Digital Testbed."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "tv-investment-zone",
+      "changes": {
+        "status": "Middlesbrough MDC to enter discussions with Middlesbrough Council for the sale of the House of Fraser building to the Council.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Hartlepool and Middlesbrough Corporations Transition Plans",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=259"
+      },
+      "evidence": {
+        "quote": "this building could form part of the second phase of the programme but will not be taken forward in the current phase",
+        "page": 259,
+        "finding_id": "7c99eec10207",
+        "summary": "The House of Fraser building in Middlesbrough was bought to support growth of the creative and digital sector as part of the Tees Valley Investment Zone, but that use has proved unviable. A review of the Investment Zone capital programme indicates it could form part of the second phase, so the MDC will discuss selling it to Middlesbrough Council."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "tv-best-value-inspection",
+      "changes": {
+        "status": "Cabinet is asked to consider the draft budget, including the workforce growth, with recruitment phased against confirmed delivery requirements and funding.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Key Financial Risks – Workforce growth and funding sustainability",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=179"
+      },
+      "evidence": {
+        "quote": "The proposed establishment increases from 217 to 360 full-time equivalent posts.",
+        "page": 179,
+        "finding_id": "ec4c5fd225ef",
+        "summary": "The draft budget proposes increasing the establishment from 217 to 360 full-time equivalent posts, with a 2027/28 growth cost of £5.818m. Of this, £4.651m is expected to be grant funded and £1.167m from core resources, and recruitment will be phased."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "tv-darlington-station",
+      "changes": {
+        "status": "The Transport Capital Programme is forecast to spend £97.607m in 2026/27, supporting rail, active travel, strategic corridors and decarbonisation. Some projects will be committed this year but not delivered within it, and the grant profiling is being reviewed.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "TVCA, 11 December 2026: Capital Programme Draft Outturn 2026/27",
+        "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=237"
+      },
+      "evidence": {
+        "quote": "The Transport Capital Programme is forecast to spend £97.607m during 2026/27.",
+        "page": 237,
+        "finding_id": "5c10fa7b4e26",
+        "summary": "The Transport Capital Programme is forecast to spend £97.607m in 2026/27, supporting rail, active travel, strategic corridors and decarbonisation. Some projects will be committed this year but not delivered within it, and the grant profiling is being reviewed."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "tv-digital-transport-programme",
+      "name": "Digital Transport Programme",
+      "region": "tv",
+      "status": "Approve the allocation of £70m of investment (£10m CRSTS and £60m TCR) to the Digital Transport Programme (Delegated Decision CF26-2026).",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "TVCA, 13 November 2026: Delegated Decisions",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/TVCA-Cabinet-Agenda-Papers-13-November-2026.pdf#page=422"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "coordinated portfolio of digital, data and technology interventions that will enhance transport connectivity, improve network performance and support sustainable growth across the Tees Valley to…",
+        "page": 422,
+        "finding_id": "819e85b1b8c6"
+      }
+    },
+    {
+      "id": "tv-mayoral-transport-fund-local-transport-delivery",
+      "name": "Mayoral Transport Fund / Local Transport Delivery Plan programme",
+      "region": "tv",
+      "status": "The MTF / LTDP allocation is £986.954m of capital and £97.999m of revenue, and unspent CRSTS of £198.591m has been carried forward into 2026/27. Together with an allowance for over-programming this gives a total capital investment programme of £1,339.715m.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: MTF / LTDP Programme Progress Report",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=106"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "unspent CRSTS of £198.591m has been carried forward into 2026/27",
+        "page": 106,
+        "finding_id": "b6e6520b7087"
+      }
+    },
+    {
+      "id": "tv-middlesbrough-local-area-energy-plan-laep",
+      "name": "Middlesbrough Local Area Energy Plan (LAEP)",
+      "region": "tv",
+      "status": "The Middlesbrough LAEP sets out a pathway to net zero by 2045, with a heat electrification-led approach supported by fabric retrofits and rooftop solar. It models total investment needs of £391m for fabric retrofits and £797m for heat, and says the plan is intended to unlock private and public investment.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Middlesbrough Local Area Energy Plan (LAEP)",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=429"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Unlock private and public investment as a LAEP pathway with its clearly defined priority areas builds stakeholder confidence, mobilising capital.",
+        "page": 429,
+        "finding_id": "46adab0a0544"
+      }
+    },
+    {
+      "id": "tv-critical-chemicals-resilience-fund",
+      "name": "Critical Chemicals Resilience Fund",
+      "region": "tv",
+      "status": "The Budget confirmed a £350million Critical Chemicals Resilience Fund due to launch by the end of 2026, and UKRI will direct £1billion towards innovation clusters over four years. The No. 10 North Priority Projects Programme will also support clusters including the East Coast Clean Energy Industries cluster.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: Autumn Budget 2026 and Fiscal Devolution Roadmap",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=61"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "UK Research and Innovation (UKRI) will direct £1billion of investment over the next four years towards innovation clusters aligned with Industrial Strategy priorities.",
+        "page": 61,
+        "finding_id": "e9479cb6a388"
+      }
+    },
+    {
+      "id": "tv-rooftop-pv-and-battery-programme",
+      "name": "Rooftop PV and battery programme",
+      "region": "tv",
+      "status": "The plan assumes rooftop PV on 55,804 homes and 4,965 non-domestic properties, with total investment of £409m for panels and £323m for batteries. Large-scale solar and onshore wind potential are also identified, including a 180 MW solar farm across Stockton-on-Tees and Darlington awaiting a final investment decision.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Local renewable generation: Overview",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=590"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "In July 2025, a 180 MW farm made up of several blocks of land across Stockton-on-Tees and Darlington received a development consent order",
+        "page": 590,
+        "finding_id": "6820390443f0"
+      }
+    },
+    {
+      "id": "tv-darlington-economic-campus-brunswick-street",
+      "name": "Darlington Economic Campus (Brunswick Street)",
+      "region": "tv",
+      "status": "The Government Property Agency is building a £120m permanent home for the Darlington Economic Campus, due to complete at the end of 2027 and house 1600 civil servants. The Council wants Grade A office space ready within one to two years of occupation to avoid high-value jobs going to Leeds, Newcastle or Manchester.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Government Property Agency (GPA) is onsite constructing a new £120m permanent home for DEC (100,000sqft) off Brunswick Street.",
+        "page": 4,
+        "finding_id": "c4276ee82494"
+      }
+    },
+    {
+      "id": "tv-business-rates-retention-zones-at-seal-sands-and",
+      "name": "Business Rates Retention Zones at Seal Sands and North Tees",
+      "region": "tv",
+      "status": "Tees Valley is expected to receive two Business Rates Retention Zones at Seal Sands and North Tees, retaining business rates growth above a baseline for up to 25 years, subject to full business case approval and legislation. The roadmap also proposes income tax assignment from 2028 and a £1.5billion borrowing facility for Mayoral Strategic Authorities.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: Autumn Budget 2026 and Fiscal Devolution Roadmap",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=61"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "TVCA is expected to receive two Business Rates Retention Zones at Seal Sands and North Tees, allowing retention of business rates growth above an agreed…",
+        "page": 61,
+        "finding_id": "0b3186dd662c"
+      }
+    },
+    {
+      "id": "tv-local-growth-fund",
+      "name": "Local Growth Fund",
+      "region": "tv",
+      "status": "Approval is sought to add the Local Growth funding to the 2026/27 capital budget.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Capital Programme Draft Outturn 2026/27",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=236"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Local Growth Funding was received from 2026/27, delivering £18.751m of capital projects focusing on Business Growth.",
+        "page": 236,
+        "finding_id": "4cf4adb4045c"
+      }
+    },
+    {
+      "id": "tv-steel-house-park-ride-facility",
+      "name": "Steel House Park & Ride Facility",
+      "region": "tv",
+      "status": "On 31 July 2026, £28.2m of grant funding was transferred to STDC to finance the Steel House Park & Ride Facility. The authority has since been unable to maintain its £30m liquidity level, and improved cash flow forecasting should allow the threshold to be reduced to £10m.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Treasury Management Mid-Year Review",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=208"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "On 31 July 2026 £28.2m grant funding was transferred to STDC for financing the Steel House Park & Ride Facility.",
+        "page": 208,
+        "finding_id": "31ed9c26b91e"
+      }
+    },
+    {
+      "id": "tv-brownfield-housing-fund",
+      "name": "Brownfield Housing Fund",
+      "region": "tv",
+      "status": "Approval is sought to add the Brownfield Housing grant budget to the 2026/27 capital programme.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Capital Programme Draft Outturn 2026/27",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=236"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "£32.600m of Brownfield funding has been confirmed for delivery by 2029/30.",
+        "page": 236,
+        "finding_id": "edecc486de5d"
+      }
+    },
+    {
+      "id": "tv-endolys-plastic-film-recycling-site-darlington",
+      "name": "Endolys plastic film recycling site, Darlington",
+      "region": "tv",
+      "status": "Plans for a £125 million plastic film recycling site at the former Cleveland Bridge and Engineering works in Darlington were approved in July 2026, with operations expected to begin before the end of the year. It would be one of the UK's largest advanced recycling projects and would regenerate a former industrial site.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Industry and large commercial: Current state",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=338"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Plans to develop a £125 million plastic film recycling site in Darlington were approved in July 2026, with site operations expected to begin before the…",
+        "page": 338,
+        "finding_id": "eea1b02b49c2"
+      }
+    },
+    {
+      "id": "tv-middleton-grange-shopping-centre-hartlepool",
+      "name": "Middleton Grange Shopping Centre, Hartlepool",
+      "region": "tv",
+      "status": "Cabinet is recommended to note the planned sale of the former Binns building to Hartlepool Borough Council for the nominal sum of £1.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Hartlepool and Middlesbrough Corporations Transition Plans",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=257"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "HBC secured £13.8 million for a project to restore and repurpose the Grade II heritage building into a flexible, mixed-use space",
+        "page": 257,
+        "finding_id": "377848a7dea6"
+      }
+    },
+    {
+      "id": "tv-darlington-stem-centre-at-central-park",
+      "name": "Darlington STEM Centre at Central Park",
+      "region": "tv",
+      "status": "The report notes the £140m expansion of Darlington Train Station completed in May 2026, and the Government's commitment to a £24m STEM Centre at Central Park backed by Growth Mission Funding and Pride in Place. These are cited as part of the platform for regeneration.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the £140m expansion of Darlington Train Station which completed in May 2026",
+        "page": 4,
+        "finding_id": "4e56cc930e55"
+      }
+    },
+    {
+      "id": "tv-warm-homes-social-housing-fund-programme",
+      "name": "Warm Homes: Social Housing Fund programme",
+      "region": "tv",
+      "status": "The report describes existing domestic energy efficiency delivery, including a Warm Homes: Social Housing Fund programme with a planned investment envelope of £129.81million and a target of 11,423 homes by March 2029. It also notes £16.35million of Warm Homes: Local Grant allocations and an estimated 2,400 full-time equivalent jobs per year to 2050.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Tees Valley Local Area Energy Plan",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=268"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The current Warm Homes: Social Housing Fund programme has a planned investment envelope of £129.81million and a target of 11,423 homes by March 2029",
+        "page": 268,
+        "finding_id": "e93d3211702a"
+      }
+    },
+    {
+      "id": "tv-darlington-local-area-energy-plan-fabric-retrofi",
+      "name": "Darlington Local Area Energy Plan fabric retrofits",
+      "region": "tv",
+      "status": "The plan finds that 68% of Darlington homes need at least one retrofit, with 20,638 light and 28,657 deep retrofits required. Total retrofit investment is £480m, at an average of £1.3k per light retrofit and £15.4k per deep retrofit.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Fabric retrofits: Overview",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=319"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Deep retrofits required",
+        "page": 319,
+        "finding_id": "3a05bc8c9be5"
+      }
+    },
+    {
+      "id": "tv-darlington-town-centre-heat-network-zone",
+      "name": "Darlington town centre heat network zone",
+      "region": "tv",
+      "status": "The National Zoning Model has identified a potential town centre heat network zone in Darlington, with an estimated capital cost of £103.6 million and annual heat demand met of 73 GWh. The paper cautions that the model is still under development and should not be relied on for business decisions, and notes Darlington Borough Council's 2025 partnership with SSE Energy Solutions on a town-wide heat network.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Heat: Heat networks",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=329"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Estimated capital cost: £103.6 million",
+        "page": 329,
+        "finding_id": "9069daeb76e8"
+      }
+    },
+    {
+      "id": "tv-good-growth-funds",
+      "name": "Good Growth Funds",
+      "region": "tv",
+      "status": "Good Growth Funds will let Strategic Authorities pool funding sources into local investment programmes, with access to a share of £165million in 2027-28 for mayoral areas. A new £80million Local Renewal Fund was also announced, with details awaited, alongside £150million of capacity and capability funding in 2027-28.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: Autumn Budget 2026 and Fiscal Devolution Roadmap",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=60"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Good Growth Funds will enable Strategic Authorities to bring together a range of funding sources into local investment programmes.",
+        "page": 60,
+        "finding_id": "d1a106d71a43"
+      }
+    },
+    {
+      "id": "tv-local-electric-vehicle-infrastructure-levi-progr",
+      "name": "Local Electric Vehicle Infrastructure (LEVI) programme",
+      "region": "tv",
+      "status": "TVCA has secured £6.596m of capital from the government's Local Electric Vehicle Infrastructure fund to roll out on-street charge-points, and a delivery partner procurement is at an advanced stage. An extra £0.116m is proposed to add programme management resources to speed up delivery.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Local Transport Delivery Plan 2026/27 – 2031/32 – additional revenue funding allocation",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=614"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "TVCA has secured £6.596m of Capital money from the government's Local Electric Vehicle Infrastructure (LEVI) fund to roll out onstreet electric vehicle (EV) charge-points",
+        "page": 614,
+        "finding_id": "054a2c444999"
+      }
+    },
+    {
+      "id": "tv-seah-wind-site",
+      "name": "SeAH Wind site",
+      "region": "tv",
+      "status": "The committee considered and noted the restated draft accounts for 2023/2024 and 2024/2025.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "TVCA, 3 December 2026: Single Entity & Group Financial Statements 2023/2024 and 2024/2025",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/PUBLIC-Agenda-Papers-3.pdf#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "a complex set of transactions pertaining to the site occupied by SeAH Wind, and whilst it looked like a lease it did not meet all…",
+        "page": 10,
+        "finding_id": "bfdd7d8373ed"
+      }
+    },
+    {
+      "id": "tv-teesamp-teesside-advanced-manufacturing-park",
+      "name": "TeesAMP (Teesside Advanced Manufacturing Park)",
+      "region": "tv",
+      "status": "The paper highlights TeesAMP, a £22.6 million, 11-hectare advanced manufacturing park near Middlesbrough town centre, as a cluster for companies developing and commercialising advanced technologies. It also names the Port of Middlesbrough, Seqens and Teesside University as key innovation and industrial assets.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Industrial processes: Current state",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=465"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The £22.6 million and 11-hectare development provides high-specification industrial accommodation for innovative manufacturing businesses",
+        "page": 465,
+        "finding_id": "c4c7030cb2c0"
+      }
+    },
+    {
+      "id": "tv-ney-net-zero-hub",
+      "name": "NEY Net Zero Hub",
+      "region": "tv",
+      "status": "The constitution delegates authority to the Chief Executive, in consultation with the Section 73 and Monitoring Officers, to allocate Net Zero Hub funds, award grants, procure services and accept new Hub MOUs. Delegated limits include £350K for partner-led core delivery, £500K for technical consultancy, £1m for the Energy Project Enabling Fund, £750K for strategic programme, £2million for DESNZ ringfenced projects, and up to £1million revenue with capital capped at £20m.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "TVCA, 13 November 2026: Part 3.5A - NEY Net Zero Hub Scheme of Delegation",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/TVCA-Cabinet-Agenda-Papers-13-November-2026.pdf#page=159"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "To agree funding allocations for the use of Net Zero Hub funds.",
+        "page": 159,
+        "finding_id": "701456104066"
+      }
+    },
+    {
+      "id": "tv-south-bank-heat-zone",
+      "name": "South Bank Heat Zone",
+      "region": "tv",
+      "status": "The National Zoning Model has identified one potential heat network zone in South Bank, using waste heat from the Wilton 10 biomass power station. DESNZ estimates it would meet 16.5 GWh of heat demand annually at a capital cost of £28.23 million, though the model is still under development and should not be relied on for business decisions.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Heat: Heat networks",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=519"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Estimated heat demand met: 16.5 GWh annually • Estimated capital cost: £28.23 million",
+        "page": 519,
+        "finding_id": "2031a8de4a24"
+      }
+    },
+    {
+      "id": "tv-cityheart-east-street-and-wilkos-site-developmen",
+      "name": "Cityheart East Street and Wilkos site developments",
+      "region": "tv",
+      "status": "Recommendation that Cabinet approves a further allocation of £0.560m from the Economic Growth Investment Fund, subject to receipt of Growth Mission Funding for the STEM centre.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Cabinet approves a further allocation of £0.560m from the Economic Growth Investment Fund (subject to the receipt of Growth Mission Funding for the STEM centre)",
+        "page": 2,
+        "finding_id": "82b2ca06a028"
+      }
+    },
+    {
+      "id": "tv-hopetown-darlington",
+      "name": "Hopetown Darlington",
+      "region": "tv",
+      "status": "Hopetown Darlington is flagged red for budget, with a pessimistic scenario showing a 2% overspend. The council is still engaging with Network Rail on costs, which could be a protracted process.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Project Position Statement and Capital Programme Monitoring - Quarter 2",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29647#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "We are continuing to engage with Network Rail on costs. This has the potential to be a protracted process",
+        "page": 6,
+        "finding_id": "e2d38a0364c1"
+      }
+    },
+    {
+      "id": "tv-seah-lease-wrap-arrangement",
+      "name": "SeAH lease-wrap arrangement",
+      "region": "tv",
+      "status": "Under the SeAH lease-wrap arrangement, a failure by the commercial counterparty could leave TVCA liable for payments to the pension fund. The risk is considered low but the potential exposure is approximately £4.600m.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Key Financial Risks – SeAH Lease-wrap counterparty exposure",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=181"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "failure by the commercial counterparty to meet its obligations could result in the Authority becoming responsible for payments to the pension fund",
+        "page": 181,
+        "finding_id": "05b2599278bc"
+      }
+    },
+    {
+      "id": "tv-good-growth-fund",
+      "name": "Good Growth Fund",
+      "region": "tv",
+      "status": "TVCA will receive an indicative allocation of c.£8.39 million of capital grant funding in 2027/28 under the Good Growth Funds announced at Budget. How it is allocated has still to be determined in line with Local Growth Plan priorities and the investment pipeline, via a future Cabinet report.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Draft Capital & Revenue Budget 2027/28, updated MTFP and Capital Programme 2027/28-2030/31",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=148"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "it has been confirmed that TVCA will receive an indicative allocation of c.£8.39 million of capital grant funding in 2027/28.",
+        "page": 148,
+        "finding_id": "99673e921c4d"
+      }
+    },
+    {
+      "id": "tv-gresham-redevelopment-site-middlesbrough",
+      "name": "Gresham Redevelopment Site, Middlesbrough",
+      "region": "tv",
+      "status": "The Gresham site in Middlesbrough has a significant funding gap because public funding constraints led the partnership to reassess the scheme. The MDC Board was offered a revised build-to-rent scheme of 441 homes or a low-rise affordable housing scheme, and wants a preferred way forward in early 2027.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Hartlepool and Middlesbrough Corporations Transition Plans",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=259"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "there remains a significant funding gap at this point and it is unclear whether Homes England or TVCA provide a credible solution to cover the…",
+        "page": 259,
+        "finding_id": "368c280c89ea"
+      }
+    },
+    {
+      "id": "tv-mayoral-transport-fund",
+      "name": "Mayoral Transport Fund",
+      "region": "tv",
+      "status": "TVCA has indicated that significant funding could come from the emerging Mayoral Transport Fund, available from April 2027 to March 2032, for growth proposals that need transport interventions. It encouraged the scheme to be widened to include the Wilkos site, and the whole site has been put forward for the programme, with access subject to TVCA approval.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "significant complimentary funding through the emerging Mayoral Transport Fund (MTF) which will become available from April 2027 – March 2032",
+        "page": 2,
+        "finding_id": "7e6c908701b9"
+      }
+    },
+    {
+      "id": "tv-teesside-international-airport-limited-review",
+      "name": "Teesside International Airport Limited review",
+      "region": "tv",
+      "status": "Priority milestones include completing the review of Teesside International Airport Limited with independent advice, and strategic reviews of the Hartlepool and Middlesbrough Development Corporations and TVCA-owned entities by December 2026. The airport review is marked as off track, with a date change proposed.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Priorities for the Next Reporting Period",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=28"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "FR4 – Complete review of Teesside International Airport Limited supported by independent advice",
+        "page": 28,
+        "finding_id": "652d2ff6f7eb"
+      }
+    },
+    {
+      "id": "tv-steel-river-quay",
+      "name": "Steel River Quay",
+      "region": "tv",
+      "status": "TVCA says its experience of raising investment has focused mainly on a UK Infrastructure Bank loan for the Steel River Quay. It expects to engage a wider range of funders over the next 12 months as its investment pipeline develops.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: HMT Northern Growth – Invitation for Views",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=81"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "focused primarily on securing a UK Infrastructure Bank (UKIB) loan to support the delivery of the Steel River Quay",
+        "page": 81,
+        "finding_id": "eda4c513d9db"
+      }
+    }
+  ]
+}
