@@ -1,0 +1,568 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "lcr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "lcr-liverpool-central-kq",
+      "changes": {
+        "status": "Recommended approval of £22,500,000 patient equity investment to Liverpool City Council for One Pall Mall Gardens.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "LCRCA, 11 December 2026: Land & Property Investment",
+        "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=4"
+      },
+      "evidence": {
+        "quote": "will be the first phase of development on the wider Pall Mall site which has the potential to deliver three office buildings",
+        "page": 4,
+        "finding_id": "ef4b04cf0b3b",
+        "summary": "The Combined Authority is asked to approve £22,500,000 of patient equity investment to Liverpool City Council for One Pall Mall Gardens, a 108,000 sq.ft Grade A office scheme in Liverpool's CBD. The first phase of a wider site is forecast to house about 760 jobs and generate £68.4 million in annual GVA, with total costs of approximately £60m."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "lcr-health-innovation-liverpool",
+      "changes": {
+        "status": "The Life Sciences Innovation Zone is a £160m 10-year programme aiming to unlock more than £800m of public and private funding. No new projects entered delivery in Quarter 2, so eleven projects are now in delivery with a grant value of £38.01m, with three more in development.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+        "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=6"
+      },
+      "evidence": {
+        "quote": "The Liverpool City Region Life Sciences Innovation Zone is a £160m 10-year programme to drive growth and create thousands of jobs",
+        "page": 6,
+        "finding_id": "335d4fc21a24",
+        "summary": "The Life Sciences Innovation Zone is a £160m 10-year programme aiming to unlock more than £800m of public and private funding. No new projects entered delivery in Quarter 2, so eleven projects are now in delivery with a grant value of £38.01m, with three more in development."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    }
+  ],
+  "new": [
+    {
+      "id": "lcr-liverpool-north-docks-mayoral-development-corpor",
+      "name": "Liverpool North Docks Mayoral Development Corporation",
+      "region": "lcr",
+      "status": "Noted the consultation outcome and Liverpool City Council's support; the Mayor will publicise the designation and request establishment of the MDC unless the Combined Authority rejects it within 21 days; delegated authority granted to officers; the Mayoral Development Zone concept endorsed as the regeneration model; the Place Based Business Case for Liverpool Central and North Docks noted. The MDC business case and governance must return to a future meeting before any Functions Order is sought.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Liverpool North Docks Mayoral Development Corporation: Consultation Outcome and Decision to Progress Establishment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87262#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "unlock 174 hectares of Brownfield land, approximately 5 million square feet of new commercial space and 17,700 new homes",
+        "page": 4,
+        "finding_id": "a06e09df6404"
+      }
+    },
+    {
+      "id": "lcr-housing-accelerator-fund-haf",
+      "name": "Housing Accelerator Fund (HAF)",
+      "region": "lcr",
+      "status": "Recommended that the Combined Authority endorses arrangements to access the HAF loan facility and delegates authority to the Executive Director for Investment & Delivery, in consultation with the Executive Director of Resources and the Monitoring Officer, to access the LCR HAF allocation of up to £135m.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Housing Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87413#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "delegates authority to the Executive Director for Investment & Delivery in consultation with the Executive Director of Resources and the Monitoring Officer",
+        "page": 3,
+        "finding_id": "b6c4330b5128"
+      }
+    },
+    {
+      "id": "lcr-one-pall-mall-gardens",
+      "name": "One Pall Mall Gardens",
+      "region": "lcr",
+      "status": "Recommended approval of £22,500,000 patient equity investment to Liverpool City Council for One Pall Mall Gardens.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Land & Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "will be the first phase of development on the wider Pall Mall site which has the potential to deliver three office buildings",
+        "page": 4,
+        "finding_id": "ef4b04cf0b3b"
+      }
+    },
+    {
+      "id": "lcr-liverpool-city-region-life-sciences-innovation-z",
+      "name": "Liverpool City Region Life Sciences Innovation Zone",
+      "region": "lcr",
+      "status": "The Life Sciences Innovation Zone is a £160m 10-year programme aiming to unlock more than £800m of public and private funding. No new projects entered delivery in Quarter 2, so eleven projects are now in delivery with a grant value of £38.01m, with three more in development.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Liverpool City Region Life Sciences Innovation Zone is a £160m 10-year programme to drive growth and create thousands of jobs",
+        "page": 6,
+        "finding_id": "335d4fc21a24"
+      }
+    },
+    {
+      "id": "lcr-liverpool-baltic-station",
+      "name": "Liverpool Baltic Station",
+      "region": "lcr",
+      "status": "Recommended that the Combined Authority approve capital funding of £144.3m for the Baltic Rail Station and £15.7m for associated highways works, and delegate authority to the Executive Director – Place to put the funding and contractual arrangements in place.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86949#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "Approval is therefore sought to commit £160 million of capital expenditure and delegate authority for Merseytravel to enter into contract with Network Rail",
+        "page": 8,
+        "finding_id": "79ca20ed9fd5"
+      }
+    },
+    {
+      "id": "lcr-liverpool-baltic-rail-station",
+      "name": "Liverpool Baltic Rail Station",
+      "region": "lcr",
+      "status": "Approved £144.3m for the Baltic Rail Station and £15.7m for associated highways works, plus use of reserves for land purchase and delegated authority to the Executive Director – Place.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87840#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "£144.3m for the delivery of the Baltic Rail Station; and (ii) £15.7m for associated highways works.",
+        "page": 11,
+        "finding_id": "e14ea401a80e"
+      }
+    },
+    {
+      "id": "lcr-marine-lake-events-centre",
+      "name": "Marine Lake Events Centre",
+      "region": "lcr",
+      "status": "Recommended that the CA reaffirm support and reconfirm capital investment of up to £17,696,690 to Sefton Council, and note the existing delegation to finalise funding terms and agreements.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Marine Lake Events Centre",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87385#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "reconfirm its commitment to providing capital investment of up to £17,696,690 to Sefton Council in accordance with the previous investment decision taken in October 2022",
+        "page": 3,
+        "finding_id": "9db46e69c067"
+      }
+    },
+    {
+      "id": "lcr-martins-bank-building-refurbishment",
+      "name": "Martins Bank Building refurbishment",
+      "region": "lcr",
+      "status": "Recommended: approve a Grant allocation of £22,000,000 to Karrev (Martins) Ltd, and delegate authority to the Executive Director of Investment and Delivery to finalise funding terms and the grant agreement in consultation with the Executive Director of Resources and the Monitoring Officer.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Land and Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86956#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "approve a Grant allocation of £22,000,000 to Karrev (Martins) Ltd to enable the refurbishment of the Martins Bank building on Water Street, Liverpool",
+        "page": 3,
+        "finding_id": "62711975a368"
+      }
+    },
+    {
+      "id": "lcr-transport-for-the-city-region-tcr-settlement",
+      "name": "Transport for the City Region (TCR) settlement",
+      "region": "lcr",
+      "status": "The £1.6bn Transport for the City Region settlement began on 1st April 2026, with ten projects approved for development funding in quarter 1. Two more schemes have since entered delivery after Grant Funding Agreements were signed with Sefton Council and Liverpool City Council.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This £1.6bn consolidated transport settlement was awarded to the Liverpool City Region Combined Authority as one of nine eligible mayoral strategic authorities",
+        "page": 5,
+        "finding_id": "27cd97e7cb05"
+      }
+    },
+    {
+      "id": "lcr-bootle-strand-transformation",
+      "name": "Bootle Strand Transformation",
+      "region": "lcr",
+      "status": "Members are asked to agree the allocation of £6,000,000 of TCR funding to Bootle Strand.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A provisional £38.8m has been allocated to Bootle Town Centre from the TCR programme. This £6m investment would represent the first phase",
+        "page": 13,
+        "finding_id": "4e9fb57873ab"
+      }
+    },
+    {
+      "id": "lcr-project-halo",
+      "name": "Project Halo",
+      "region": "lcr",
+      "status": "Recommended approval of £7,500,000 patient equity investment to St Helens Council for Project Halo.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Land & Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the scheme will be ideally positioned to support businesses in life science manufacturing for whom there is a lack of commercially lettable space nationally",
+        "page": 5,
+        "finding_id": "73d37ad587dc"
+      }
+    },
+    {
+      "id": "lcr-housing-retrofit-funding-warm-homes-programmes",
+      "name": "Housing Retrofit funding (Warm Homes programmes)",
+      "region": "lcr",
+      "status": "Accepted the funding, approved wider Registered Provider participation in the consortium, and delegated authority to submit the plug-in solar pilot proposal and enter into delivery contracts.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Housing Retrofit",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87262#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Further funding of at least £24 million would support improvements to energy efficiency, reduce bills and address fuel poverty.",
+        "page": 5,
+        "finding_id": "1714de09828e"
+      }
+    },
+    {
+      "id": "lcr-birkenhead-central-gateway-hind-street-borough-y",
+      "name": "Birkenhead Central Gateway (Hind Street) / Borough Yard",
+      "region": "lcr",
+      "status": "Approve the revisions to funding and project delivery arrangements for Hind Street (recommendation 2.1(d)); formal approval of the £18.6m TCR allocation will be requested next year after the Full Business Case.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Birkenhead Central Gateway (hind Street)",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86955#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Birkenhead Central Gateway (Hind Street) project will unlock the Borough Yard (Hind Street South) development close to Birkenhead town centre.",
+        "page": 5,
+        "finding_id": "e8ec0f100738"
+      }
+    },
+    {
+      "id": "lcr-local-innovation-partnerships-fund-lipf",
+      "name": "Local Innovation Partnerships Fund (LIPF)",
+      "region": "lcr",
+      "status": "The Liverpool City Region is earmarked to receive at least £30 million over five years from the UKRI-led Local Innovation Partnerships Fund. The Combined Authority has taken a partnership-led approach, focused on commercialisation, translational R&D and inclusive innovation-led growth in life sciences, materials chemistry, AI and emerging technologies, and financial and social innovation.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: The Future Of Business Support",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86952#page=18"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Liverpool City Region is earmarked to receive at least £30 million over five years through the programme.",
+        "page": 18,
+        "finding_id": "f3f91f21c49d"
+      }
+    },
+    {
+      "id": "lcr-birkenhead-central-gateway-argyle-street",
+      "name": "Birkenhead Central Gateway (Argyle Street)",
+      "region": "lcr",
+      "status": "Approve the material changes and extend completion from 31st March 2027 to 31st March 2028 (recommendation 2.1(a)).",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Birkenhead Central Gateway (argyle Street)",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86955#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Extending both the practical and financial completion dates by one year to 31st March 2028 for the Birkenhead Central Gateway (Argyle St) project",
+        "page": 4,
+        "finding_id": "c4df0d6462a8"
+      }
+    },
+    {
+      "id": "lcr-connected-places-st-helens-town-centre",
+      "name": "Connected Places - St Helens Town Centre",
+      "region": "lcr",
+      "status": "Allocation included in the indicative TCR Programme recommended for approval, subject to a separate business case and assurance process.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "St. Helens, 18 November 2026: Transport for City Regions Programme 2027-2032",
+          "url": "https://StHelens.moderngov.co.uk/mgConvert2PDF.aspx?ID=182394#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Connected Places will build upon existing transport investments, improving access to the town centre and supporting its continued transformation as a destination for living, leisure…",
+        "page": 5,
+        "finding_id": "35d2f6de788a"
+      }
+    },
+    {
+      "id": "lcr-birkenhead-central-gateway-hind-street",
+      "name": "Birkenhead Central Gateway (Hind Street)",
+      "region": "lcr",
+      "status": "Approved the Birkenhead Central Gateway (Argyle St) changes, the £400,791 transfer for Made Smarter, a £1,000,000 allocation to the Housing Pre-Development Fund, and revisions to Hind Street funding and delivery.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87840#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the report proposed additional Transport for City Region funding and revisions to the outputs and phasing of the existing £22 million CRSTSfunded works",
+        "page": 8,
+        "finding_id": "0e2b76a74720"
+      }
+    },
+    {
+      "id": "lcr-sutton-oak-link",
+      "name": "Sutton Oak Link",
+      "region": "lcr",
+      "status": "Allocation included in the indicative programme recommended for approval; scope still to be determined through business case development.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "St. Helens, 18 November 2026: Transport for City Regions Programme 2027-2032",
+          "url": "https://StHelens.moderngov.co.uk/mgConvert2PDF.aspx?ID=182394#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Further optioneering and business case development will be undertaken to determine the preferred scope, phasing and delivery approach for the major scheme.",
+        "page": 6,
+        "finding_id": "7d27e49d3c5f"
+      }
+    },
+    {
+      "id": "lcr-better-streets-healthy-places",
+      "name": "Better Streets, Healthy Places",
+      "region": "lcr",
+      "status": "Allocations included in the indicative programme recommended for approval.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "St. Helens, 18 November 2026: Transport for City Regions Programme 2027-2032",
+          "url": "https://StHelens.moderngov.co.uk/mgConvert2PDF.aspx?ID=182394#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The scheme will address a key missing link within the Liverpool City Region network active travel network, improving connectivity, accessibility and sustainable travel opportunities",
+        "page": 6,
+        "finding_id": "65b15467bd27"
+      }
+    },
+    {
+      "id": "lcr-national-housing-delivery-fund-integrated-settle",
+      "name": "National Housing Delivery Fund (Integrated Settlement)",
+      "region": "lcr",
+      "status": "The first major update to the LCR Housing Pipeline records 57 newly submitted projects, totalling 11,765 potential new homes. The pipeline was first approved in January 2026 with potential for approximately 60,000 homes across over 300 sites, and it informed negotiations on the £101m National Housing Delivery Funding over 4 years.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Housing Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87413#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "57 projects have been submitted to the Combined Authority for consideration, totalling 11,765 potential new homes across the city region",
+        "page": 4,
+        "finding_id": "535acf8fdb9d"
+      }
+    },
+    {
+      "id": "lcr-peel-waters-mea-park",
+      "name": "Peel Waters MEA Park",
+      "region": "lcr",
+      "status": "The Freeport is a £25m initiative, and Peel Waters' MEA Park project entered delivery with £8.4m of grant funding. The Innovation Challenge Fund and Skills Infrastructure Grant have closed, with AirWing Wind Propulsion and the Freight Simulation Suite continuing into Quarter 3.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "During quarter two, Peel Waters' MEA Park project (£8.4m of grant funding) entered delivery, following the signing of the grant funding agreement.",
+        "page": 7,
+        "finding_id": "eecd5776d779"
+      }
+    },
+    {
+      "id": "lcr-tcr-station-estate-improvements-programme",
+      "name": "TCR station estate improvements programme",
+      "region": "lcr",
+      "status": "A £26 million allocation from TCR funding was approved in July 2026 for a programme of estate improvements across the public transport network, with some works hoped to start before April 2027. The paper also reports early feasibility work on a significant Moorfields scheme linked to regeneration plans, and a Runcorn station redevelopment funded by TCR.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86949#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "In July 2026, the Combined Authority approved an allocation of £26 million to be provided from TCR funding to undertake a comprehensive programme of estate…",
+        "page": 5,
+        "finding_id": "cfd4e2e93a73"
+      }
+    },
+    {
+      "id": "lcr-glass-futures",
+      "name": "Glass Futures",
+      "region": "lcr",
+      "status": "The paper lists previous Strategic Investment Fund investments, including £9 million for Glass Futures in St Helens and £5.5 million for Kindred CIC. It also notes LCR Connect, a fibre 'superspine' connecting all six districts.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: The Future Of Business Support",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86952#page=19"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Glass Futures – a £9 million grant to support an industry-led global centre for glass R&D, innovation and training in St Helens.",
+        "page": 19,
+        "finding_id": "f675f30219dc"
+      }
+    },
+    {
+      "id": "lcr-sandhills-station-improvements-queuing-area-exte",
+      "name": "Sandhills Station improvements (queuing area extension and welfare facilities)",
+      "region": "lcr",
+      "status": "That the content of the presentation be noted.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "LCRCA, 19 November 2026: Presentation: Update on Transport and Infrastructure for Hill Dickinson",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87508#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "a final phase to extend the queuing area and install permanent welfare facilities, at a total cost of £6.4m",
+        "page": 6,
+        "finding_id": "1b1f2924a963"
+      }
+    },
+    {
+      "id": "lcr-sandhills-station-queuing-area-and-welfare-facil",
+      "name": "Sandhills Station queuing area and welfare facilities",
+      "region": "lcr",
+      "status": "The content of the presentation was noted.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Presentation: Update on Transport and Infrastructure for Hill Dickinson",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87276#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "a final phase to extend the queuing area and install permanent welfare facilities, at a total cost of £6.4m.",
+        "page": 6,
+        "finding_id": "186cd6a8e832"
+      }
+    },
+    {
+      "id": "lcr-levi-local-electric-vehicle-infrastructure-fund",
+      "name": "LEVI (Local Electric Vehicle Infrastructure) fund / city region charge point operator concession",
+      "region": "lcr",
+      "status": "The LCRCA holds £9.647 million of LEVI funding, split equally across the six local authority areas, and has run a 10-month procurement for a single charge point operator for the whole city region. The contract is a 15-year turnkey concession with roll-out expected over four years, with delivery expected to begin in Summer 2027 once the contract is signed and approved by OZEV.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Wirral, 2 December 2026: Electric Vehicle Charging Infrastructure Strategy",
+          "url": "https://democracy.wirral.gov.uk/mgConvert2PDF.aspx?ID=50148917#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The LEVI procurement seeks to award a single lot to the successful bidder for a full turnkey solution (supply, install, operate and maintain EVCI)",
+        "page": 4,
+        "finding_id": "0040a64f3b28"
+      }
+    }
+  ]
+}

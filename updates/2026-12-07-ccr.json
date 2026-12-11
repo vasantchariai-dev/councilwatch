@@ -1,0 +1,270 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "ccr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "ccr-northern-valleys",
+      "changes": {
+        "status": "CCR officers working on the Northern Valleys Initiative are supporting Bridgend's application for additional industrial units at Penllwyngwent Industrial Estate in the Ogmore Valley. CCR has asked Bridgend to explore co-funding of up to £1.5m, which is included in Bridgend's Years 2 and 3 request.",
+        "status_date": "2026-11-17"
+      },
+      "source": {
+        "title": "Bridgend, 17 November 2026: Local Growth Fund Years 2 & 3 2027/28 to 2028/9",
+        "url": "https://moderngov.bridgend.gov.uk/mgConvert2PDF.aspx?ID=39151#page=5"
+      },
+      "evidence": {
+        "quote": "they have requested that Bridgend explore co-funding the Penllwyngwent development up to £1.5m",
+        "page": 5,
+        "finding_id": "f647408db5e3",
+        "summary": "CCR officers working on the Northern Valleys Initiative are supporting Bridgend's application for additional industrial units at Penllwyngwent Industrial Estate in the Ogmore Valley. CCR has asked Bridgend to explore co-funding of up to £1.5m, which is included in Bridgend's Years 2 and 3 request."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "ccr-uk-spending-review-2027-rail-submission",
+      "name": "UK Spending Review 2027 Rail Submission",
+      "region": "ccr",
+      "status": "Welsh Government and the Wales Rail Board are preparing a UK Spending Review 2027 rail bid seeking circa £2.3Bn of capital funding, split £1.8Bn for the Wales and Cross Border Network and circa £500m for the devolved network. The bid is part of a £14Bn ambition over 15-20 years, building to roughly £1Bn a year, and the detailed programme is in an exempt appendix.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: UK Spending Review 2027 – Proposed Rail Submission",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-agenda-pack-regional-transport-sub-committee-meeting-12-november-2026.pdf#page=35"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "circa £2.3Bn capital funding is being sought, split £1.8Bn for the Wales and Cross Border Network and circa £500m for the devolved network",
+        "page": 35,
+        "finding_id": "6bd1e66bd192"
+      }
+    },
+    {
+      "id": "ccr-sr27-rail-submission",
+      "name": "SR27 Rail Submission",
+      "region": "ccr",
+      "status": "Welsh Government and the Wales Rail Board are seeking circa £2.3Bn of capital funding for rail through the UK Spending Review 2027, split £1.8Bn for the Wales and Cross Border Network and circa £500m for the devolved network. Development funding is also being sought to move the next phase of larger, more capital-intensive schemes forward.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: UK Spending Review 2027 – Proposed Rail Submission",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/rtsc-report-uk-spending-review-2027-proposed-rail-submission.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "circa £2.3Bn capital funding is being sought, split £1.8Bn for the Wales and Cross Border Network and circa £500m",
+        "page": 3,
+        "finding_id": "bcd5e20712c3"
+      }
+    },
+    {
+      "id": "ccr-today-tomorrow-together-a-vision-for-rail-invest",
+      "name": "Today, Tomorrow, Together – A Vision for Rail Investment in Wales",
+      "region": "ccr",
+      "status": "The SR27 bid aims to work towards a programme of roughly £1Bn a year, in line with a £14Bn ambition to be delivered over 15 to 20 years. This follows UK Government endorsement of Transport for Wales' 'Today, Tomorrow, Together' vision for rail investment, which the new UK Government has since confirmed.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: UK Spending Review 2027 – Proposed Rail Submission",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/rtsc-report-uk-spending-review-2027-proposed-rail-submission.pdf#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "In line with the £14Bn ambition to be delivered over 15-20 years, the aim is to work up to a roughly £1Bn per year programme.",
+        "page": 3,
+        "finding_id": "5278fbf60f22"
+      }
+    },
+    {
+      "id": "ccr-burns-stations-and-services",
+      "name": "Burns Stations and Services",
+      "region": "ccr",
+      "status": "Spending Review 2025 supported six projects with £302m for the non-devolved Wales Cross Border network and £48m for the devolved Core Valley Lines network from 2026/27 to 2029/30. Burns Stations and Services, which received partial SR25 funding, is expected to be the only project carried forward into SR27.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: UK Spending Review 2027 – Proposed Rail Submission",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-agenda-pack-regional-transport-sub-committee-meeting-12-november-2026.pdf#page=34"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Anticipated Burns Stations and Services which received partial allocation of funding in the last round SR25, is expected to be the only project carried forward",
+        "page": 34,
+        "finding_id": "843d1c622e90"
+      }
+    },
+    {
+      "id": "ccr-spending-review-2025-rail-allocation",
+      "name": "Spending Review 2025 rail allocation",
+      "region": "ccr",
+      "status": "Spending Review 2025 supported six projects, allocating £302m for the non-devolved Wales Cross Border network and £48m for the devolved Core Valley Lines from 2026/27 to 2029/30. These projects included Cardiff Central enhancements, South Wales relief line enhancements, and Cardiff West capacity with four trains per hour on the City Line.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: UK Spending Review 2027 – Proposed Rail Submission",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/rtsc-report-uk-spending-review-2027-proposed-rail-submission.pdf#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "allocation of £302m for the non-devolved WCB Network and £48m for the devolved core valley line (CVL) network",
+        "page": 2,
+        "finding_id": "b1ae3c645944"
+      }
+    },
+    {
+      "id": "ccr-regional-transport-delivery-plan-2027-28",
+      "name": "Regional Transport Delivery Plan 2027-28",
+      "region": "ccr",
+      "status": "The draft Regional Transport Delivery Plan for 2027-28 is worth £42.5m, with an additional £6m of Burns funding as instructed by Welsh Government, plus a reserve list of at least 10% additional programme. Members are asked to agree the draft, share it with Welsh Government for comment and delegate final submission by 30 January 2027 to the Chief Executive and Chair.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Draft Funding Bid 27-28",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-agenda-pack-regional-transport-sub-committee-meeting-12-november-2026.pdf#page=25"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "This includes a Plan to the value of £42.5m with an additional £6m Burns funding as instructed by WG.",
+        "page": 25,
+        "finding_id": "a11248d04e1c"
+      }
+    },
+    {
+      "id": "ccr-regional-transport-delivery-plan",
+      "name": "Regional Transport Delivery Plan",
+      "region": "ccr",
+      "status": "Quarter 2 capital spend on the Regional Transport Delivery Plan was forecast at £8,531,241 but only £4,638,597 was claimed, a variance of £3,892,644 attributed mainly to late invoicing and slippage into quarter 3. The report warns there is still a risk of significant underspend across the programme, and the scheme-level detail is in exempt appendices.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 2 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-agenda-pack-regional-transport-sub-committee-meeting-12-november-2026.pdf#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "forecasted a quarter 2 spend of £8,531,241. The actual spend claimed was £4,638,597.",
+        "page": 13,
+        "finding_id": "f01ef848591f"
+      }
+    },
+    {
+      "id": "ccr-local-growth-fund-wales",
+      "name": "Local Growth Fund (Wales)",
+      "region": "ccr",
+      "status": "The Local Growth Fund in Wales is a £546.5 million programme running from 2026 to 2029 that replaces the UK Shared Prosperity Fund. Existing UKSPF regional lead authorities administer it in 2026/27, before delivery moves to Corporate Joint Committees from 2027/28.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Bridgend, 17 November 2026: Local Growth Fund Year 1",
+          "url": "https://moderngov.bridgend.gov.uk/mgConvert2PDF.aspx?ID=39150#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "During the LGF transition year (2026/27), existing UKSPF regional lead authorities administer the fund, before full regional delivery shifts to Corporate Joint Committees (CJCs) from…",
+        "page": 1,
+        "finding_id": "8f49efa41630"
+      }
+    },
+    {
+      "id": "ccr-tai-clyd-area-based-decarbonisation-scheme-pilot",
+      "name": "Tai Clyd Area Based Decarbonisation Scheme Pilot",
+      "region": "ccr",
+      "status": "The report recommends approval of the appointment of Severn Wye Energy as managing agent and delivery partner; the text seen does not record the decision as taken.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "Torfaen, 3 December 2026: The Appointment of Severn Wye Energy as the Delivery Partner and Managing Agent for the Welsh Governments Tai Clyd Area Based Decarbonisation Scheme Pilot",
+          "url": "https://Torfaen.moderngov.co.uk/mgConvert2PDF.aspx?ID=106945#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This report seeks approval to make a direct award to appoint Severn Wye Energy as the delivery partner for the Tai Clyd Area based retrofit…",
+        "page": 1,
+        "finding_id": "fe7184315317"
+      }
+    },
+    {
+      "id": "ccr-ysgol-bryn-onnen-refurbishment-sustainable-commu",
+      "name": "Ysgol Bryn Onnen refurbishment (Sustainable Communities for Learning Programme)",
+      "region": "ccr",
+      "status": "Recommended that Council approves submission of the revised business case to Welsh Government and the Council's contribution, not to exceed £7.3m, and delegates award of contract to the Joint Director for Economy and Place.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Torfaen, 3 November 2026: Construction Phase Approval – Ysgol Bryn Onnen / Cymeradwyo'r Cam Adeiladu - Ysgol Bryn Onnen",
+          "url": "https://Torfaen.moderngov.co.uk/mgConvert2PDF.aspx?ID=95900#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "approves the submission of the revised business case to Welsh Government and the Council’s contribution to the cost, not to exceed £7.3m",
+        "page": 4,
+        "finding_id": "c3695b216f89"
+      }
+    },
+    {
+      "id": "ccr-bridgend-local-growth-fund-years-2-and-3-long-li",
+      "name": "Bridgend Local Growth Fund Years 2 and 3 long list",
+      "region": "ccr",
+      "status": "Bridgend has submitted a long list of Local Growth Fund projects for Years 2 and 3, with Priority 3 (regional infrastructure) totalling £42,580,822.28 of a £50,421,456.09 request. There is no agreed allocation method across the ten authorities, and the regional prioritisation framework is not yet in place.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Bridgend, 17 November 2026: Local Growth Fund Years 2 & 3 2027/28 to 2028/9",
+          "url": "https://moderngov.bridgend.gov.uk/mgConvert2PDF.aspx?ID=39151#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "It has not been agreed on what basis the funding will be allocated as projects are being considered regionally and not locally.",
+        "page": 8,
+        "finding_id": "7f03462696ea"
+      }
+    },
+    {
+      "id": "ccr-cardiff-parkway",
+      "name": "Cardiff Parkway",
+      "region": "ccr",
+      "status": "Alongside the study, Welsh Government will run a five-year programme of shorter-term improvements, including faster delivery of Cardiff Parkway and Magor and Undy stations, better access to Severn Tunnel Junction and improved Newport–Cardiff bus links. The programme also covers motorway maintenance, better operation of the motorway, junction improvements and freight resilience using alternative routes such as the A465.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: M4 Study",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/rtsc-report-m4-study.pdf#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "support from Transport for Wales to accelerate delivery of Cardiff Parkway and Magor and Undy stations",
+        "page": 2,
+        "finding_id": "829fdf293e2c"
+      }
+    }
+  ]
+}

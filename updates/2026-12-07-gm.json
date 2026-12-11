@@ -1,0 +1,888 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "gm",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "gm-good-growth-fund",
+      "changes": {
+        "status": "Progress noted; the £500m National Housing Bank commitment noted; authority delegated to the GM Group Chief Executive and Group Chief Finance Officer to agree allocations through the Social & Affordable Housing partnership route.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund: One Year Update",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=10"
+      },
+      "evidence": {
+        "quote": "the Fund had grown from an initial £1 billion to £2.75 billion, with an additional £500 million of investment from the National Housing Bank announced",
+        "page": 10,
+        "finding_id": "2018354973ff",
+        "summary": "The Good Growth Fund has grown from an initial £1 billion to £2.75 billion, with an additional £500 million from the National Housing Bank announced. It is expected to support over 5,600 homes, 2.3 million square feet of commercial and innovation space and 10 transport and infrastructure projects."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-ashton",
+      "changes": {
+        "status": "Approved Ashton-under-Lyne as the pilot location and authorised the Group Chief Finance Officer to determine allocation of £2.5 million capital and £125k revenue funding to delivery partners, in consultation with the Portfolio Lead.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Place Based Regeneration Pilot",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=12"
+      },
+      "evidence": {
+        "quote": "The pilot would test a new approach to estate regeneration, bringing together new housing supply, property improvements, retrofit interventions and environmental improvements.",
+        "page": 12,
+        "finding_id": "2cf08cbb2ac9",
+        "summary": "Ashton-under-Lyne was approved as the location for the Place Based Regeneration Pilot, which will test a new approach to estate regeneration. The pilot is backed by £2.5 million capital funding and £125,000 revenue funding, and members referred to ambitions for up to 3,000 homes in Ashton town centre."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-whitworth-street-west",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Whitworth Street West investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=4"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Whitworth Street West as summarised in the table below, be approved.",
+        "page": 4,
+        "finding_id": "87e6a43c9c7f",
+        "summary": "The Sub-Committee approved a £17,000,000 equity investment in Whitworth Street West, Manchester city centre, to deliver 364 build-to-rent apartments. M&G is the investor partner and Glenbrook WWS Limited the developer."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-trafford-wharf",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Trafford Wharf investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=4"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Trafford Wharf as summarised in the table below, be approved.",
+        "page": 4,
+        "finding_id": "5ac84afde11a",
+        "summary": "The Sub-Committee approved a £26,000,000 equity investment in Trafford Wharf to deliver 382 build-to-rent apartments. Heim UK Residential Fund and Cole Waterhouse are the partners."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-wingates",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Wingates investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=5"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Wingates as summarised in the table below, be approved.",
+        "page": 5,
+        "finding_id": "a987d90cde3a",
+        "summary": "The Sub-Committee approved an £18.1m loan for Wingates in Westhoughton, Bolton, to deliver 166,450 sq ft of commercial floorspace. Harworth Estates is the developer and investor, and the sector is logistics."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-princes-gate",
+      "changes": {
+        "status": "The overview, investment approach, governance process and portfolio status were noted.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Update Part A",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=6"
+      },
+      "evidence": {
+        "quote": "rising costs, larger viability gaps, difficulties securing private capital and delays in progressing some schemes",
+        "page": 6,
+        "finding_id": "d25e2aaaa922",
+        "summary": "The £2bn Good Growth Fund, launched in November 2025, has allocated more than £1bn to housing, commercial, transport and innovation projects. Approved investment is expected to deliver more than 5,600 homes and support more than 2.3 million sq ft of employment space."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-kendals",
+      "changes": {
+        "status": "Recommended to approve GMCA moving forward with the Kendals investment, with authority delegated to officers to confirm due diligence, final terms and Subsidy Control Act compliance.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46765#page=16"
+      },
+      "evidence": {
+        "quote": "GMCA funding will therefore accelerate the redevelopment of a prime heritage building and highly strategic site in the heart of Manchester city centre",
+        "page": 16,
+        "finding_id": "c30cfa8f7658",
+        "summary": "The Investment Sub-Committee is asked to approve a £44.23 million GMCA investment in the Kendals Regeneration, made up of a mezzanine loan and a patient loan. The scheme would deliver 529k sq ft of Grade A office space in Manchester city centre, targeting TMT and financial and professional services occupiers."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-sister",
+      "changes": {
+        "status": "Recommendations to approve an investment of up to £150,000 in SporeSense Limited and up to £250,000 in CASA Space Technologies Limited.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=17"
+      },
+      "evidence": {
+        "quote": "SporeSense is currently based at Sister in Manchester’s Innovation District and forecasts growth in its workforce from 5 FTEs in FY27 to 50 FTEs by…",
+        "page": 17,
+        "finding_id": "7371417d8db8",
+        "summary": "GMCA is asked to approve equity investments in two University of Manchester spin-outs: up to £150k in SporeSense, an early-warning crop disease detection business based at Sister in the Innovation District, and £250,000 in CASA Space Technologies, which develops coatings for satellites. Both are moving from development to commercialisation and scale-up alongside private investors."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-cottonworks-wigan",
+      "changes": {
+        "status": "GGF is funding £25.7m for the Wigan-Hindley Link Road to support c.2,000 homes and approximately 1,460 jobs, alongside £26.6m at Cotton Works for 179 homes and employment space. A further £17.1 million is going into Wingates, Westhoughton for employment space.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "GMCA, 13 November 2026: Good Growth Fund - Year 1 Update",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46140#page=16"
+      },
+      "evidence": {
+        "quote": "A further £25.7m GGF for the Wigan-Hindley Link Road will provide critical road infrastructure",
+        "page": 16,
+        "finding_id": "d3d10cce4eb0",
+        "summary": "GGF is funding £25.7m for the Wigan-Hindley Link Road to support c.2,000 homes and approximately 1,460 jobs, alongside £26.6m at Cotton Works for 179 homes and employment space. A further £17.1 million is going into Wingates, Westhoughton for employment space."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-prestwich",
+      "changes": {
+        "status": "The Prestwich Travel Hub has been completed on time and within budget, as the first milestone in a £100m+ regeneration project. It releases land for residential, retail, leisure and commercial development planned to start in 2027.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "GMCA, 10 December 2026: Transport Infrastructure Pipeline",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46702#page=7"
+      },
+      "evidence": {
+        "quote": "consolidating the existing surface area car parking, thereby releasing land and enabling the subsequent residential, retail, leisure and commercial development which is planned to commence…",
+        "page": 7,
+        "finding_id": "638b87608912",
+        "summary": "The Prestwich Travel Hub has been completed on time and within budget, as the first milestone in a £100m+ regeneration project. It releases land for residential, retail, leisure and commercial development planned to start in 2027."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-atom-valley",
+      "changes": {
+        "status": "Recommendation to approve an investment of up to £255,000 in Agoprene AS, subject to due diligence and legal documentation.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=16"
+      },
+      "evidence": {
+        "quote": "the company exploring options which include Atom Valley",
+        "page": 16,
+        "finding_id": "6c84c796a0a8",
+        "summary": "GMCA is asked to approve an equity investment of up to €300,000 (c.£255,000) in Agoprene AS, a Norwegian advanced-materials business making seaweed-based foam. It would establish the company's first commercial manufacturing operation in Greater Manchester, with options including Atom Valley, and create 5 jobs initially; the investment comes from the £10m GM Advance fund."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-victoria-north",
+      "changes": {
+        "status": "Recommended to approve GMCA moving forward with the Victoria North NT02 investment, with delegated authority for due diligence, final terms and subsidy control compliance.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46765#page=11"
+      },
+      "evidence": {
+        "quote": "the scheme is not commercially viable. Without GMCA funding its delivery will stall until such time as market conditions have improved.",
+        "page": 11,
+        "finding_id": "a84f3fd609c0",
+        "summary": "The Investment Sub-Committee is asked to approve a £20,948,923 equity investment in Victoria North NT02, delivering 316 build-to-rent apartments through a joint venture with Far East Consortium. The scheme is not commercially viable without GMCA funding because of cost inflation, high interest rates and weaker property values."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    }
+  ],
+  "new": [
+    {
+      "id": "gm-good-growth-high-streets-fund",
+      "name": "Good Growth High Streets Fund",
+      "region": "gm",
+      "status": "Approved £20 million total investment and delegated authority to the Group Chief Finance Officer, in consultation with the Mayor and Group Chief Executive, to set scope, eligibility and awards for each round.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Our High Streets Campaign and the Good Growth High Streets Fund",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The intended timetable was to launch the fund in December 2026, close applications in January 2027 and begin distributing funding in Spring 2027.",
+        "page": 11,
+        "finding_id": "d9894a0116f5"
+      }
+    },
+    {
+      "id": "gm-campfield-campus-foundry-manchester",
+      "name": "Campfield Campus & Foundry, Manchester",
+      "region": "gm",
+      "status": "Recommendation to approve a recoverable working capital loan of up to £2,500,000 to Allied London to support the Campfield development.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "It is recommended to progress a £2.5m recoverable working capital loan to Allied London, following the letting of vacant space at Castlefield House.",
+        "page": 14,
+        "finding_id": "11f3122d0b5e"
+      }
+    },
+    {
+      "id": "gm-highways-maintenance-allocation-crsts-headroom",
+      "name": "Highways Maintenance allocation (CRSTS headroom)",
+      "region": "gm",
+      "status": "Approved the £60m highways maintenance drawdown, subject to GMCA approval of the funding reallocation on 25th September 2026.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "GMCA, 13 November 2026: Transport Infrastructure Pipeline",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46131#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "That the drawdown of £60m Integrated Settlement (CRSTS) funding for Highways Maintenance, be approved subject to GMCA approval of the funding reallocation",
+        "page": 13,
+        "finding_id": "e1efe919955c"
+      }
+    },
+    {
+      "id": "gm-transport-for-city-regions-funding-allocation",
+      "name": "Transport for City Regions funding allocation",
+      "region": "gm",
+      "status": "The Spending Review confirmed Greater Manchester's Transport for City Regions allocation of £2.47bn for April 2027 to March 2032. A five-year Delivery Plan and a new Local Transport Plan 2050 are due to go to the Combined Authority for adoption in early 2027.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Transport Infrastructure Pipeline",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Spending Review confirmed GM’s Transport for City Regions (TCR) funding allocation of £2.47bn for the period April 2027 to March 2032",
+        "page": 7,
+        "finding_id": "d2da45e34e52"
+      }
+    },
+    {
+      "id": "gm-zero-emission-bus-programme-depot-electrificatio",
+      "name": "Zero Emission Bus Programme Depot Electrification",
+      "region": "gm",
+      "status": "Committee requested to approve the drawdown of £27m for electrification at Wigan and Wythenshawe depots and progression of the wider programme.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "GMCA, 10 December 2026: ZEB Programme: Depot Electrification Programme",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46702#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Committee is requested to approve the drawdown of £27m to allow the delivery of electrification at Wigan and Wythenshawe depots",
+        "page": 11,
+        "finding_id": "c847ca24ff65"
+      }
+    },
+    {
+      "id": "gm-kao-data-stockport-data-centre",
+      "name": "Kao Data Stockport data centre",
+      "region": "gm",
+      "status": "Kao Data's new 40,000 sqm facility in Stockport is a £350M investment that will employ 50 to 100 workers. The paper notes data centres create relatively few long-term direct jobs compared with their land take, though construction-phase employment is significant.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "GMCA, 13 November 2026: Delivering Digital Critical National Infrastructure (CNI) and access to compute for Greater Manchester and the UK",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46192#page=40"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Kao Data’s new 40,000 sqm facility in Stockport comprises a £350M investment and will employ 50 to 100 workers.",
+        "page": 40,
+        "finding_id": "be1ce781c152"
+      }
+    },
+    {
+      "id": "gm-northern-gateway-western-access-scheme-pilsworth",
+      "name": "Northern Gateway Western Access scheme (Pilsworth Road Corridor Improvements)",
+      "region": "gm",
+      "status": "The scheme is funded by £10M of Investment Zone grant, with Greater Manchester Good Growth Fund money of £52.1M indicatively allocated in April 2026. The Good Growth allocation depends on agreeing a suitable grant recovery mechanism with developers of the Northern Gateway site, with GMCA leading that work.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Bury, 2 December 2026: Northern Gateway Western Access scheme: Approval to investigate the indicative deployment of Compulsory Purchase Order (CPO) powers to facilitate scheme delivery",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53302#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps gm-atom-valley: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "The Good Growth Funding allocation is in place and is contingent on the agreement of a suitable grant recovery mechanism with developers of the Northern…",
+        "page": 10,
+        "finding_id": "620d785e3529"
+      }
+    },
+    {
+      "id": "gm-transport-for-city-regions-tcr-settlement",
+      "name": "Transport for City Regions (TCR) settlement",
+      "region": "gm",
+      "status": "The council has developed a prioritised pipeline for the new Transport for City Regions (TCR) funding period, which provides approximately £2.5bn for transport across Greater Manchester from 2027 to 2032. Specific funding allocations will go through the GMCA Capital Programme process, beginning in spring 2027.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "Manchester, 9 December 2026: Manchester Transport Strategy 2027 - 37",
+          "url": "https://democracy.manchester.gov.uk/mgConvert2PDF.aspx?ID=69298#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "will provide approximately £2.5bn for transport across Greater Manchester from 2027 to 2032",
+        "page": 9,
+        "finding_id": "1bf6d666bdc8"
+      }
+    },
+    {
+      "id": "gm-transport-for-city-regions-tcr",
+      "name": "Transport for City Regions (TCR)",
+      "region": "gm",
+      "status": "The new Transport for City Regions spending period will provide approximately £2.5bn for transport across Greater Manchester from 2027 to 2032. The Council has prepared a prioritised delivery pipeline, with specific allocations to be taken forward through the GMCA Capital Programme process from spring 2027.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Manchester, 1 December 2026: Manchester Transport Strategy 2027 - 37",
+          "url": "https://democracy.manchester.gov.uk/mgConvert2PDF.aspx?ID=69316#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "will provide approximately £2.5bn for transport across Greater Manchester from 2027 to 2032",
+        "page": 9,
+        "finding_id": "83316ba82f66"
+      }
+    },
+    {
+      "id": "gm-wigan-hindley-link-road",
+      "name": "Wigan-Hindley Link Road",
+      "region": "gm",
+      "status": "GGF is funding £25.7m for the Wigan-Hindley Link Road to support c.2,000 homes and approximately 1,460 jobs, alongside £26.6m at Cotton Works for 179 homes and employment space. A further £17.1 million is going into Wingates, Westhoughton for employment space.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "GMCA, 13 November 2026: Good Growth Fund - Year 1 Update",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46140#page=16"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A further £25.7m GGF for the Wigan-Hindley Link Road will provide critical road infrastructure",
+        "page": 16,
+        "finding_id": "d3d10cce4eb0"
+      }
+    },
+    {
+      "id": "gm-city-centre-bus-strategy-phase-1",
+      "name": "City Centre Bus Strategy Phase 1",
+      "region": "gm",
+      "status": "Approved drawdown of Integrated Settlement (CRSTS) funding and scheme progression for a list of schemes, including Pelican to Puffin, City Centre Bus Strategy Phase 1, Hattersley Station and Wythenshawe MATSIP Phase 2.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "GMCA, 13 November 2026: Transport Infrastructure Pipeline",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46131#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "City Centre Bus Strategy Phase 1: £9.006m and Full Business Case;",
+        "page": 13,
+        "finding_id": "89abcc73f9e9"
+      }
+    },
+    {
+      "id": "gm-social-and-affordable-homes-programme-sahp",
+      "name": "Social and Affordable Homes Programme (SAHP)",
+      "region": "gm",
+      "status": "The report notes Homes England has launched the £39billion Social and Affordable Homes Programme to fund new affordable housing between 2026 and 2036. It also says the Government has made £21.8 million of revenue funding available through the Council Housebuilding Support Fund to help councils build housing pipelines.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "Trafford, 16 November 2026: Increasing Affordable Housing in Trafford: A Response to the Government's Council-Led Housing Agenda",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=55931#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Homes England launching the £39billion Social and Affordable Homes Programme (SAHP) as a long-term funding mechanism to support the delivery of new affordable housing between…",
+        "page": 5,
+        "finding_id": "7250625c8531"
+      }
+    },
+    {
+      "id": "gm-piccadilly-gardens-passenger-improvements",
+      "name": "Piccadilly Gardens Passenger Improvements",
+      "region": "gm",
+      "status": "Approval requested for a drawdown of £6.82m Integrated Settlement funding, with a full business case to be independently reviewed before final approval and delivery.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Piccadilly Gardens Passenger Improvements",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=12"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "including the reallocation of £6.82m from MCC’s Transforming Deansgate project underspend",
+        "page": 12,
+        "finding_id": "abdc0261932f"
+      }
+    },
+    {
+      "id": "gm-improving-journeys-orbital-bus-programme",
+      "name": "Improving Journeys: Orbital Bus Programme",
+      "region": "gm",
+      "status": "Approval requested for the Full Business Cases and an overall funding drawdown of £4.7m so the schemes can progress to delivery.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Improving Journeys: Orbital Bus Programme",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Committee is requested to approve the FBCs for these schemes, alongside an overall funding drawdown of £4.7m, in order for the schemes to progress…",
+        "page": 10,
+        "finding_id": "cef8cf6e1bef"
+      }
+    },
+    {
+      "id": "gm-gm-apprenticeship-brokerage-service",
+      "name": "GM Apprenticeship Brokerage Service",
+      "region": "gm",
+      "status": "GMCA is due to grant delegated authority on 11 Dec 2026 to approve using £10m of DWP funding to procure a GM-wide Apprenticeship Brokerage Service. The authority would run through to contract award.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "GMCA, 25 November 2026: GM Apprenticeship Brokerage Service",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46393#page=30"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "utilising £10m funding from DWP to procure a GMwide Apprenticeship Brokerage Service to contract award",
+        "page": 30,
+        "finding_id": "965b1d9ba59e"
+      }
+    },
+    {
+      "id": "gm-bury-externally-funded-highway-programme",
+      "name": "Bury Externally Funded Highway Programme",
+      "region": "gm",
+      "status": "Cabinet is recommended to approve issuing tender documents and completing procurement for the seven schemes so the Full Business Cases can progress.",
+      "status_date": "2026-11-04",
+      "sources": [
+        {
+          "title": "Bury, 4 November 2026: Approval to tender and delegate approval to award the contract for various externally funded highway improvement projects",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=52580#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Collectively, these schemes represent approximately £15 million of external investment funded entirely through central government transport funding allocations.",
+        "page": 1,
+        "finding_id": "dc84533dbaaa"
+      }
+    },
+    {
+      "id": "gm-mill-gate-regeneration-bury",
+      "name": "Mill Gate regeneration, Bury",
+      "region": "gm",
+      "status": "The report states that £24.2m of Good Growth funding has been secured for active travel and public realm improvements at Mill Gate, including demolition of Princess Parade and a new public square. This is part of joint venture proposals with Bruntwood to reconfigure the shopping centre.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Bury, 2 December 2026: Bury Town Centre Delivery Strategy (Phase 1)",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "£24.2m of Good Growth funding has been secured for active travel and public realm improvements, including the demolition of Princess Parade",
+        "page": 6,
+        "finding_id": "844358d74796"
+      }
+    },
+    {
+      "id": "gm-northern-powerhouse-rail",
+      "name": "Northern Powerhouse Rail",
+      "region": "gm",
+      "status": "Approval requested for a drawdown of £3.215m Integrated Settlement funding for HS2 / NPR development activity to March 2027.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Northern Powerhouse Rail",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A funding drawdown of £3.215m is now being sought to fund activities to March 2027 for HS2 / NPR development activity",
+        "page": 11,
+        "finding_id": "5e5ce66a16c4"
+      }
+    },
+    {
+      "id": "gm-ashton-and-stalybridge-mdc",
+      "name": "Ashton and Stalybridge MDC",
+      "region": "gm",
+      "status": "Flagship funding for the Ashton and Stalybridge MDC is included in the grants recommended for acceptance.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Tameside, 25 November 2026: Greater Manchester Combined Authority / Homes England Revenue Funding 2026/27",
+          "url": "https://tameside.moderngov.co.uk/mgConvert2PDF.aspx?ID=215731#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "For Tameside the identified Flagship project is the Ashton and Stalybridge MDC. This funding can be used to support activity undertaken between August 2026 and…",
+        "page": 6,
+        "finding_id": "482732e16e46"
+      }
+    },
+    {
+      "id": "gm-breightmet-north-pride-in-place",
+      "name": "Breightmet North Pride in Place",
+      "region": "gm",
+      "status": "Cabinet recommended to note the 10 Year Vision, the 4 Year Investment Plan and the indicative financial profile, with submission to MHCLG before 11th December 2026 (Option 1, the preferred option).",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "Bolton, 7 December 2026: Breightmet North Pride in Place 4-Year Plan/10-Year Vision",
+          "url": "https://Bolton.moderngov.co.uk/mgConvert2PDF.aspx?ID=22806#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Breightmet North has been selected as a Phase 2 area and is eligible for up to £20million of funding and support over the ten years.",
+        "page": 4,
+        "finding_id": "1c6b349d1072"
+      }
+    },
+    {
+      "id": "gm-davenport-green-infrastructure-contributions",
+      "name": "Davenport Green infrastructure contributions",
+      "region": "gm",
+      "status": "Strategic infrastructure costs for Davenport Green are anticipated at approximately £115m (excluding education and health). Developers would pay a proportionate contribution of approximately £2m per Net Developable Area, which could secure approximately £118m across about 59 hectares and would yield £3m more than the anticipated costs.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "Trafford, 14 December 2026: Davenport Green Masterplan: Approval for Public Consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=56209#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The total strategic infrastructure costs to deliver Davenport Green is anticipated to come to approximately £115m (excluding education and health).",
+        "page": 9,
+        "finding_id": "e57698efbc66"
+      }
+    },
+    {
+      "id": "gm-highways-asset-management-plan-hamp-capital-prog",
+      "name": "Highways Asset Management Plan (HAMP) capital programme",
+      "region": "gm",
+      "status": "The framework includes a capital programme valued at approximately £45 million, in addition to revenue-funded works and maintenance. This follows the Capital Investment Strategy for 26/27, which added £45m of investment over the Medium-Term Financial Plan to deliver the Highways Asset Management Plan.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Tameside, 25 November 2026: Highways Asset Management Plan (HAMP) Framework – Contract Award",
+          "url": "https://tameside.moderngov.co.uk/mgConvert2PDF.aspx?ID=215905#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "includes the delivery of a capital programme valued at approximately £45 million, in addition to revenue-funded works and maintenance activities",
+        "page": 5,
+        "finding_id": "d9e948fb08b5"
+      }
+    },
+    {
+      "id": "gm-property-growth-fund",
+      "name": "Property Growth Fund",
+      "region": "gm",
+      "status": "The 2027/28 programme includes £38.878m of Invest to Save borrowing, mainly the Property Growth Fund (£28.152m) and Station Gardens (£7.900m). The paper says delivery of the associated income and savings will be closely monitored, since the borrowing costs fall on the budget if the income does not materialise.",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Rochdale, 30 November 2026: Capital Programme for Consultation 2027/28-2031/32",
+          "url": "https://democracy.rochdale.gov.uk/mgConvert2PDF.aspx?ID=125998#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "In 2027/28, Invest to Save borrowing totals £38.878m, principally the Property Growth Fund (£28.152m) and Station Gardens (£7.900m)",
+        "page": 11,
+        "finding_id": "fa25ad20defa"
+      }
+    },
+    {
+      "id": "gm-greater-manchester-integrated-settlement-traffor",
+      "name": "Greater Manchester Integrated Settlement: Trafford Live Well Employment Support 2027-2029",
+      "region": "gm",
+      "status": "Recommended that the Executive approve the model, endorse the Pathways & Progression Function, approve the investment priorities within the £3.74m allocation, authorise mobilisation planning for 1 April 2027, support a single employment support brand, and delegate finalisation to the Corporate Director of Place.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "Trafford, 16 November 2026: Greater Manchester Integrated Settlement: Trafford's Live Well Approach to Employment Support 2027-2029",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=55971#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This report will outline to the Executive the proposed Employment, Work & Skills delivery model through the allocation of £3.74m for 2027-2029",
+        "page": 1,
+        "finding_id": "53946aabc031"
+      }
+    },
+    {
+      "id": "gm-bury-town-centre-programme-phase-1",
+      "name": "Bury Town Centre Programme (Phase 1)",
+      "region": "gm",
+      "status": "Recommended that Cabinet endorse the Bury Town Centre Programme, approve the Phase 1 Delivery Framework, and keep the Framework live and adaptable.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Bury, 2 December 2026: Bury Town Centre Delivery Strategy (Phase 1)",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "approve the Bury Town Centre Phase 1 Delivery Framework as the principal framework for coordinating regeneration, infrastructure, and investment activity",
+        "page": 2,
+        "finding_id": "d54c3f7e411b"
+      }
+    },
+    {
+      "id": "gm-davenport-green",
+      "name": "Davenport Green",
+      "region": "gm",
+      "status": "Recommended that the Executive approves the masterplan for five-week public consultation, delegates arrangements and the consultation response to the Corporate Director of Place, and notes that adoption will follow in 2027.",
+      "status_date": "2026-12-14",
+      "sources": [
+        {
+          "title": "Trafford, 14 December 2026: Davenport Green Masterplan: Approval for Public Consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=56209#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approves the Davenport Green Masterplan and relevant supporting documents for a five-week period of public consultation",
+        "page": 1,
+        "finding_id": "6b5565b9149b"
+      }
+    },
+    {
+      "id": "gm-north-trafford-heat-zone",
+      "name": "North Trafford Heat Zone",
+      "region": "gm",
+      "status": "Recommended approval of the public consultation on the North Trafford Heat Zone boundary, with designation to come back to Executive.",
+      "status_date": "2026-11-16",
+      "sources": [
+        {
+          "title": "Trafford, 16 November 2026: Heat Network Zoning – (i) Zone Coordination Body and (ii) zone boundary consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=55978#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approves plans to run a public consultation, from late November to January, on the proposed boundary of the North Trafford Heat Zone.",
+        "page": 2,
+        "finding_id": "7056ae91c84b"
+      }
+    },
+    {
+      "id": "gm-net-zero-terrace-streets-pilot",
+      "name": "Net Zero Terrace Streets pilot",
+      "region": "gm",
+      "status": "£3 million is proposed for a Net Zero Terrace Streets pilot, funding heating systems and network connections for up to 200 private homes in narrow terraced streets. It would test a shared ground loop with shoebox heat pumps and a Smart Local Energy System, aligned with an Ofgem Strategic Innovation Fund Beta project awarded over £7 million.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Additional Warm Homes Funding",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46761#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "align with the Ofgem Strategic Innovation Fund Beta project led by SP Electricity North West, which has been awarded over £7 million",
+        "page": 9,
+        "finding_id": "2df256488801"
+      }
+    },
+    {
+      "id": "gm-warm-homes-local-grant-gm-wide-scheme",
+      "name": "Warm Homes: Local Grant GM-wide scheme",
+      "region": "gm",
+      "status": "£5 million is proposed for a GM-wide Warm Homes: Local Grant scheme to retrofit around 333 private homes, filling the gap left by the end of ECO4 and other routes. It is also intended to support the retrofit supply chain during the transition period.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Additional Warm Homes Funding",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46761#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The proposal is expected to retrofit around 333 private homes and support the retrofit supply chain during the transition period.",
+        "page": 9,
+        "finding_id": "8b386fad9d7d"
+      }
+    },
+    {
+      "id": "gm-bury-indoor-market-funding",
+      "name": "Bury Indoor Market funding",
+      "region": "gm",
+      "status": "The report cites £10m announced in the Government's 2026 Budget to secure the long-term future of the Indoor Market at Bury Market. This is intended to strengthen the Market Quarter as a key destination.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Bury, 2 December 2026: Bury Town Centre Delivery Strategy (Phase 1)",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Together with the £10m announced in the Government’s 2026 Budget to secure the long-term future of the Indoor Market",
+        "page": 6,
+        "finding_id": "2f4ff1154cd9"
+      }
+    },
+    {
+      "id": "gm-warm-homes-social-housing-fund-wave-3-additional",
+      "name": "Warm Homes: Social Housing Fund (Wave 3) additional phases",
+      "region": "gm",
+      "status": "£3 million would fund a further phase of the Warm Homes: Social Housing Fund (Wave 3) for Air Source Heat Pumps, raising the grant cap from £7,500 to £12,500 for around 240 social homes. A further £5.7 million would fund a solar and battery phase with no provider co-funding required.",
+      "status_date": "2026-12-11",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Additional Warm Homes Funding",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46761#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "This would increase the grant cap for Air Source Heat Pumps from £7,500 to £12,500, remove the co-funding requirement",
+        "page": 8,
+        "finding_id": "6c6ffb206a55"
+      }
+    },
+    {
+      "id": "gm-farnworth-pride-in-place-phase-1-programme",
+      "name": "Farnworth Pride in Place Phase 1 programme",
+      "region": "gm",
+      "status": "The site is part of the Farnworth Pride in Place Phase 1 programme, under which Farnworth will receive £19.536m over 10 years. A capital allocation up to 2030 is proposed for the site, but no specific award is approved by this report.",
+      "status_date": "2026-11-09",
+      "sources": [
+        {
+          "title": "Bolton, 9 November 2026: Harper Green Playing Fields Site Regeneration - Route to Market and Next Steps",
+          "url": "https://Bolton.moderngov.co.uk/mgConvert2PDF.aspx?ID=22496#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Farnworth (one of 75 highly deprived areas) will receive £19.536m over 10 years to deliver long term community improvements.",
+        "page": 3,
+        "finding_id": "fddf1da3be71"
+      }
+    },
+    {
+      "id": "gm-warwick-mill-middleton",
+      "name": "Warwick Mill, Middleton",
+      "region": "gm",
+      "status": "Cabinet previously approved the purchase of Warwick Mill; no further acquisition authority is sought in this report.",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Rochdale, 30 November 2026: Capital Programme for Consultation 2027/28-2031/32",
+          "url": "https://democracy.rochdale.gov.uk/mgConvert2PDF.aspx?ID=125998#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The purpose of this investment is to enable the Council to take strategic control of a key development opportunity and support the future regeneration of…",
+        "page": 5,
+        "finding_id": "80171b0057a7"
+      }
+    }
+  ]
+}

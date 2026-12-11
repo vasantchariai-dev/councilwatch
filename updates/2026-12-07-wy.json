@@ -1,0 +1,874 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "wy",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "wy-bus-franchising",
+      "changes": {
+        "status": "Recommended that the Mayor approves the multi-operator bus fare subsidy scheme (1 April 2027 to 31 October 2028) and delegates authority to the Chief Executive, in consultation with the Section 73 Officer and Monitoring Officer, to finalise it.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Weaver Network Fares, Tickets & Retail Strategy",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46508#page=2"
+      },
+      "evidence": {
+        "quote": "establishment of a multi-operator bus fare subsidy scheme with the West Yorkshire Ticketing Company from 1 April 2027 to 31 October 2028, with a maximum…",
+        "page": 2,
+        "finding_id": "dad4374eab3f",
+        "summary": "The Mayor is asked to approve a multi-operator bus fare subsidy scheme with the West Yorkshire Ticketing Company from 1 April 2027 to 31 October 2028. The maximum net cost is £28 million, with delegated authority to the Chief Executive to finalise the arrangements."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-bradford-city-village",
+      "changes": {
+        "status": "Bradford City Village Phase 1 spend has been reprofiled into 2027/28 after extended negotiations with the registered provider. Submission of the Full Business Case is now expected during winter 2026/27.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=6"
+      },
+      "evidence": {
+        "quote": "submission of the Full Business Case is now anticipated during winter 2026/27, with associated expenditure expected to fall into 2027/28",
+        "page": 6,
+        "finding_id": "3e8a080f9e6e",
+        "summary": "Bradford City Village Phase 1 spend has been reprofiled into 2027/28 after extended negotiations with the registered provider. Submission of the Full Business Case is now expected during winter 2026/27."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-mass-transit",
+      "changes": {
+        "status": "Recommended approval of £11.64 million from the remaining IRP allocation to commence delivery of the revised scope, and approval to start PBC2 and Preparing for Mass Transit.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: West Yorkshire Mass Transit - Programme Business Case 1",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46507#page=20"
+      },
+      "evidence": {
+        "quote": "approval is sought to utilise the remaining IRP funding to commence delivery of the revised scope set out in Table C",
+        "page": 20,
+        "finding_id": "9d7d4e1cdaf7",
+        "summary": "The Board is asked to approve using the remaining £11.64 million of the Integrated Rail Plan allocation to start the revised PBC2 scope, with some work beginning before the government's PBC1 decision. Officers acknowledge this is work at risk, and the full PBC2 scope is expected to cost between £38 million and £64.5 million from January 2027 to June 2028."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-leeds-south-bank",
+      "changes": {
+        "status": "Approved the £5,000,000 increase, a Grant Funding Agreement with The British Library, and a requirement that any future increases be referred back to the Board with regular milestone reporting.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Temple Works (British Library North) Change Request",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=9"
+      },
+      "evidence": {
+        "quote": "taking the total Combined Authority funding from £34,071,417 to £39,071,417",
+        "page": 9,
+        "finding_id": "9ff6bf384d6e",
+        "summary": "The Board approved an extra £5,000,000 for the British Library North proposal at Temple Works, taking total Combined Authority funding from £34,071,417 to £39,071,417. Members raised cost escalation concerns and added a requirement that any future funding increases come back to the Board."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-investment-pipeline",
+      "changes": {
+        "status": "Approved the programme to progress through Decision Point 2, development funding of up to £6,000,000, and an extra £4,000,000 (extended to March 2029) for the Employment Land Accelerator Fund. A recommendation delegating certain investment decisions to the Chief Executive (1.4) was withdrawn and referred back for further work.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Regeneration Commercial Investment Support",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=7"
+      },
+      "evidence": {
+        "quote": "potential funding of up to £121,000,000 from the Integrated Settlement, subject to endorsement of a pipeline of projects",
+        "page": 7,
+        "finding_id": "ce10e75bbd77",
+        "summary": "The Board approved the Regeneration Commercial Investment Fund programme to progress through Decision Point 2, with potential funding of up to £121,000,000 from the Integrated Settlement to support employment site delivery across West Yorkshire. It also approved £6,000,000 of development funding and raised the Employment Land Accelerator Fund from £2,000,000 to £6,000,000, extending delivery to March 2029."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-wakefield-city-centre",
+      "changes": {
+        "status": "Within the bus and customer offer theme, the plan says it will make post-2027 investment in bus franchising assets such as depots and fleet. Strategic schemes include a new Bradford Bus Station and Wakefield Bus Station Improvement, including access improvements in the city centre.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "WYCA, 20 November 2026: Local Transport Plan",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46185#page=7"
+      },
+      "evidence": {
+        "quote": "we will make post-2027 investment in bus franchising assets (including depots and fleet)",
+        "page": 7,
+        "finding_id": "bf2559fd8756",
+        "summary": "Within the bus and customer offer theme, the plan says it will make post-2027 investment in bus franchising assets such as depots and fleet. Strategic schemes include a new Bradford Bus Station and Wakefield Bus Station Improvement, including access improvements in the city centre."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-lba-parkway",
+      "changes": {
+        "status": "Recognised the airport as a key economic asset and endorsed continued development of LBA Parkway, including a Full Business Case, ground investigation, timetable definition and a funding strategy.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Leeds Bradford Airport Update",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=12"
+      },
+      "evidence": {
+        "quote": "a minimum of two years would be required to complete the development work and prepare a Full Business Case",
+        "page": 12,
+        "finding_id": "75140fec34aa",
+        "summary": "The Board endorsed continued development of the LBA Parkway rail station, including a Full Business Case, ground investigation, a workable timetable and a funding strategy. Officers said it was too early to confirm an opening date and that at least two years would be needed to complete development work and prepare the Full Business Case."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-investment-zone",
+      "changes": {
+        "status": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=5"
+      },
+      "evidence": {
+        "quote": "with the £2.0m allocation now expected to be claimed in 2027/28",
+        "page": 5,
+        "finding_id": "626c68b7c697",
+        "summary": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-bradford-dhez",
+      "changes": {
+        "status": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=5"
+      },
+      "evidence": {
+        "quote": "with the £2.0m allocation now expected to be claimed in 2027/28",
+        "page": 5,
+        "finding_id": "626c68b7c697",
+        "summary": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "wy-regeneration-commercial-investment-fund",
+      "name": "Regeneration Commercial Investment Fund",
+      "region": "wy",
+      "status": "Approved the programme to progress through Decision Point 2, development funding of up to £6,000,000, and an extra £4,000,000 (extended to March 2029) for the Employment Land Accelerator Fund. A recommendation delegating certain investment decisions to the Chief Executive (1.4) was withdrawn and referred back for further work.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Regeneration Commercial Investment Support",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "potential funding of up to £121,000,000 from the Integrated Settlement, subject to endorsement of a pipeline of projects",
+        "page": 7,
+        "finding_id": "ce10e75bbd77"
+      }
+    },
+    {
+      "id": "wy-bradford-rail-programme-northern-powerhouse-rail",
+      "name": "Bradford Rail Programme (Northern Powerhouse Rail)",
+      "region": "wy",
+      "status": "The Strategic Outline Business Case for the new Bradford city centre station has been approved by Government, and the scheme now moves to Outline Business Case, which the DfT expects to take around two years. Northern Powerhouse Rail was confirmed in January 2026, with delivery from the 2030s subject to the Treasury business case process.",
+      "status_date": "2026-11-03",
+      "sources": [
+        {
+          "title": "Bradford, 3 November 2026: Bradford Rail and Southern Gateway",
+          "url": "https://bradford.moderngov.co.uk/mgConvert2PDF.aspx?ID=58422#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The SOBC has now been approved by Government, and the scheme moves to Outline Business Case (OBC), a process the DfT expects to take around…",
+        "page": 2,
+        "finding_id": "75a273f21bef"
+      }
+    },
+    {
+      "id": "wy-leeds-station-capacity-and-access",
+      "name": "Leeds Station capacity and access",
+      "region": "wy",
+      "status": "The paper says Leeds Station will start with £300 million of investment to improve capacity, access and its link to the city centre. It also links this to thousands of homes at South Bank New Town and regeneration across Leeds.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: West Yorkshire Rail Vision",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46429#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Starting with £300 million of investment, Leeds Station will become a more accessible and better-connected gateway to West Yorkshire and beyond",
+        "page": 10,
+        "finding_id": "40be264e3ed8"
+      }
+    },
+    {
+      "id": "wy-warm-homes-social-housing-fund-wave-3-uplift",
+      "name": "Warm Homes: Social Housing Fund Wave 3 Uplift",
+      "region": "wy",
+      "status": "Recommended that the Board approves the change request, adding £14,455,000 for the Uplift and £4,900,000 for solar PV and battery storage, and extends the timescale from September 2028 to September 2029, subject to conditions.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Warm Homes: Social Housing Fund - Wave 3 Uplift and Solar PV and Battery Storage Fund",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46524#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Include the ‘Wave 3 Uplift scheme’ and an additional £14,455,000, and the ‘Supplementary Solar PV and Battery Storage scheme’ and an additional £4,900,000",
+        "page": 4,
+        "finding_id": "6764c0dac90c"
+      }
+    },
+    {
+      "id": "wy-wyca-housing-investment-fund",
+      "name": "WYCA Housing Investment Fund",
+      "region": "wy",
+      "status": "West Yorkshire Combined Authority has developed a £334.62 million Housing Investment Fund within its four-year Integrated Settlement running from April 2026 to March 2030. Together Housing's High Rise strategy is included as a priority project in the indicative pipeline for this fund.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "Calderdale, 7 December 2026: Calderdale Strategic Housing Partnership",
+          "url": "https://Calderdale.moderngov.co.uk/mgConvert2PDF.aspx?ID=22536#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "WYCA have developed a £334.62 million Housing Investment Fund which includes both Capital and Revenue funding.",
+        "page": 3,
+        "finding_id": "51f2cd72df41"
+      }
+    },
+    {
+      "id": "wy-made-smarter-professional-and-business-services",
+      "name": "Made Smarter Professional and Business Services - Yorkshire and Humber (Pilot)",
+      "region": "wy",
+      "status": "Approved the Made Smarter Professional and Business Services scheme progressing through Decision Point 2 to 4 (Business Justification Case) and starting Activity 5 (Delivery), subject to conditions, with Combined Authority funding of £9,177,699 and a total scheme cost of £9,207,699. The vote was 6 for and 2 against.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Economic Development",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "grants would form a relatively small element of the programme, with the majority of funding supporting diagnostics, advisory services and business development support",
+        "page": 7,
+        "finding_id": "771b76d383c3"
+      }
+    },
+    {
+      "id": "wy-castleford-growth-corridor-scheme",
+      "name": "Castleford Growth Corridor Scheme",
+      "region": "wy",
+      "status": "Castleford Growth Corridor works cannot start on site until February 2027 because Yorkshire Water is working on the corridor between August 2026 and January 2027. Capital spend overall is £157.4m against a £576.4m budget, with a forecast of £563.0m.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Yorkshire Water carrying out works on the corridor between August 2026 and January 2027",
+        "page": 2,
+        "finding_id": "68e58d8d8552"
+      }
+    },
+    {
+      "id": "wy-leeds-college-of-building-capital-funding",
+      "name": "Leeds College of Building capital funding",
+      "region": "wy",
+      "status": "Approval in principle of up to £15m for Leeds College of Building, subject to business case approval, with delegated authority to the interim Chief Executive to approve the Final Business Case and release funding.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46510#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "up to £15m of capital funding would be made available to support investment in the facilities of Leeds College of Building",
+        "page": 8,
+        "finding_id": "42ae8fc161a5"
+      }
+    },
+    {
+      "id": "wy-a639-park-road",
+      "name": "A639 Park Road",
+      "region": "wy",
+      "status": "Recommended: approve progression through decision point 4 (full business case) to delivery, with funding of £9,758,000 and a total scheme value of £11,901,000, subject to conditions.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: A639 Park Road",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The A639 Park Road scheme will enhance highway capacity for all vehicles by widening a 550-metre stretch of the road",
+        "page": 3,
+        "finding_id": "c58580efbea0"
+      }
+    },
+    {
+      "id": "wy-weaver-network-new-rail-stations",
+      "name": "Weaver Network new rail stations",
+      "region": "wy",
+      "status": "The Combined Authority is progressing four new Weaver Network rail stations, representing around £200m of investment alongside wider accessibility enhancements across West Yorkshire. The stations are intended to enhance connectivity and unlock growth, complementing the TransPennine Route Upgrade.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: Rail Performance Quarterly Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46437#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps wy-bus-franchising, wy-mass-transit: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "The Combined Authority is progressing four new rail stations as part of the emerging Weaver Network, representing around £200m of investment",
+        "page": 4,
+        "finding_id": "c237ed2c6f5c"
+      }
+    },
+    {
+      "id": "wy-warm-homes-social-housing-fund-wave-3-uplift-2",
+      "name": "Warm Homes: Social Housing Fund - Wave 3 Uplift",
+      "region": "wy",
+      "status": "Approvals for the listed environment projects are sought from the Investment Board.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Project Approvals Introduction and Portfolio Summary",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46326#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Warm Homes: Social Housing Fund - Wave 3 Uplift - £14,445,000 (Capital) and",
+        "page": 6,
+        "finding_id": "947c0c4bbe70"
+      }
+    },
+    {
+      "id": "wy-fleet-replacement-plan",
+      "name": "Fleet Replacement Plan",
+      "region": "wy",
+      "status": "Recommendation to approve Option A: the revised CIP allocations for 2026/27 and 2027/28 and the release of £16.2m for the next phase of Fleet Replacement.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Bradford, 1 December 2026: Fleet Replacement Strategy Capital Investment Plan Update",
+          "url": "https://bradford.moderngov.co.uk/mgConvert2PDF.aspx?ID=58895#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "seeks approval to implement the next phase of the Fleet Replacement Plan totalling £16.2m",
+        "page": 1,
+        "finding_id": "78522cc21dbb"
+      }
+    },
+    {
+      "id": "wy-the-great-north-creative-tgnc-secretariat",
+      "name": "The Great North Creative (TGNC) secretariat",
+      "region": "wy",
+      "status": "Recommended: delegate to the Chief Executive approval of the TGNC business case, in line with the Assurance Framework (key decision, eligible for call-in).",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Great North Creative",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46331#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "DCMS has secured £2,213,708 in agreement with HMT to invest as a grant in line with Section 31 of the 2003 Local Government Act",
+        "page": 2,
+        "finding_id": "01a3b41f3290"
+      }
+    },
+    {
+      "id": "wy-a6177-toller-lane-junction-improvement-scheme",
+      "name": "A6177 Toller Lane Junction Improvement Scheme",
+      "region": "wy",
+      "status": "Approved the scheme progressing through Decision Point 4 (Full Business Case) and starting Activity 5 (Delivery), subject to conditions, taking total approved funding to £8,562,139, with £255,000 of development funding released immediately.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Transport and Local Infrastructure",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approved Combined Authority funding of £6,642,139, taking the total approved funding to £8,562,139",
+        "page": 5,
+        "finding_id": "c6352ad69516"
+      }
+    },
+    {
+      "id": "wy-westgate-connector-headrow-to-marlborough-street",
+      "name": "Westgate Connector (Headrow to Marlborough Street)",
+      "region": "wy",
+      "status": "Approved the scheme progressing through Decision Point 2 to 4 (Business Justification Case) and starting Activity 5 (Delivery). The vote was 5 for, 1 against and 2 abstentions.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Transport and Local Infrastructure",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "concerns were raised regarding the scheme’s value for money, the robustness of the transport modelling, and the potential impact of road space reallocation",
+        "page": 3,
+        "finding_id": "1f78831ab14a"
+      }
+    },
+    {
+      "id": "wy-a62-to-cooper-bridge",
+      "name": "A62 to Cooper Bridge",
+      "region": "wy",
+      "status": "Since 3 September 2026, delegated approvals have moved several Leeds and Kirklees transport schemes forward, including A62 to Cooper Bridge with total development costs rising to £6,096,509, New Town Eastside, and Kirkstall Road and Burley Road. Mobility Hubs Phase 1 also had a further £250,000 of development costs approved.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Delegated Decisions",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approval to the change request to release a further £843,664 development costs, to increase the total development costs approval from £5,252,845 to £6,096,509",
+        "page": 13,
+        "finding_id": "71137b38b401"
+      }
+    },
+    {
+      "id": "wy-pride-in-place-programme-castleford",
+      "name": "Pride in Place Programme, Castleford",
+      "region": "wy",
+      "status": "Recommended that Cabinet delegate authority to approve Pride in Place projects, funding allocations and delivery arrangements.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Castleford was identified as a recipient town under the Government’s Long-Term Plan for Towns programme, with an indicative allocation of approximately £20 million over a…",
+        "page": 11,
+        "finding_id": "9f3e3111d00f"
+      }
+    },
+    {
+      "id": "wy-together-housing-social-and-affordable-homes-pro",
+      "name": "Together Housing Social and Affordable Homes Programme allocation",
+      "region": "wy",
+      "status": "Together Housing has been allocated £326.6m through the Homes England Social and Affordable Homes programme (2026-2036) to deliver 3,200 new homes across the north. Together Housing is also considering a potential merger with Vico Homes (formerly Wakefield District Homes) to increase investment capacity.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "Calderdale, 7 December 2026: Calderdale Strategic Housing Partnership",
+          "url": "https://Calderdale.moderngov.co.uk/mgConvert2PDF.aspx?ID=22536#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "They are one of only 33 strategic partners for Homes England under the Social and Affordable Homes programme (2026-2036).",
+        "page": 3,
+        "finding_id": "5dffdc541674"
+      }
+    },
+    {
+      "id": "wy-knottingley-regeneration-programme-kellingley-so",
+      "name": "Knottingley Regeneration Programme (Kellingley Social Club site)",
+      "region": "wy",
+      "status": "Recommended that Cabinet approve £1.080 million of CIL funding, progression to construction, and delegated authority for an Agreement for Lease with Kellingley Miners Welfare FC.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "an additional funding requirement of approximately £1.080 million remains to enable Phase 1 to be delivered in line with the scheme previously approved by Cabinet",
+        "page": 7,
+        "finding_id": "1712434767f7"
+      }
+    },
+    {
+      "id": "wy-region-of-learning-and-creativity",
+      "name": "Region of Learning and Creativity",
+      "region": "wy",
+      "status": "Approved Strand 2 progressing through Decision Point 2 to 4 (Business Justification Case) and starting delivery, subject to conditions, with total approved funding of £3,563,345. Also approved £50,000 for the Targeted Work Experience Programme and £150,000 for Strand 1 development. The vote was 5 for, 1 against and 2 abstentions.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Skills and Employment Support",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the future of Employment West Yorkshire remained a key consideration",
+        "page": 5,
+        "finding_id": "00748fb50523"
+      }
+    },
+    {
+      "id": "wy-unit-k-kenmore-road-wakefield-41-industrial-park",
+      "name": "Unit K, Kenmore Road, Wakefield 41 Industrial Park",
+      "region": "wy",
+      "status": "Cabinet is asked to note the purchase; no other option is available.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Wakefield, 17 November 2026: Purchase of Unit K, Kenmore Road, Wakefield 41 Industrial Park, Wakefield",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143534#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The cost of the acquisition is £6.8m including Stamp Duty & Land Tax (SDLT), and VAT, which can be reclaimed by the Council.",
+        "page": 4,
+        "finding_id": "9382af4bef4f"
+      }
+    },
+    {
+      "id": "wy-city-densification-fund",
+      "name": "City Densification Fund",
+      "region": "wy",
+      "status": "The £145 million City Densification Fund has been agreed with Government. It will support additional housing and commercial development, and its revised outcomes and targets are in the draft Outcome Delivery Plan.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Integrated Settlement Progress Update & Outcome Delivery Plan",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46528#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The £145 million City Densification Fund has now been agreed with Government.",
+        "page": 2,
+        "finding_id": "684d636ff34b"
+      }
+    },
+    {
+      "id": "wy-kirkgate-gateway-affordable-housing-scheme",
+      "name": "Kirkgate Gateway affordable housing scheme",
+      "region": "wy",
+      "status": "Recommended that Cabinet rescind most of the Cathedral Quarter approval and continue only the Kirkgate Gateway development as Project 1a.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Wakefield, 17 November 2026: Strategic Regeneration Partnership for Wakefield City Centre - Approval to Develop Northern Gateway Project Proposal",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143532#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "A full planning application will be submitted for the Kirkgate Gateway site in early 2027. Subject to approval, delivery is expected to commence at the…",
+        "page": 10,
+        "finding_id": "a3dba59837e6"
+      }
+    },
+    {
+      "id": "wy-local-innovation-partnerships-fund",
+      "name": "Local Innovation Partnerships Fund",
+      "region": "wy",
+      "status": "The Mayor reported that West Yorkshire had secured £30 million from the Local Innovation Partnerships Fund, working with UK Research and Innovation, to support business growth in Advanced Materials and Fintech. Future rounds of the fund will be fully devolved to West Yorkshire, and the Great North trade mission to India brought new health technology and textiles partnerships.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Mayor's Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "West Yorkshire had secured £30 million from the Local Innovation Partnerships Fund through collaboration with UK Research and Innovation",
+        "page": 2,
+        "finding_id": "9baf6d5c8984"
+      }
+    },
+    {
+      "id": "wy-calderdale-and-together-housing-investment-partn",
+      "name": "Calderdale and Together Housing Investment Partnership (CTHIP)",
+      "region": "wy",
+      "status": "The existing Calderdale and Together Housing Investment Partnership (CTHIP) has a programme ambition of up to 650 homes and approximately £76 million of investment, including regeneration activity at Beech Hill. The new partnership is intended to build on this track record.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "Calderdale, 7 December 2026: Calderdale Strategic Housing Partnership",
+          "url": "https://Calderdale.moderngov.co.uk/mgConvert2PDF.aspx?ID=22536#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "a programme ambition of up to 650 homes, approximately £76 million of investment and delivery of affordable homes across multiple sites",
+        "page": 3,
+        "finding_id": "faece31ef2b4"
+      }
+    },
+    {
+      "id": "wy-leeds-sustainable-travel-gateway",
+      "name": "Leeds Sustainable Travel Gateway",
+      "region": "wy",
+      "status": "The Leeds Sustainable Travel Gateway opened on 9 November, representing a £46m investment at Leeds station. It includes improved public realm, new lifts, segregated cycle infrastructure and a 700-space cycle hub.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: Rail Performance Quarterly Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46437#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Leeds Sustainable Travel Gateway opened on 9 November representing a £46m investment at Leeds station to",
+        "page": 4,
+        "finding_id": "0dc220867dfa"
+      }
+    },
+    {
+      "id": "wy-regeneration-and-commercial-investment-fund",
+      "name": "Regeneration and Commercial Investment Fund",
+      "region": "wy",
+      "status": "Regeneration Through Priority Places is the only priority rated Attention Required/Not Achievable, with no floorspace, housing capacity or homes outputs achieved yet. Approved projects are delayed because agreement could not be reached with developer partners on terms that protect public investment, and a programme business case for a new Regeneration and Commercial Investment Fund went to the Board in October 2026.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Quarter 2 2026/27 - Performance Update, HR Management Information & Pay Gap Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46518#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "inability to reach agreement with developer partners on terms that provide sufficient protection for public investment",
+        "page": 9,
+        "finding_id": "6107962e2b12"
+      }
+    },
+    {
+      "id": "wy-accessbus-fleet-replacement-programme",
+      "name": "AccessBus fleet replacement programme",
+      "region": "wy",
+      "status": "The Combined Authority has delivered a £6.5 million fleet replacement programme funded through the City Region Sustainable Transport Settlement, with 33 ultra-low emission accessible vehicles in service by the end of September 2026. Authority-owned vehicles remove the need for upfront capital from operators and let the Authority specify vehicle standards across the service.",
+      "status_date": "2026-12-03",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: AccessBus Service Contract Procurement",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46434#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Combined Authority this year has undertaken a £6.5 million fleet replacement programme funded through the City Region Sustainable Transport Settlement (CRSTS)",
+        "page": 2,
+        "finding_id": "589ccda5883a"
+      }
+    },
+    {
+      "id": "wy-knottingley-regeneration-programme",
+      "name": "Knottingley Regeneration Programme",
+      "region": "wy",
+      "status": "The report was noted; a proposed solution to the funding gap is due at Cabinet in November, with work on site to start the following year.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "Wakefield, 19 November 2026: Knottingley Regeneration Programme Update.",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143635#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "noting the approved budget of £6.345 million and the mounting pressures arising from increased construction and material costs",
+        "page": 4,
+        "finding_id": "ab58e1b862e4"
+      }
+    },
+    {
+      "id": "wy-rough-sleeping-programme",
+      "name": "Rough Sleeping Programme",
+      "region": "wy",
+      "status": "Affordable housing delivery is reported on track for the Mayor's pledge of 5,000 affordable homes, but some housing pipeline projects are not advanced enough to meet Integrated Settlement targets in time. Extra capacity is needed to develop a programme business case for about £10.4m of Integrated Settlement funding, alongside £10.6m of Rough Sleeping Programme funding.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Housing Strategy",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46518#page=27"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Additional capacity is required to develop a programme business case and support deployment of approximately £10.4m of Integrated Settlement funding",
+        "page": 27,
+        "finding_id": "32406435f3c5"
+      }
+    },
+    {
+      "id": "wy-housing-enabler-fund",
+      "name": "Housing Enabler Fund",
+      "region": "wy",
+      "status": "The Housing Investment Fund is a single capital vehicle combining the National Housing Delivery Fund and City Densification Fund, with delegated governance to speed decisions. A £5.5 million Housing Enabler Fund will support early de-risking of housing and regeneration sites put forward by the five councils.",
+      "status_date": "2026-12-10",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Integrated Settlement Outcome Delivery Plan",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46523#page=12"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Early site de-risking activity through our Housing Enabler Fund, a £5.5 million revenue programme under the Housing Investment Fund.",
+        "page": 12,
+        "finding_id": "a58da49d6a34"
+      }
+    },
+    {
+      "id": "wy-integrated-transport-digital-twin-itdt-fund",
+      "name": "Integrated Transport Digital Twin (ITDT) Fund",
+      "region": "wy",
+      "status": "The Chief Executive is due in December 2026 to accept up to £5m from the Department for Transport's Integrated Transport Digital Twin Fund. It would fund a trial digital twin of West Yorkshire's transport network, starting with bus and highway operations.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "WYCA, 20 November 2026: Integrated Transport Digital Twin Fund",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46189#page=16"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "develop and trial a digital twin of the transport network in West Yorkshire. This would create a real-time virtual representation of transport operations",
+        "page": 16,
+        "finding_id": "22ee8c2f6297"
+      }
+    },
+    {
+      "id": "wy-leeds-mayoral-development-zone",
+      "name": "Leeds Mayoral Development Zone",
+      "region": "wy",
+      "status": "The SDS could identify broad growth locations including the Leeds Mayoral Development Zone (and potential New Town), Bradford Southern Gateway, Castleford Growth Zone, Garden Communities and Dewsbury Riverside. These are given as examples of locations that could be included, not as confirmed inclusions.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "WYCA, 20 November 2026: Spatial Development Strategy",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46180#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Leeds Mayoral Development Zone (and potential New Town), Bradford Southern Gateway, Castleford Growth Zone, Garden Communities and Dewsbury Riverside are all examples of growth…",
+        "page": 4,
+        "finding_id": "c4efb446bafb"
+      }
+    },
+    {
+      "id": "wy-castleford-strategic-regeneration-partnership",
+      "name": "Castleford Strategic Regeneration Partnership",
+      "region": "wy",
+      "status": "The Development Agreement between Wakefield Council and Muse Places Ltd was executed on 16 October 2026, creating a Castleford Strategic Regeneration Partnership of up to 15 years. It covers housing growth, economic development, town centre renewal and securing external investment, with the Council keeping approval rights over every project and no commitment to specific spend.",
+      "status_date": "2026-11-19",
+      "sources": [
+        {
+          "title": "Wakefield, 19 November 2026: Strategic Regeneration Partner Projects - Castleford and Cathedral Quarter, Wakefield",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143613#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Agreement creates a strategic partnership of up to 15 years to identify, develop and deliver regeneration opportunities across the Castleford Strategic Regeneration Area.",
+        "page": 4,
+        "finding_id": "a5d77e4702fe"
+      }
+    },
+    {
+      "id": "wy-castleford-riverside-local-regeneration-fund",
+      "name": "Castleford Riverside (Local Regeneration Fund)",
+      "region": "wy",
+      "status": "Castleford Riverside Phase 1 is under construction, delivering a riverside park, public realm and improved pedestrian and cycling links. With all land interests now secured, the Council will work with a Strategic Regeneration Partner on Riverside East and will procure demolition contractors.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Council will work alongside its appointed Strategic Regeneration Partner to develop and assess feasible development opportunities for the Riverside East area.",
+        "page": 10,
+        "finding_id": "1bd9875b1017"
+      }
+    }
+  ]
+}

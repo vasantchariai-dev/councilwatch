@@ -1,0 +1,382 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "bel",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "bel-brcd",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "finding_id": "16d193f73c11",
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-amic",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "finding_id": "16d193f73c11",
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-ireach",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "finding_id": "16d193f73c11",
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-belfast-stories",
+      "changes": {
+        "status": "Belfast Stories supported a further 10 projects through the Bank of Ideas, adding £20,000 of investment and giving groups opportunities to join the Belfast Stories Network. The programme received 110 project ideas and funded 39 community-led projects in 2026/27.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "Belfast City Council, 9 December 2026: Bank of Ideas Update Report",
+        "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131108#page=2"
+      },
+      "evidence": {
+        "quote": "Belfast Stories supported a further 10 projects, bringing in an additional £20,000 of investment and creating opportunities to take part in the Belfast Stories Network.",
+        "page": 2,
+        "finding_id": "fa417fc6353c",
+        "summary": "Belfast Stories supported a further 10 projects through the Bank of Ideas, adding £20,000 of investment and giving groups opportunities to join the Belfast Stories Network. The programme received 110 project ideas and funded 39 community-led projects in 2026/27."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-city-centre",
+      "changes": {
+        "status": "Committee asked to note the DfC consultation and agree the draft Belfast City Council Corporate Consultation Response for submission to DfC by 20th December 2026, subject to Council ratification on 4th January 2027.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "Belfast City Council, 9 December 2026: Draft Council Response to DfC Public Consultation on Initial Design Concepts for the Grosvenor Road and Sandy Row Public Realm Scheme",
+        "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131100#page=2"
+      },
+      "evidence": {
+        "quote": "agree the draft Belfast City Council Corporate Consultation Response attached at Appendix A, that will be submitted to DfC by 20th December 2026",
+        "page": 2,
+        "finding_id": "6afb3f3dafcb",
+        "summary": "The Committee is asked to note DfC's public consultation on initial design concepts for the Grosvenor Road and Sandy Row Public Realm Scheme and to agree the Council's draft corporate response. The response is due to DfC by 20th December 2026 and is subject to Council ratification on 4th January 2027."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "bel-northern-ireland-enhanced-investment-zone-advanc",
+      "name": "Northern Ireland Enhanced Investment Zone Advanced Wireless Connectivity fund",
+      "region": "bel",
+      "status": "Approved Council delivery of the £5 million Advanced Wireless Connectivity fund alongside the £9.95 million ACT programme, and approved commissioning expert support at up to £75,000 to develop the innovation proposition.",
+      "status_date": "2026-11-02",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Extending the Advanced Connectivity Technologies (ACT) Programme",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=25"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "Approved that Belfast City Council deliver the Northern Ireland Enhanced Investment Zone's £5 million Advanced Wireless Connectivity fund on behalf of the Department of the…",
+        "page": 25,
+        "finding_id": "b959b02a5325"
+      }
+    },
+    {
+      "id": "bel-brcd-advanced-connectivity-technologies-programm",
+      "name": "BRCD Advanced Connectivity Technologies Programme",
+      "region": "bel",
+      "status": "Approved public advertisement of tenders as set out in Table 1, including the Advanced Connectivity Technologies Programme technical advisory contract.",
+      "status_date": "2026-11-02",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Contracts Update",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=42"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Its name overlaps bel-brcd: it may be part of that (set parent) or the same.",
+      "evidence": {
+        "quote": "Belfast City Council requires technical, commercial and strategic support to design and deliver the BRCD Advanced Connectivity Technologies Programme and grant scheme and wider NI…",
+        "page": 42,
+        "finding_id": "8945258236b5"
+      }
+    },
+    {
+      "id": "bel-joint-venture-with-graham-strategic-partnership",
+      "name": "Joint Venture with GRAHAM (Strategic Partnership Agreement)",
+      "region": "bel",
+      "status": "The council has chosen GRAHAM as its long-term private sector partner through a contractual Joint Venture to deliver residential-led, mixed-use developments on council-owned sites, aiming to speed up city centre living and housing regeneration. The procurement identified a total Gross Development Value of £630m over the life of the partnership, with £280m apportioned to the first four sites.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Narrative Report",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=239"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Belfast City Council has selected GRAHAM as its long-term private sector partner to work alongside Council to deliver residential-led, mixed-use, sustainable developments",
+        "page": 239,
+        "finding_id": "a09c25d0dfdd"
+      }
+    },
+    {
+      "id": "bel-graham-long-term-private-sector-partnership-resi",
+      "name": "GRAHAM long-term private sector partnership (residential-led, mixed-use)",
+      "region": "bel",
+      "status": "The Council has entered a contractual joint venture with GRAHAM as its long-term private sector partner to deliver residential-led, mixed-use developments on Council sites, aimed at speeding up city centre living and housing regeneration. The procurement identified a total Gross Development Value of £630m over the life of the partnership, with £280m apportioned to four initially identified locations.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Belfast City Council Statement of Accounts 2025/26",
+          "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=130625#page=15"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Belfast City Council has selected GRAHAM as its long-term private sector partner to work alongside Council to deliver residential-led, mixed-use, sustainable developments",
+        "page": 15,
+        "finding_id": "1b5ae4e8b8a0"
+      }
+    },
+    {
+      "id": "bel-grosvenor-road-and-sandy-row-public-realm-scheme",
+      "name": "Grosvenor Road and Sandy Row Public Realm Scheme",
+      "region": "bel",
+      "status": "Committee asked to note the DfC consultation and agree the draft Belfast City Council Corporate Consultation Response for submission to DfC by 20th December 2026, subject to Council ratification on 4th January 2027.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "Belfast City Council, 9 December 2026: Draft Council Response to DfC Public Consultation on Initial Design Concepts for the Grosvenor Road and Sandy Row Public Realm Scheme",
+          "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131100#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "agree the draft Belfast City Council Corporate Consultation Response attached at Appendix A, that will be submitted to DfC by 20th December 2026",
+        "page": 2,
+        "finding_id": "6afb3f3dafcb"
+      }
+    },
+    {
+      "id": "bel-5g-innovation-region",
+      "name": "5G Innovation Region",
+      "region": "bel",
+      "status": "The City Innovation Office delivered a £5.8 million DSIT-funded programme to establish Belfast as a 5G Innovation Region, and the £900,000 Augment the City immersive technology programme funded through the Belfast Region City Deal. It also secured $1 million from the Bloomberg Mayoral Challenges and is working with City Deal partners on investment programmes to grow the region's innovation ecosystem.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Narrative Report",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=239"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "successfully delivered a £5.8 million programme funded by the Department for Science, Innovation and Technology (DSIT) to establish Belfast as a 5G Innovation Region",
+        "page": 239,
+        "finding_id": "39c5b3ecf297"
+      }
+    },
+    {
+      "id": "bel-physical-programme",
+      "name": "Physical Programme",
+      "region": "bel",
+      "status": "Belfast City Council's Physical Programme includes over 200 capital projects with investment of £150m+ from a range of internal and external funding streams. This includes the rolling Capital Programme, described as a multimillion regeneration programme of investment across the city.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Physical Programme Update",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=209"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "The Council’s Physical Programme currently includes over 200 capital projects with investment of £150m+ via a range of internal and external funding streams",
+        "page": 209,
+        "finding_id": "bd556f50e3c9"
+      }
+    },
+    {
+      "id": "bel-local-community-ownership-fund",
+      "name": "Local Community Ownership Fund",
+      "region": "bel",
+      "status": "Agreed to move named West, Shankill, South and North applications to Stage 3 and to defer the East area applications.",
+      "status_date": "2026-11-02",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Local Community Ownership Fund",
+          "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=130317#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked. Part of the item is exempt.",
+      "evidence": {
+        "quote": "the Council recently launched its £1.5m Local Community Ownership Fund",
+        "page": 3,
+        "finding_id": "fa2f1bbee0ac"
+      }
+    },
+    {
+      "id": "bel-belfast-city-centre-district-heat-network",
+      "name": "Belfast city centre district heat network",
+      "region": "bel",
+      "status": "Preparatory work on a Belfast city centre district heat network has been done over two years, including feasibility, delivery model development and market engagement. More than 20 public-sector bodies were identified as potential anchor customers, and DfE regards it as one of the most developed schemes in its regional pipeline.",
+      "status_date": "2026-11-02",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Response to Department for Economy consultation on Heat Networks in Northern Ireland",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=104"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "identifying more than 20 public-sector bodies as potential anchor customers. As such, the scheme is considered by DfE to be one of the most developed…",
+        "page": 104,
+        "finding_id": "f7b4ca800cdc"
+      }
+    },
+    {
+      "id": "bel-sailortown-bridge",
+      "name": "Sailortown Bridge",
+      "region": "bel",
+      "status": "Noted the Notice of Motion and closed it, as the issues were already being addressed through ongoing work.",
+      "status_date": "2026-11-02",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Notice of Motion - Sailortown and Sailortown Bridge",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=31"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "It would support regeneration, improve walking and cycling connections and create new opportunities for communities on both sides of the Lagan.",
+        "page": 31,
+        "finding_id": "bcc08d4788f4"
+      }
+    },
+    {
+      "id": "bel-reconnected-belfast",
+      "name": "Reconnected Belfast",
+      "region": "bel",
+      "status": "The council has secured £26.8m (€30.6m) of PEACEPLUS funding for two investments: a £15.1m Local Community Action Plan covering 16 projects, and the £11.7m Reconnected Belfast project. Reconnected Belfast will deliver infrastructure and transformation at the Waterworks and Alexandra Parks sites.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Narrative Report",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "has successfully secured £26.8m (€30.6m) of PEACEPLUS funding to deliver two significant investments for our residents",
+        "page": 240,
+        "finding_id": "b725d9291a1a"
+      }
+    },
+    {
+      "id": "bel-weavers-cross",
+      "name": "Weavers Cross",
+      "region": "bel",
+      "status": "Weavers Cross is described as an office-led, mixed-use development centred on Translink's new Transport Hub, which will handle 20 million passenger journeys a year. It sits within an established Eds innovation arc and is called one of the most important opportunities in Northern Ireland for the next 10 years.",
+      "status_date": "2026-11-11",
+      "sources": [
+        {
+          "title": "Belfast City Council, 11 November 2026: A Bolder Vision for Belfast",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38393/Combined Pack 11th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=9#page=47"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Weavers Cross is widely recognised as a key driver for major infrastructure, economic and social improvements right across Belfast",
+        "page": 47,
+        "finding_id": "144b26a2e0f7"
+      }
+    },
+    {
+      "id": "bel-lagan-pedestrian-and-cycle-bridge",
+      "name": "Lagan Pedestrian and Cycle Bridge",
+      "region": "bel",
+      "status": "A letter has been sent to the Minister for Infrastructure asking for the Lagan Pedestrian and Cycle Bridge to be progressed without delay. This follows the Court of Appeal's ruling on the A5WTC scheme, which the paper says is relevant to all major infrastructure projects.",
+      "status_date": "2026-12-09",
+      "sources": [
+        {
+          "title": "Belfast City Council, 9 December 2026: Lagan Pedestrian and Cycle Bridge",
+          "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131083#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "to request that the Lagan Pedestrian and Cycle Bridge project be progressed without delay following the Court of Appeal’s ruling on the A5WTC scheme",
+        "page": 4,
+        "finding_id": "8f5af1ac55c4"
+      }
+    },
+    {
+      "id": "bel-neighbourhood-regeneration-fund",
+      "name": "Neighbourhood Regeneration Fund",
+      "region": "bel",
+      "status": "The draft accounts show the council's Neighbourhood Regeneration Fund reserve at 8,610,149 at 31 March 2026, down from 9,906,334 a year earlier. A new Local Community Ownership Fund reserve of 1,500,000 also appears for the first time.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Balance Sheet as at 31 March 2026",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=263"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Neighbourhood Regeneration Fund 25g 8,610,149 9,906,334 Local Community Ownership Fund 25h 1,500,000",
+        "page": 263,
+        "finding_id": "35e0943eedec"
+      }
+    }
+  ]
+}

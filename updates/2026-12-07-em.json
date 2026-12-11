@@ -1,0 +1,146 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "em",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet."
+  },
+  "patches": [
+    {
+      "id": "em-visitor-economy",
+      "changes": {
+        "status": "Recommended that Cabinet endorses the activity proposal and annual action plan, agrees selective use of limited resources to unlock partner and external investment, and authorises the Chief Executive to refine the delivery plan. Option 3, a major Council-funded programme, is not recommended.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "High Peak, 1 December 2026: Staffordshire Moorlands Visitor Economy: Tourism Strategy progress, evidence and future delivery priorities",
+        "url": "https://democracy.highpeak.gov.uk/mgConvert2PDF.aspx?ID=55642#page=5"
+      },
+      "evidence": {
+        "quote": "The proposed approach is to make a one-off allocation of £40,000 from the Regeneration Earmarked Reserve to provide a budget for the initial activity",
+        "page": 5,
+        "finding_id": "8e1a71736956",
+        "summary": "Cabinet is asked to agree a focused, affordable, partnership-led approach to visitor economy delivery, with a one-off £40,000 allocation from the Regeneration Earmarked Reserve to fund initial activity to the end of 2026/27. Mainstream funding from 2027/28 onwards would be considered through the next Medium Term Financial Plan, and any larger commitment would need a separate business case."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-investment-zone",
+      "changes": {
+        "status": "The paper notes that EMCCA has been awarded a Local Growth Fund of £107m to 2030, split into 18 pieces of funding under five headings including business growth and cluster development. It also says the East Midlands Investment Zone retained business rates are a source of revenue funding, and the East Midlands Freeport may offer further opportunities.",
+        "status_date": "2026-11-26"
+      },
+      "source": {
+        "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+        "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+      },
+      "evidence": {
+        "quote": "LGF totals £107m of funding over the period to 2030 that has been awarded to EMCCA.",
+        "page": 11,
+        "finding_id": "debcfad1a6c3",
+        "summary": "The paper notes that EMCCA has been awarded a Local Growth Fund of £107m to 2030, split into 18 pieces of funding under five headings including business growth and cluster development. It also says the East Midlands Investment Zone retained business rates are a source of revenue funding, and the East Midlands Freeport may offer further opportunities."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-freeport",
+      "changes": {
+        "status": "Cabinet is recommended to delegate authority to the Executive Director - Place, in consultation with the appropriate Cabinet Member, on sponsorship, funding applications, business cases, grant acceptance and agreements.",
+        "status_date": "2026-11-26"
+      },
+      "source": {
+        "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+        "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+      },
+      "evidence": {
+        "quote": "there is scope for EMCCA to release further funding within the year 2026-27 and potential for opportunities to arise",
+        "page": 11,
+        "finding_id": "a312aa047b66",
+        "summary": "Cabinet is asked to renew and expand delegations to the Executive Director - Place to act as sponsor or delivery partner, apply for and accept grant funding, and submit business cases under the EMCCA Single Assurance Framework. This is intended to let the council respond quickly to funding from EMCCA, Government, National Highways and the East Midlands Freeport."
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [
+    {
+      "id": "em-local-growth-fund-emcca",
+      "name": "Local Growth Fund (EMCCA)",
+      "region": "em",
+      "status": "The paper notes that EMCCA has been awarded a Local Growth Fund of £107m to 2030, split into 18 pieces of funding under five headings including business growth and cluster development. It also says the East Midlands Investment Zone retained business rates are a source of revenue funding, and the East Midlands Freeport may offer further opportunities.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+          "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "LGF totals £107m of funding over the period to 2030 that has been awarded to EMCCA.",
+        "page": 11,
+        "finding_id": "debcfad1a6c3"
+      }
+    },
+    {
+      "id": "em-derby-and-derbyshire-waste-treatment-centre-ddwt",
+      "name": "Derby and Derbyshire Waste Treatment Centre (DDWTC)",
+      "region": "em",
+      "status": "Both councils agreed to withdraw from the DDWTC project and to decommission and dispose of the waste treatment centre; the County Council applied to MHCLG for a capitalisation direction.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "Derbyshire County Council, 26 November 2026: Derby and Derbyshire Waste Treatment Centre (DDWTC)",
+          "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36750#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Total expenditure to date is £95.9m and the County Council has borrowed to fund this expenditure.",
+        "page": 13,
+        "finding_id": "5f51d1069295"
+      }
+    },
+    {
+      "id": "em-outside-creative-people-and-places-programme-202",
+      "name": "OUTSIDE Creative People and Places programme 2026–2029",
+      "region": "em",
+      "status": "Arts Council England confirmed a further £975,000 National Lottery award for OUTSIDE for 2026–2029, as part of a national portfolio of £42 million across 45 programmes. The Business Plan forecasts a mixed income including £96,000 from local authorities, with the Council's own contribution budgeted at £20,850.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "High Peak, 1 December 2026: OUTSIDE (the Creative People and Places project in the Staffordshire Moorlands) – Progress Update",
+          "url": "https://democracy.highpeak.gov.uk/mgConvert2PDF.aspx?ID=55614#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Arts Council England confirmed that OUTSIDE had been awarded a further £975,000 from National Lottery funding for a further three years",
+        "page": 13,
+        "finding_id": "4d2eac0dbcbb"
+      }
+    },
+    {
+      "id": "em-chesterfield-staveley-regeneration-route",
+      "name": "Chesterfield Staveley Regeneration Route",
+      "region": "em",
+      "status": "The Department for Transport announced on 8 October 2026 that the Chesterfield Staveley Regeneration Route will not be funded under its current programme, so work has paused. The council is reviewing possible clawback or write-off implications and discussing next steps with EMCCA and partners.",
+      "status_date": "2026-11-26",
+      "sources": [
+        {
+          "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+          "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "work has paused in relation to the recent DfT announcement on 8 October 2026 that the scheme is not going to be funded",
+        "page": 11,
+        "finding_id": "5305e2497752"
+      }
+    }
+  ]
+}
