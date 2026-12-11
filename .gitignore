@@ -33,3 +33,4 @@ watcher/reports/alert_preview_map.png
 watcher/state/
 watcher/config/local.env
 watcher/reports/previews/
+watcher/reports/last_fetch.md
