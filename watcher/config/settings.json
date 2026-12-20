@@ -25,5 +25,9 @@
       "why": "clearing the backlog after six bodies were switched to full reading on 2026-11-29; 150 a day leaves room for the weekend afternoon runs"
     },
     "why_split": "Two runs a night (01:00 and 06:15), each in its own 5-hour usage window and each stopping at per_run reads, so a run never uses the whole allowance."
+  },
+  "pause": {
+    "until": "2027-01-03",
+    "why": "Christmas break: no Claude reading and no emails until 3 January. Fetching carries on. Delete this to restart early."
   }
 }

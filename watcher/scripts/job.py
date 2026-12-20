@@ -30,6 +30,20 @@ JOBS = {
     "digest": [["scripts/map_updates.py"], ["scripts/digest.py", "--send"]],   # updates first, so the digest can say where they are
     "health": [["scripts/health.py"]],
 }
+# Jobs that use Claude or send email. While config/settings.json has "pause": {"until": "YYYY-MM-DD"} and today
+# is before that date, they log that they're paused and stop. Fetching carries on (it uses no Claude), so
+# nothing is missed: the papers wait and are read, a capped amount per run, once the pause ends.
+PAUSABLE = {"read-night", "read", "read-weekend", "digest"}
+
+
+def paused_until() -> str:
+    try:
+        until = json.loads((ROOT / "config" / "settings.json").read_text()).get("pause", {}).get("until", "")
+    except (OSError, ValueError):
+        return ""
+    return until if until and dt.date.today().isoformat() < until else ""
+
+
 TIMEOUTS = {"fetch": 3 * 3600, "read-night": 4 * 3600, "read": 4 * 3600, "read-weekend": 4 * 3600, "digest": 3600, "health": 600}
 
 
@@ -70,6 +84,13 @@ def main() -> int:
     started = dt.datetime.now()
     status = {"job": job, "started": started.isoformat(timespec="seconds"), "finished": None, "ok": None, "steps": []}
     (STATE / f"{job}.json").write_text(json.dumps(status, indent=2))
+    until = paused_until() if job in PAUSABLE else ""
+    if until:
+        with open_log(job) as log:
+            log.write(f"===== {job} paused until {until} ({status['started']}): nothing read or sent =====\n")
+        status.update(finished=dt.datetime.now().isoformat(timespec="seconds"), ok=True, paused_until=until)
+        (STATE / f"{job}.json").write_text(json.dumps(status, indent=2))
+        return 0
     env = environment()
     deadline = time.monotonic() + TIMEOUTS[job]
     with open_log(job) as log:

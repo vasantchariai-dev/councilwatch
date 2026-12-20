@@ -127,6 +127,7 @@ terms:
   - Smithgate
   - Brewers Yard
   - St George's
+  - City Centre West
   from_map: true
 - name: M6 Junction 10 employment area, Walsall
   region: wm
@@ -144,6 +145,571 @@ terms:
   - LIPF
   - Local Innovation Partnerships Fund
   from_map: true
+- name: UK Central Gateway
+  region: wm
+  scheme_id: wm-uk-central-gateway
+  kind: scheme
+  aliases:
+  - UKCG
+  - East Birmingham to North Solihull corridor
+  from_map: true
+- name: Friargate, Coventry
+  region: wm
+  scheme_id: wm-friargate
+  kind: site
+  aliases:
+  - Friargate
+  from_map: true
+- name: City Centre Cultural Gateway, Coventry
+  region: wm
+  scheme_id: wm-coventry-cultural-gateway
+  kind: site
+  aliases:
+  - Cultural Gateway
+  - former IKEA building, Coventry
+  from_map: true
+- name: City Centre North, Coventry
+  region: wm
+  scheme_id: wm-coventry-city-centre-north
+  kind: site
+  aliases:
+  - Coventry City Centre North
+  from_map: true
+- name: Coventry Very Light Rail
+  region: wm
+  scheme_id: wm-coventry-vlr
+  kind: scheme
+  aliases:
+  - Very Light Rail
+  - VLR
+  - Coventry VLR
+  from_map: true
+- name: Wednesbury to Brierley Hill Metro extension
+  region: wm
+  scheme_id: wm-metro-brierley-hill
+  kind: scheme
+  aliases:
+  - Brierley Hill extension
+  - WBHE
+  - Wednesbury to Dudley Metro
+  from_map: true
+- name: Port Loop, Birmingham
+  region: wm
+  scheme_id: wm-port-loop
+  kind: site
+  aliases:
+  - Port Loop
+  - Tubeworks
+  from_map: true
+- name: Walsall Gateway and town centre
+  region: wm
+  scheme_id: wm-walsall-gateway
+  kind: site
+  aliases:
+  - Walsall Gateway
+  from_map: true
+- name: A45 Coventry Road cycle route phase 2
+  region: wm
+  scheme_id: wm-a45-coventry-road-cycle-route-phase-2
+  kind: scheme
+  from_map: true
+- name: Chelmsley Wood town centre regeneration
+  region: wm
+  scheme_id: wm-chelmsley-wood-town-centre-regeneration
+  kind: site
+  from_map: true
+- name: Metro Birmingham Eastside extension
+  region: wm
+  scheme_id: wm-metro-birmingham-eastside-extension
+  kind: scheme
+  from_map: true
+- name: Metro Line 1 enhancements
+  region: wm
+  scheme_id: wm-metro-line-1-enhancements
+  kind: scheme
+  from_map: true
+- name: Witton and Aston stations
+  region: wm
+  scheme_id: wm-witton-and-aston-stations
+  kind: scheme
+  from_map: true
+- name: Kingshurst Village Centre phase 2
+  region: wm
+  scheme_id: wm-kingshurst-village-centre-phase-2
+  kind: site
+  from_map: true
+- name: Tipton regeneration programme
+  region: wm
+  scheme_id: wm-tipton-regeneration-programme
+  kind: site
+  from_map: true
+- name: Bilston Health and Wellbeing Hub
+  region: wm
+  scheme_id: wm-bilston-health-and-wellbeing-hub
+  kind: site
+  from_map: true
+- name: Bentley Drive, Walsall (Total Developments)
+  region: wm
+  scheme_id: wm-bentley-drive-walsall-total-developments
+  kind: scheme
+  from_map: true
+- name: Pendeford Park, Wolverhampton
+  region: wm
+  scheme_id: wm-pendeford-park-wolverhampton
+  kind: scheme
+  from_map: true
+- name: Bilston Urban Village industrial scheme
+  region: wm
+  scheme_id: wm-bilston-urban-village-industrial-scheme
+  kind: scheme
+  from_map: true
+- name: City Densification Fund (West Midlands)
+  region: wm
+  scheme_id: wm-city-densification-fund-west-midlands
+  kind: fund
+  from_map: true
+- name: Arts centre transformation, Bilston
+  region: wm
+  scheme_id: wm-arts-centre-transformation-bilston
+  kind: site
+  from_map: true
+- name: Great Point Seren Studios
+  region: ccr
+  scheme_id: ccr-seren-studios
+  kind: scheme
+  aliases:
+  - Seren Studios
+  from_map: true
+- name: Crown Business Park, Tredegar
+  region: ccr
+  scheme_id: ccr-crown-business-park
+  kind: site
+  from_map: true
+- name: Strategic Sites and Premises Fund
+  region: ccr
+  scheme_id: ccr-strategic-premises-fund
+  kind: fund
+  aliases:
+  - Strategic Premises Fund
+  from_map: true
+- name: Uskmouth battery energy storage
+  region: ccr
+  scheme_id: ccr-uskmouth-bess
+  kind: site
+  aliases:
+  - Uskmouth
+  from_map: true
+- name: Newport semiconductor hub (Investment Zone)
+  region: ccr
+  scheme_id: ccr-newport-semiconductor-hub
+  kind: site
+  aliases:
+  - Imperial Park
+  - Newport semiconductor cluster
+  from_map: true
+- name: Cardiff science and technology park (Investment Zone)
+  region: ccr
+  scheme_id: ccr-cardiff-science-park
+  kind: site
+  from_map: true
+- name: Cardiff Parkway
+  region: ccr
+  scheme_id: ccr-cardiff-parkway
+  kind: site
+  from_map: true
+- name: Callaghan Square South Side, Cardiff
+  region: ccr
+  scheme_id: ccr-callaghan-square
+  kind: site
+  from_map: true
+- name: Compound semiconductor foundry
+  region: ccr
+  scheme_id: ccr-foundry
+  kind: site
+  aliases:
+  - The Foundry
+  - CSC Foundry
+  - Mega foundry
+  from_map: true
+- name: Aberthaw tidal lagoon
+  region: ccr
+  scheme_id: ccr-aberthaw-tidal-lagoon
+  kind: site
+  from_map: true
+- name: Homes for the Region (Housing Viability Gap Fund)
+  region: ccr
+  scheme_id: ccr-homes-for-region
+  kind: fund
+  aliases:
+  - Housing Viability Gap Fund
+  from_map: true
+- name: Innovation Investment Capital
+  region: ccr
+  scheme_id: ccr-innovation-investment-capital
+  kind: fund
+  from_map: true
+- name: Local Innovation Partnerships Fund (Cardiff Capital Region)
+  region: ccr
+  scheme_id: ccr-lipf
+  kind: fund
+  aliases:
+  - LIPF
+  from_map: true
+- name: Caerphilly Interchange
+  region: ccr
+  scheme_id: ccr-caerphilly-interchange
+  kind: scheme
+  from_map: true
+- name: Cynon Gateway Link Road
+  region: ccr
+  scheme_id: ccr-cynon-gateway-link-road
+  kind: scheme
+  from_map: true
+- name: Old Green interchange, Newport
+  region: ccr
+  scheme_id: ccr-old-green-scheme-newport
+  kind: scheme
+  aliases:
+  - Old Green
+  from_map: true
+- name: Local Growth Fund (South East Wales)
+  region: ccr
+  scheme_id: ccr-local-growth-fund
+  kind: fund
+  aliases:
+  - LGF
+  from_map: true
+- name: National Wealth Fund strategic partnership
+  region: ccr
+  scheme_id: ccr-national-wealth-fund-strategic-partnership
+  kind: scheme
+  from_map: true
+- name: Spacecraft Manufacturing and Testing Centre (Skyrora)
+  region: gcr
+  scheme_id: gcr-skyrora
+  kind: site
+  aliases:
+  - Skyrora
+  from_map: true
+- name: 'PRISM: Platform for Scaling Responsive Space Systems'
+  region: gcr
+  scheme_id: gcr-prism
+  kind: site
+  aliases:
+  - PRISM
+  - Project PRISM
+  from_map: true
+- name: Strategic investment in Glasgow's semiconductor sector for sensor technology
+  region: gcr
+  scheme_id: gcr-sensor-semiconductors
+  kind: site
+  aliases:
+  - Neuranics
+  - Kelvin Nanotechnology
+  - JWNC
+  - James Watt Nanofabrication Centre
+  from_map: true
+- name: Laser supply chain and advanced packaging
+  region: gcr
+  scheme_id: gcr-laser-packaging
+  kind: site
+  from_map: true
+- name: National Centre for Advanced Semiconductor Packaging
+  region: gcr
+  scheme_id: gcr-ncasp
+  kind: site
+  aliases:
+  - NCASP
+  from_map: true
+- name: Maritime supply chain innovation at the Scottish Marine Technology Park
+  region: gcr
+  scheme_id: gcr-smtp
+  kind: site
+  aliases:
+  - Scottish Marine Technology Park
+  - SMTP
+  from_map: true
+- name: Glasgow City Region City Deal
+  region: gcr
+  scheme_id: gcr-city-deal
+  kind: fund
+  aliases:
+  - City Deal
+  - Glasgow City Region City Deal
+  from_map: true
+- name: Place and Growth Programme, East Dunbartonshire
+  region: gcr
+  scheme_id: gcr-place-and-growth
+  kind: scheme
+  aliases:
+  - Westerhill Development Road
+  - Bishopbriggs Town Centre Civic Space
+  from_map: true
+- name: M77 Strategic Corridor
+  region: gcr
+  scheme_id: gcr-m77-corridor
+  kind: programme
+  aliases:
+  - Barrhead station
+  - Aurs Road
+  - Dams to Darnley
+  - Levern Works
+  - Greenlaw Works
+  from_map: true
+- name: Canal and North Gateway, Glasgow
+  region: gcr
+  scheme_id: gcr-canal-north-gateway
+  kind: site
+  aliases:
+  - Sighthill
+  - Port Dundas
+  - Spiers Locks
+  - Cowlairs
+  - Smart Canal
+  - Sighthill Bridge
+  from_map: true
+- name: Collegelands Calton Barras
+  region: gcr
+  scheme_id: gcr-collegelands-calton-barras
+  kind: site
+  aliases:
+  - Meat Market
+  - Barras
+  from_map: true
+- name: The Avenues, Glasgow city centre
+  region: gcr
+  scheme_id: gcr-avenues
+  kind: scheme
+  aliases:
+  - Avenues programme
+  - Sauchiehall Street Avenue
+  from_map: true
+- name: Govan–Partick bridge
+  region: gcr
+  scheme_id: gcr-govan-partick-bridge
+  kind: scheme
+  from_map: true
+- name: Inchgreen, Greenock
+  region: gcr
+  scheme_id: gcr-inchgreen
+  kind: site
+  from_map: true
+- name: Ocean Terminal, Greenock
+  region: gcr
+  scheme_id: gcr-ocean-terminal
+  kind: site
+  from_map: true
+- name: Inverkip
+  region: gcr
+  scheme_id: gcr-inverkip
+  kind: site
+  from_map: true
+- name: A8/M8 Corridor Access Improvements
+  region: gcr
+  scheme_id: gcr-a8-m8-corridor
+  kind: scheme
+  aliases:
+  - Orchard Farm Roundabout
+  - Eurocentral Access Infrastructure
+  from_map: true
+- name: Gartcosh / Glenboig Community Growth Area
+  region: gcr
+  scheme_id: gcr-gartcosh-glenboig
+  kind: scheme
+  from_map: true
+- name: Pan Lanarkshire Orbital Transport Corridor (Ravenscraig)
+  region: gcr
+  scheme_id: gcr-pan-lanarkshire-orbital
+  kind: scheme
+  aliases:
+  - Ravenscraig Infrastructure Access
+  - Ravenscraig
+  from_map: true
+- name: Clyde Waterfront and Renfrew Riverside (Renfrew Bridge)
+  region: gcr
+  scheme_id: gcr-clyde-waterfront-renfrew
+  kind: scheme
+  aliases:
+  - Renfrew Bridge
+  - CWRR
+  from_map: true
+- name: Cathkin Relief Road
+  region: gcr
+  scheme_id: gcr-cathkin-relief-road
+  kind: scheme
+  from_map: true
+- name: Greenhills Road, East Kilbride
+  region: gcr
+  scheme_id: gcr-greenhills-road
+  kind: scheme
+  from_map: true
+- name: Stewartfield Way and East Kilbride town centre
+  region: gcr
+  scheme_id: gcr-east-kilbride-town-centre
+  kind: site
+  aliases:
+  - East Kilbride Civic Hub
+  - Stewartfield Way
+  from_map: true
+- name: South Lanarkshire Community Growth Areas
+  region: gcr
+  scheme_id: gcr-slc-community-growth-areas
+  kind: programme
+  aliases:
+  - Newton CGA
+  - Hamilton CGA
+  - Larkhall CGA
+  - East Kilbride CGA
+  from_map: true
+- name: Exxon site, Bowling
+  region: gcr
+  scheme_id: gcr-exxon-bowling
+  kind: site
+  aliases:
+  - Bowling Strategic Development Site
+  from_map: true
+- name: Glasgow City Region defence and security proposition
+  region: gcr
+  scheme_id: gcr-defence-security-proposition
+  kind: scheme
+  from_map: true
+- name: Paisley Centre
+  region: gcr
+  scheme_id: gcr-paisley-centre
+  kind: site
+  aliases:
+  - Regional Project of Scale
+  from_map: true
+- name: Local Innovation Partnership Fund (Glasgow City Region)
+  region: gcr
+  scheme_id: gcr-local-innovation-partnership-fund-glasgow-city-region
+  kind: fund
+  from_map: true
+- name: Belfast City and Region Place Partnership
+  region: bel
+  scheme_id: bel-place-partnership
+  kind: scheme
+  aliases:
+  - BCRPP
+  from_map: true
+- name: Centre for Digital Healthcare Technology (CDHT)
+  region: bel
+  scheme_id: bel-cdht
+  kind: site
+  aliases:
+  - CDHT
+  from_map: true
+- name: Studio Ulster
+  region: bel
+  scheme_id: bel-studio-ulster
+  kind: site
+  from_map: true
+- name: UK Digital Twin Centre
+  region: bel
+  scheme_id: bel-digital-twin
+  kind: site
+  aliases:
+  - Digital Twin Centre
+  from_map: true
+- name: Ards and North Down Innovation Hub, Holywood
+  region: bel
+  scheme_id: bel-andbc-hub
+  kind: site
+  from_map: true
+- name: i4C Innovation and Cleantech Centre, Ballymena
+  region: bel
+  scheme_id: bel-i4c
+  kind: site
+  aliases:
+  - i4C
+  from_map: true
+- name: Bangor Waterfront
+  region: bel
+  scheme_id: bel-bangor-waterfront
+  kind: site
+  from_map: true
+- name: Carrickfergus Regeneration
+  region: bel
+  scheme_id: bel-carrickfergus
+  kind: site
+  from_map: true
+- name: Newry City Centre Regeneration
+  region: bel
+  scheme_id: bel-newry-city-centre
+  kind: site
+  from_map: true
+- name: Destination Royal Hillsborough
+  region: bel
+  scheme_id: bel-royal-hillsborough
+  kind: site
+  from_map: true
+- name: The Gobbins Phase 2
+  region: bel
+  scheme_id: bel-gobbins
+  kind: site
+  from_map: true
+- name: Mourne Mountains Gateway
+  region: bel
+  scheme_id: bel-mourne-gateway
+  kind: site
+  from_map: true
+- name: Lagan Pedestrian and Cycle Bridge
+  region: bel
+  scheme_id: bel-lagan-bridge
+  kind: scheme
+  from_map: true
+- name: Newry Southern Relief Road
+  region: bel
+  scheme_id: bel-newry-relief-road
+  kind: scheme
+  from_map: true
+- name: Belfast Rapid Transit Phase 2
+  region: bel
+  scheme_id: bel-brt2
+  kind: scheme
+  aliases:
+  - BRT2
+  - Glider extension
+  from_map: true
+- name: City Deal digital Challenge Fund and Enabling Infrastructure
+  region: bel
+  scheme_id: bel-challenge-fund
+  kind: programme
+  aliases:
+  - Challenge Fund Programme
+  - Augment the City
+  - Enabling Infrastructure
+  - 5G Innovation Region
+  - Digital Venture Fund
+  from_map: true
+- name: York Street Interchange
+  region: bel
+  scheme_id: bel-york-street-interchange
+  kind: scheme
+  from_map: true
+- name: Former Sirocco Works, Belfast
+  region: bel
+  scheme_id: bel-former-sirocco-works
+  kind: site
+  aliases:
+  - Sirocco Works
+  - Sirocco Quays
+  from_map: true
+- name: GRAHAM regeneration partnership (Belfast City Council)
+  region: bel
+  scheme_id: bel-graham-regeneration-partnership-belfast-city-council
+  kind: scheme
+  from_map: true
+- name: Belfast city centre district heat network
+  region: bel
+  scheme_id: bel-belfast-city-centre-district-heat-network
+  kind: site
+  from_map: true
+- name: Weavers Cross
+  region: bel
+  scheme_id: bel-weavers-cross
+  kind: site
+  from_map: true
 - name: Don Valley Corridor
   region: sy
   scheme_id: sy-don-valley-corridor
@@ -157,6 +723,447 @@ terms:
   - Moorfoot
   - Attercliffe
   from_map: true
+- name: Sheffield Olympic Legacy Park
+  region: sy
+  scheme_id: sy-olympic-legacy-park
+  kind: site
+  aliases:
+  - OLP
+  - Advanced Wellbeing Research Centre
+  - AWRC
+  - National Centre for Child Health Technology
+  - NCCHT
+  from_map: true
+- name: University of Sheffield Innovation District and Sheffield Business Park
+  region: sy
+  scheme_id: sy-usid
+  kind: site
+  aliases:
+  - USID
+  - Factory 2050
+  - TERC
+  - Translational Energy Research Centre
+  - Gene Therapy Innovation Manufacturing Centre
+  from_map: true
+- name: M1 Junction 37, Barnsley (Capitol Park and MU1)
+  region: sy
+  scheme_id: sy-m1-j37
+  kind: site
+  aliases:
+  - Capitol Park, Barnsley
+  - MU1
+  - Dodworth
+  from_map: true
+- name: M1 Junction 36, Hoyland
+  region: sy
+  scheme_id: sy-m1-j36
+  kind: site
+  aliases:
+  - Hoyland
+  from_map: true
+- name: The Seam Digital Campus, Barnsley
+  region: sy
+  scheme_id: sy-the-seam
+  kind: site
+  aliases:
+  - The Seam
+  from_map: true
+- name: Goldthorpe (ES10)
+  region: sy
+  scheme_id: sy-goldthorpe
+  kind: site
+  aliases:
+  - Goldthorpe
+  from_map: true
+- name: Unity, Doncaster (M18 Junction 5)
+  region: sy
+  scheme_id: sy-unity
+  kind: site
+  aliases:
+  - Unity
+  from_map: true
+- name: Thorne North (M18 Junction 6)
+  region: sy
+  scheme_id: sy-thorne-north
+  kind: site
+  aliases:
+  - Thorne North
+  from_map: true
+- name: Doncaster city centre corridor (Waterfront and City Gateway)
+  region: sy
+  scheme_id: sy-doncaster-city-centre
+  kind: site
+  aliases:
+  - Doncaster Waterfront
+  - City Gateway, Doncaster
+  from_map: true
+- name: Hybrid Air Vehicles, Carcroft Common
+  region: sy
+  scheme_id: sy-carcroft-hav
+  kind: scheme
+  aliases:
+  - Hybrid Air Vehicles
+  - Airlander
+  - Carcroft Common
+  from_map: true
+- name: Project Caerus (UKAEA)
+  region: sy
+  scheme_id: sy-project-caerus
+  kind: site
+  aliases:
+  - HALO
+  - FORT
+  from_map: true
+- name: City Densification Fund
+  region: sy
+  scheme_id: sy-city-densification-fund
+  kind: fund
+  from_map: true
+- name: Cudworth Parkway housing
+  region: sy
+  scheme_id: sy-cudworth-parkway-housing-programme
+  kind: site
+  from_map: true
+- name: Doncaster Southern Gateway to city centre connectivity
+  region: sy
+  scheme_id: sy-doncaster-southern-gateway-to-city-centre-connec
+  kind: scheme
+  from_map: true
+- name: Doncaster Northern Local Centres improvements
+  region: sy
+  scheme_id: sy-doncaster-northern-centres
+  kind: scheme
+  from_map: true
+- name: Barnsley Dearne 2040 masterplan
+  region: sy
+  scheme_id: sy-barnsley-dearne-2040-masterplan
+  kind: scheme
+  from_map: true
+- name: Barnsley highways investment
+  region: sy
+  scheme_id: sy-barnsley-highways-investment
+  kind: scheme
+  from_map: true
+- name: East Midlands Gateway and Industrial Cluster (EMAGIC)
+  region: em
+  scheme_id: em-emagic
+  kind: scheme
+  aliases:
+  - EMAGIC
+  - East Midlands Airport
+  from_map: true
+- name: East Midlands Intermodal Park (EMIP)
+  region: em
+  scheme_id: em-emip
+  kind: scheme
+  aliases:
+  - EMIP
+  from_map: true
+- name: Infinity Park, Derby
+  region: em
+  scheme_id: em-infinity-park
+  kind: scheme
+  aliases:
+  - Infinity Park Derby
+  - IPD
+  from_map: true
+- name: Hartington, Staveley
+  region: em
+  scheme_id: em-hartington
+  kind: scheme
+  from_map: true
+- name: Explore Park, Worksop
+  region: em
+  scheme_id: em-explore-park
+  kind: scheme
+  aliases:
+  - Centre of Excellence for Modern Construction
+  - CEMC
+  - Laing O'Rourke
+  from_map: true
+- name: South Derbyshire Growth Zone (A50)
+  region: em
+  scheme_id: em-south-derbyshire-growth-zone
+  kind: scheme
+  aliases:
+  - SDGZ
+  - A50 South Derbyshire Growth Zone
+  from_map: true
+- name: Infinity Technology Centre, Infinity Park Derby
+  region: em
+  scheme_id: em-infinity-technology-centre-infinity-park-derby
+  kind: site
+  from_map: true
+- name: A60 Nottingham Road junction, Mansfield
+  region: em
+  scheme_id: em-a60-nottingham-road-junction-mansfield
+  kind: scheme
+  from_map: true
+- name: Darley Abbey Mills bridge, Derby
+  region: em
+  scheme_id: em-darley-abbey-mills-bridge
+  kind: scheme
+  from_map: true
+- name: Mayoral Transport Fund (East Midlands)
+  region: em
+  scheme_id: em-mayoral-transport-fund
+  kind: fund
+  aliases:
+  - MTF
+  - Transport for City Regions
+  - TCR
+  from_map: true
+- name: Local Growth Fund (East Midlands)
+  region: em
+  scheme_id: em-local-growth-fund
+  kind: fund
+  aliases:
+  - LGF
+  from_map: true
+- name: Chesterfield–Staveley Regeneration Route
+  region: em
+  scheme_id: em-chesterfield-staveley-regeneration-route
+  kind: scheme
+  from_map: true
+- name: Olympia Park, Selby
+  region: yny
+  scheme_id: yny-olympia-park
+  kind: site
+  from_map: true
+- name: Selby Station Gateway
+  region: yny
+  scheme_id: yny-selby-station-gateway
+  kind: scheme
+  from_map: true
+- name: Former Eggborough Power Station
+  region: yny
+  scheme_id: yny-eggborough
+  kind: site
+  aliases:
+  - Eggborough
+  from_map: true
+- name: Gascoigne Wood
+  region: yny
+  scheme_id: yny-gascoigne-wood
+  kind: site
+  from_map: true
+- name: Maltkiln new settlement
+  region: yny
+  scheme_id: yny-maltkiln
+  kind: site
+  aliases:
+  - Maltkiln
+  from_map: true
+- name: Middle Deepdale, Scarborough
+  region: yny
+  scheme_id: yny-middle-deepdale
+  kind: site
+  from_map: true
+- name: Scarborough Business Park
+  region: yny
+  scheme_id: yny-scarborough-business-park
+  kind: site
+  from_map: true
+- name: York Station Gateway and capacity upgrades
+  region: yny
+  scheme_id: yny-york-station-gateway
+  kind: scheme
+  aliases:
+  - York Station Gateway
+  from_map: true
+- name: Rail Innovation Hub, York Central
+  region: yny
+  scheme_id: yny-rail-innovation-hub
+  kind: site
+  from_map: true
+- name: Woodsmith polyhalite mine (Anglo American)
+  region: yny
+  scheme_id: yny-woodsmith
+  kind: scheme
+  aliases:
+  - Woodsmith Project
+  - Woodsmith mine
+  from_map: true
+- name: Scarborough Skills Village
+  region: yny
+  scheme_id: yny-scarborough-skills-village
+  kind: site
+  from_map: true
+- name: York Construction Skills Centre
+  region: yny
+  scheme_id: yny-york-construction-skills-centre
+  kind: site
+  from_map: true
+- name: Schneider Electric smart factory, Scarborough
+  region: yny
+  scheme_id: yny-schneider-electric-smart-factory-scarborough
+  kind: scheme
+  from_map: true
+- name: York Outer Ring Road phase 1A
+  region: yny
+  scheme_id: yny-york-outer-ring-road-phase-1a
+  kind: scheme
+  from_map: true
+- name: Castle Gateway, York
+  region: yny
+  scheme_id: yny-castle-gateway-york
+  kind: site
+  from_map: true
+- name: Haxby (York North) station
+  region: yny
+  scheme_id: yny-haxby-york-north-station
+  kind: scheme
+  from_map: true
+- name: Brunswick Centre and SQ1, Scarborough
+  region: yny
+  scheme_id: yny-brunswick-centre-and-sq1-scarborough
+  kind: site
+  from_map: true
+- name: Scarborough Harbour West Pier
+  region: yny
+  scheme_id: yny-scarborough-harbour-west-pier
+  kind: site
+  from_map: true
+- name: Rural bus franchising pilot
+  region: yny
+  scheme_id: yny-rural-bus-franchising-pilot
+  kind: programme
+  from_map: true
+- name: Local Growth Fund (York and North Yorkshire)
+  region: yny
+  scheme_id: yny-local-growth-fund-york-and-north-yorkshire
+  kind: fund
+  from_map: true
+- name: Energy Generation Accelerator Programme
+  region: yny
+  scheme_id: yny-energy-generation-accelerator-programme
+  kind: programme
+  from_map: true
+- name: Milton Keynes New Town programme
+  region: mk
+  scheme_id: mk-new-town
+  kind: scheme
+  aliases:
+  - New Towns
+  - MK New Towns partnership
+  - Milton Keynes New Town Partnership
+  from_map: true
+- name: East of Milton Keynes
+  region: mk
+  scheme_id: mk-east
+  kind: site
+  from_map: true
+- name: North of Milton Keynes
+  region: mk
+  scheme_id: mk-north
+  kind: site
+  from_map: true
+- name: MK Gateway (Saxon Court)
+  region: mk
+  scheme_id: mk-gateway
+  kind: scheme
+  aliases:
+  - MK Gateway
+  - Saxon Court
+  from_map: true
+- name: Lower Westside (Block B4)
+  region: mk
+  scheme_id: mk-lower-westside
+  kind: site
+  aliases:
+  - Block B4
+  - Lower Westside
+  from_map: true
+- name: City centre university
+  region: mk
+  scheme_id: mk-city-centre-university
+  kind: programme
+  from_map: true
+- name: Innovation Quarter
+  region: mk
+  scheme_id: mk-innovation-quarter
+  kind: site
+  aliases:
+  - Innovation Circuit
+  from_map: true
+- name: Campbell Park Northside
+  region: mk
+  scheme_id: mk-campbell-park-northside
+  kind: site
+  from_map: true
+- name: Milton Keynes Women's and Children's Hospital
+  region: mk
+  scheme_id: mk-womens-childrens-hospital
+  kind: site
+  from_map: true
+- name: Central Milton Keynes Justice Quarter
+  region: mk
+  scheme_id: mk-justice-quarter
+  kind: site
+  aliases:
+  - Justice Quarter
+  from_map: true
+- name: CMK:Live events venue
+  region: mk
+  scheme_id: mk-events-venue
+  kind: site
+  aliases:
+  - CMK:Live
+  - Events venue, Central Milton Keynes
+  - Old Bus Station
+  from_map: true
+- name: Midsummer Boulevard Greenway
+  region: mk
+  scheme_id: mk-midsummer-greenway
+  kind: scheme
+  from_map: true
+- name: Milton Keynes Waste Recovery Park heat opportunity
+  region: mk
+  scheme_id: mk-waste-recovery-park
+  kind: site
+  aliases:
+  - MKWRP
+  from_map: true
+- name: Milton Keynes Energy Network
+  region: mk
+  scheme_id: mk-energy-network
+  kind: site
+  from_map: true
+- name: Milton Keynes Mass Rapid Transit
+  region: mk
+  scheme_id: mk-mrt
+  kind: scheme
+  aliases:
+  - MRT
+  from_map: true
+- name: East West Rail (Milton Keynes)
+  region: mk
+  scheme_id: mk-east-west-rail
+  kind: scheme
+  aliases:
+  - EWR
+  - East West Rail
+  from_map: true
+- name: Bedfordshire, Luton and Milton Keynes Mayoral Strategic Authority (proposed)
+  region: mk
+  scheme_id: mk-blmk-msa
+  kind: scheme
+  aliases:
+  - BLMK
+  - BLMK Mayoral Strategic Authority
+  from_map: true
+- name: South Central Institute of Technology, Bletchley
+  region: mk
+  scheme_id: mk-sciot
+  kind: programme
+  aliases:
+  - SCIoT
+  from_map: true
+- name: H10 Bletcham Way extension
+  region: mk
+  scheme_id: mk-h10-bletcham-way-extension
+  kind: scheme
+  from_map: true
 - name: Green Energy Corridor
   region: ne
   scheme_id: ne-green-energy-corridor
@@ -167,6 +1174,170 @@ terms:
   - Neptune Energy Park
   - Battleship Wharf
   - Port of Sunderland
+  from_map: true
+- name: Riverside Sunderland
+  region: ne
+  scheme_id: ne-riverside-sunderland
+  kind: site
+  aliases:
+  - Riverside Sunderland MDZ
+  from_map: true
+- name: City Gateway East
+  region: ne
+  scheme_id: ne-city-gateway-east
+  kind: site
+  from_map: true
+- name: Durham Innovation District
+  region: ne
+  scheme_id: ne-durham-innovation-district
+  kind: site
+  aliases:
+  - Aykley Heads
+  from_map: true
+- name: Health Innovation Neighbourhood, Newcastle
+  region: ne
+  scheme_id: ne-health-innovation-neighbourhood
+  kind: site
+  aliases:
+  - HIN
+  from_map: true
+- name: Copelaw, Newton Aycliffe
+  region: ne
+  scheme_id: ne-copelaw
+  kind: site
+  aliases:
+  - Copelaw
+  from_map: true
+- name: Metro Riverside, Gateshead
+  region: ne
+  scheme_id: ne-metro-riverside
+  kind: site
+  from_map: true
+- name: North East Industrial Estate housing regeneration, Peterlee
+  region: ne
+  scheme_id: ne-peterlee-housing
+  kind: site
+  from_map: true
+- name: Ports and airports
+  region: ne
+  scheme_id: ne-ports-airports
+  kind: programme
+  from_map: true
+- name: Ashwood Business Park, Ashington
+  region: ne
+  scheme_id: ne-ashwood
+  kind: site
+  from_map: true
+- name: Northumberland Strategic Investment Site
+  region: ne
+  scheme_id: ne-northumberland-strategic-site
+  kind: site
+  from_map: true
+- name: Port of Blyth
+  region: ne
+  scheme_id: ne-port-of-blyth
+  kind: site
+  from_map: true
+- name: Weetslade Business Park
+  region: ne
+  scheme_id: ne-weetslade
+  kind: site
+  from_map: true
+- name: West Hartford Business Park, Cramlington
+  region: ne
+  scheme_id: ne-west-hartford
+  kind: site
+  from_map: true
+- name: Fossway Road, Newcastle
+  region: ne
+  scheme_id: ne-fossway-road
+  kind: site
+  from_map: true
+- name: 'Newcastle Airport: Airlink'
+  region: ne
+  scheme_id: ne-airport-airlink
+  kind: site
+  aliases:
+  - Airlink
+  from_map: true
+- name: 'Newcastle Airport: Airview Park'
+  region: ne
+  scheme_id: ne-airport-airview-park
+  kind: site
+  aliases:
+  - Airview Park
+  from_map: true
+- name: River Tyne Economic Corridor
+  region: ne
+  scheme_id: ne-river-tyne-corridor
+  kind: site
+  from_map: true
+- name: Forrest Park, Newton Aycliffe
+  region: ne
+  scheme_id: ne-forrest-park
+  kind: site
+  from_map: true
+- name: International Advanced Manufacturing Strategic Site (IAMSS)
+  region: ne
+  scheme_id: ne-iamss
+  kind: site
+  aliases:
+  - IAMSS
+  - IAMP
+  from_map: true
+- name: Integra 61, Bowburn
+  region: ne
+  scheme_id: ne-integra-61
+  kind: site
+  aliases:
+  - Integra 61
+  from_map: true
+- name: Jade Business Park, Murton
+  region: ne
+  scheme_id: ne-jade
+  kind: site
+  from_map: true
+- name: QTS data centre campus, Cambois
+  region: ne
+  scheme_id: ne-qts-data-centre-campus-cambois
+  kind: scheme
+  aliases:
+  - North East AI Growth Zone
+  from_map: true
+- name: Northumberland Growth Fund
+  region: ne
+  scheme_id: ne-northumberland-growth-fund
+  kind: fund
+  from_map: true
+- name: Energy Central Institute, Blyth
+  region: ne
+  scheme_id: ne-energy-central-institute-blyth
+  kind: site
+  from_map: true
+- name: Energising Blyth
+  region: ne
+  scheme_id: ne-energising-blyth
+  kind: programme
+  from_map: true
+- name: Gateshead Central integrated transport improvements
+  region: ne
+  scheme_id: ne-gateshead-central-integrated-transport-improvements
+  kind: scheme
+  from_map: true
+- name: Hirst regeneration, Ashington
+  region: ne
+  scheme_id: ne-hirst-regeneration-ashington
+  kind: site
+  from_map: true
+- name: Hadrian's Wall visitor scheme, Northumberland
+  region: ne
+  scheme_id: ne-hadrian-s-wall-visitor-scheme-northumberland
+  kind: site
+  from_map: true
+- name: Blyth to St Mary's Lighthouse cycle route
+  region: ne
+  scheme_id: ne-blyth-to-st-mary-s-lighthouse-cycle-route
+  kind: scheme
   from_map: true
 - name: Leeds South Bank
   region: wy
@@ -198,6 +1369,258 @@ terms:
   - Woodhouse
   - Thornhills
   - A641
+  from_map: true
+- name: One City Park, Bradford
+  region: wy
+  scheme_id: wy-one-city-park
+  kind: site
+  from_map: true
+- name: Esholt, Bradford
+  region: wy
+  scheme_id: wy-esholt
+  kind: site
+  from_map: true
+- name: Dean Clough, Halifax
+  region: wy
+  scheme_id: wy-dean-clough
+  kind: site
+  from_map: true
+- name: Copley Data Centre, Calderdale
+  region: wy
+  scheme_id: wy-copley-data-centre
+  kind: site
+  from_map: true
+- name: Minster View, Halifax
+  region: wy
+  scheme_id: wy-minster-view
+  kind: site
+  from_map: true
+- name: Toothill Lane, Brighouse
+  region: wy
+  scheme_id: wy-toothill-lane
+  kind: site
+  from_map: true
+- name: Kershaw Drive, Luddendenfoot
+  region: wy
+  scheme_id: wy-kershaw-drive
+  kind: site
+  from_map: true
+- name: New Waterfront, Huddersfield
+  region: wy
+  scheme_id: wy-new-waterfront
+  kind: site
+  from_map: true
+- name: Trinity West plot 2, Huddersfield
+  region: wy
+  scheme_id: wy-trinity-west
+  kind: site
+  from_map: true
+- name: Syngenta campus land, Huddersfield
+  region: wy
+  scheme_id: wy-syngenta
+  kind: site
+  from_map: true
+- name: Chidswell, Kirklees
+  region: wy
+  scheme_id: wy-chidswell
+  kind: site
+  from_map: true
+- name: Lindley Moor East, Huddersfield
+  region: wy
+  scheme_id: wy-lindley-moor-east
+  kind: site
+  from_map: true
+- name: Whitehall Road, Cleckheaton
+  region: wy
+  scheme_id: wy-whitehall-road
+  kind: site
+  from_map: true
+- name: Bradley Park, Huddersfield
+  region: wy
+  scheme_id: wy-bradley-park
+  kind: site
+  from_map: true
+- name: Leeds Innovation Arc
+  region: wy
+  scheme_id: wy-leeds-innovation-arc
+  kind: scheme
+  from_map: true
+- name: Elland Road, Leeds
+  region: wy
+  scheme_id: wy-elland-road
+  kind: site
+  from_map: true
+- name: British Library North, Temple Works, Leeds
+  region: wy
+  scheme_id: wy-british-library-north
+  kind: site
+  aliases:
+  - Temple Works
+  from_map: true
+- name: Royal Armouries Tiltyard, Leeds
+  region: wy
+  scheme_id: wy-royal-armouries
+  kind: site
+  from_map: true
+- name: National Poetry Centre, Leeds
+  region: wy
+  scheme_id: wy-national-poetry-centre
+  kind: site
+  from_map: true
+- name: East of Otley, Leeds
+  region: wy
+  scheme_id: wy-east-of-otley
+  kind: site
+  from_map: true
+- name: Campus Reimagined, University of Leeds
+  region: wy
+  scheme_id: wy-campus-reimagined
+  kind: site
+  from_map: true
+- name: Capitol Park expansion, Leeds
+  region: wy
+  scheme_id: wy-capitol-park
+  kind: site
+  from_map: true
+- name: White Rose Office Park, Leeds
+  region: wy
+  scheme_id: wy-white-rose
+  kind: site
+  from_map: true
+- name: Skelton Grange, Leeds
+  region: wy
+  scheme_id: wy-skelton-grange
+  kind: site
+  from_map: true
+- name: North West Leeds Employment Hub
+  region: wy
+  scheme_id: wy-nw-leeds-employment-hub
+  kind: site
+  from_map: true
+- name: East Leeds Extension
+  region: wy
+  scheme_id: wy-east-leeds-extension
+  kind: site
+  from_map: true
+- name: Thorpe Park, Leeds
+  region: wy
+  scheme_id: wy-thorpe-park
+  kind: site
+  from_map: true
+- name: Kirkgate Neighbourhood Gateway, Wakefield
+  region: wy
+  scheme_id: wy-kirkgate-gateway
+  kind: site
+  from_map: true
+- name: Old Westgate Station, Wakefield
+  region: wy
+  scheme_id: wy-old-westgate-station
+  kind: site
+  from_map: true
+- name: City Fields, Wakefield
+  region: wy
+  scheme_id: wy-city-fields
+  kind: site
+  from_map: true
+- name: Havertop Lane, Five Towns, Wakefield
+  region: wy
+  scheme_id: wy-havertop-lane
+  kind: site
+  from_map: true
+- name: Langthwaite Grange extension, South Kirkby
+  region: wy
+  scheme_id: wy-langthwaite
+  kind: site
+  from_map: true
+- name: Knottingley Park, Wakefield
+  region: wy
+  scheme_id: wy-knottingley-park
+  kind: site
+  from_map: true
+- name: Mountpark Ferrybridge
+  region: wy
+  scheme_id: wy-mountpark-ferrybridge
+  kind: site
+  from_map: true
+- name: Axiom, Wakefield
+  region: wy
+  scheme_id: wy-axiom
+  kind: site
+  from_map: true
+- name: Switch 490, Wakefield Europort
+  region: wy
+  scheme_id: wy-switch-490
+  kind: site
+  from_map: true
+- name: Castlegate, Wakefield
+  region: wy
+  scheme_id: wy-castlegate
+  kind: site
+  from_map: true
+- name: Leeds station capacity and access
+  region: wy
+  scheme_id: wy-leeds-station-capacity-and-access
+  kind: scheme
+  from_map: true
+- name: Leeds Sustainable Travel Gateway
+  region: wy
+  scheme_id: wy-leeds-sustainable-travel-gateway
+  kind: scheme
+  from_map: true
+- name: Leeds College of Building
+  region: wy
+  scheme_id: wy-leeds-college-of-building
+  kind: site
+  from_map: true
+- name: Castleford regeneration and growth corridor
+  region: wy
+  scheme_id: wy-castleford-regeneration-and-growth-corridor
+  kind: site
+  from_map: true
+- name: A639 Park Road
+  region: wy
+  scheme_id: wy-a639-park-road
+  kind: scheme
+  from_map: true
+- name: A6177 Toller Lane junction
+  region: wy
+  scheme_id: wy-a6177-toller-lane-junction
+  kind: scheme
+  from_map: true
+- name: A62 to Cooper Bridge corridor
+  region: wy
+  scheme_id: wy-a62-to-cooper-bridge-corridor
+  kind: scheme
+  from_map: true
+- name: Westgate connector, Leeds
+  region: wy
+  scheme_id: wy-westgate-connector-leeds
+  kind: scheme
+  from_map: true
+- name: Knottingley regeneration programme
+  region: wy
+  scheme_id: wy-knottingley-regeneration-programme
+  kind: site
+  from_map: true
+- name: Housing Investment Fund (West Yorkshire)
+  region: wy
+  scheme_id: wy-housing-investment-fund-west-yorkshire
+  kind: fund
+  from_map: true
+- name: City Densification Fund (West Yorkshire)
+  region: wy
+  scheme_id: wy-city-densification-fund-west-yorkshire
+  kind: fund
+  from_map: true
+- name: Local Innovation Partnerships Fund (West Yorkshire)
+  region: wy
+  scheme_id: wy-local-innovation-partnerships-fund-west-yorkshire
+  kind: fund
+  from_map: true
+- name: Regeneration and Commercial Investment Fund
+  region: wy
+  scheme_id: wy-regeneration-and-commercial-investment-fund
+  kind: fund
   from_map: true
 - name: Greater Manchester Good Growth Fund
   region: gm
@@ -319,6 +1742,218 @@ terms:
   - Sustainable Materials and Manufacturing Centre
   - SMMC
   from_map: true
+- name: Wythenshawe town centre housing
+  region: gm
+  scheme_id: gm-wythenshawe
+  kind: site
+  from_map: true
+- name: Stretford town centre phase 2
+  region: gm
+  scheme_id: gm-stretford
+  kind: site
+  from_map: true
+- name: New Carrington (Carrington Relief Road)
+  region: gm
+  scheme_id: gm-new-carrington
+  kind: scheme
+  aliases:
+  - Carrington Relief Road
+  - New Carrington
+  from_map: true
+- name: Park Avenue, Northfold (Bolton)
+  region: gm
+  scheme_id: gm-park-avenue-northfold
+  kind: scheme
+  aliases:
+  - Park Avenue
+  - Northfold link road
+  - Lee Hall
+  from_map: true
+- name: Sandhills Metrolink stop
+  region: gm
+  scheme_id: gm-sandhills-metrolink
+  kind: scheme
+  from_map: true
+- name: Wigan–Hindley Link Road
+  region: gm
+  scheme_id: gm-wigan-hindley-link
+  kind: scheme
+  from_map: true
+- name: Godley Green Garden Village
+  region: gm
+  scheme_id: gm-godley-green
+  kind: scheme
+  from_map: true
+- name: Mill Gate and Bury town centre programme
+  region: gm
+  scheme_id: gm-mill-gate-and-bury-town-centre-programme
+  kind: site
+  from_map: true
+- name: Davenport Green
+  region: gm
+  scheme_id: gm-davenport-green
+  kind: site
+  from_map: true
+- name: Piccadilly Gardens passenger improvements
+  region: gm
+  scheme_id: gm-piccadilly-gardens-passenger-improvements
+  kind: scheme
+  from_map: true
+- name: Ashton and Stalybridge Mayoral Development Corporation
+  region: gm
+  scheme_id: gm-ashton-and-stalybridge-mayoral-development-corporation
+  kind: scheme
+  from_map: true
+- name: Kao Data data centre, Stockport
+  region: gm
+  scheme_id: gm-kao-data-data-centre-stockport
+  kind: scheme
+  from_map: true
+- name: Campfield (Allied London)
+  region: gm
+  scheme_id: gm-campfield-allied-london
+  kind: site
+  aliases:
+  - Campfield Campus
+  - Foundry
+  from_map: true
+- name: North Trafford heat zone
+  region: gm
+  scheme_id: gm-north-trafford-heat-zone
+  kind: site
+  from_map: true
+- name: Transport for City Regions (Greater Manchester, 2027–2032)
+  region: gm
+  scheme_id: gm-transport-for-city-regions-greater-manchester-2027-2032
+  kind: fund
+  aliases:
+  - TCR
+  from_map: true
+- name: Wilton International
+  region: tv
+  scheme_id: tv-wilton
+  kind: scheme
+  from_map: true
+- name: House of Fraser building, Middlesbrough
+  region: tv
+  scheme_id: tv-house-of-fraser
+  kind: site
+  from_map: true
+- name: Former Marks & Spencer building, Middlesbrough
+  region: tv
+  scheme_id: tv-mands-middlesbrough
+  kind: site
+  from_map: true
+- name: Northern Studios and Screen Industries Production Village, Hartlepool
+  region: tv
+  scheme_id: tv-northern-studios
+  kind: site
+  aliases:
+  - Northern Studios
+  - Production Village
+  - Screen Industries Production Village
+  from_map: true
+- name: Boho Zone, Middlesbrough
+  region: tv
+  scheme_id: tv-boho-zone
+  kind: site
+  aliases:
+  - Boho X
+  - Boho
+  from_map: true
+- name: Tees Central (Tees Marshalling Yards) and Care and Health Innovation Zone
+  region: tv
+  scheme_id: tv-tees-central
+  kind: site
+  aliases:
+  - Tees Central
+  - Tees Marshalling Yards
+  - Care and Health Innovation Zone
+  from_map: true
+- name: Darlington station quarter and Economic Campus
+  region: tv
+  scheme_id: tv-darlington-economic-campus
+  kind: site
+  aliases:
+  - Darlington Economic Campus
+  - DEC
+  from_map: true
+- name: Stockton Waterfront Park
+  region: tv
+  scheme_id: tv-stockton-waterfront
+  kind: site
+  from_map: true
+- name: Middlesbrough Station phase 3
+  region: tv
+  scheme_id: tv-middlesbrough-station
+  kind: scheme
+  from_map: true
+- name: Hartlepool town centre regeneration (Creative Destination)
+  region: tv
+  scheme_id: tv-hartlepool-regeneration
+  kind: site
+  aliases:
+  - Middleton Grange
+  - Innovation and Skills Quarter
+  - Hartlepool Development Corporation
+  from_map: true
+- name: SeAH Wind monopile factory, Teesworks
+  region: tv
+  scheme_id: tv-seah-wind
+  kind: scheme
+  aliases:
+  - SeAH Wind
+  from_map: true
+- name: Steel House park and ride, Redcar
+  region: tv
+  scheme_id: tv-steel-house-park-and-ride-redcar
+  kind: scheme
+  from_map: true
+- name: Endolys plastic film recycling plant, Darlington
+  region: tv
+  scheme_id: tv-endolys-plastic-film-recycling-plant-darlington
+  kind: scheme
+  from_map: true
+- name: TeesAMP
+  region: tv
+  scheme_id: tv-teesamp
+  kind: site
+  from_map: true
+- name: Business rates retention zones, Seal Sands and North Tees
+  region: tv
+  scheme_id: tv-business-rates-retention-zones-seal-sands-and-north-tees
+  kind: scheme
+  from_map: true
+- name: Steel River Quay
+  region: tv
+  scheme_id: tv-steel-river-quay
+  kind: site
+  from_map: true
+- name: Hopetown Darlington
+  region: tv
+  scheme_id: tv-hopetown-darlington
+  kind: site
+  from_map: true
+- name: Gresham, Middlesbrough
+  region: tv
+  scheme_id: tv-gresham-middlesbrough
+  kind: site
+  from_map: true
+- name: Digital Transport Programme
+  region: tv
+  scheme_id: tv-digital-transport-programme
+  kind: programme
+  from_map: true
+- name: Mayoral Transport Fund (Tees Valley)
+  region: tv
+  scheme_id: tv-mayoral-transport-fund-tees-valley
+  kind: fund
+  from_map: true
+- name: Good Growth and Local Growth funds (Tees Valley)
+  region: tv
+  scheme_id: tv-good-growth-and-local-growth-funds-tees-valley
+  kind: fund
+  from_map: true
 - name: Liverpool Central, Knowledge Quarter and Mayoral Development Corporation
   region: lcr
   scheme_id: lcr-liverpool-central-kq
@@ -336,4 +1971,290 @@ terms:
   kind: site
   aliases:
   - HIL
+  from_map: true
+- name: LCR Investment Fund
+  region: lcr
+  scheme_id: lcr-investment-fund
+  kind: fund
+  aliases:
+  - Strategic Investment Fund
+  - SIF
+  from_map: true
+- name: LCR Industrial Strategy Zone
+  region: lcr
+  scheme_id: lcr-industrial-strategy-zone
+  kind: scheme
+  aliases:
+  - ISZ
+  - Life Sciences Innovation Zone
+  from_map: true
+- name: Brownfield Land Fund and affordable housing programme
+  region: lcr
+  scheme_id: lcr-brownfield-housing
+  kind: fund
+  aliases:
+  - Brownfield Land Fund
+  - Recyclable Housing Investment Fund
+  from_map: true
+- name: Transport for City Region's Fund
+  region: lcr
+  scheme_id: lcr-transport-fund
+  kind: fund
+  from_map: true
+- name: Liverpool–Manchester rail (Northern Powerhouse Rail)
+  region: lcr
+  scheme_id: lcr-liverpool-manchester-rail
+  kind: scheme
+  aliases:
+  - Northern Powerhouse Rail
+  - NPR
+  from_map: true
+- name: National Cryogenic Facility, Sci-Tech Daresbury
+  region: lcr
+  scheme_id: lcr-daresbury-cryogenics
+  kind: site
+  aliases:
+  - Sci-Tech Daresbury
+  - Daresbury Laboratory
+  - PsiQuantum
+  from_map: true
+- name: Liverpool City Region Freeport
+  region: lcr
+  scheme_id: lcr-freeport
+  kind: scheme
+  aliases:
+  - LCR Freeport
+  from_map: true
+- name: Liverpool City Region Investment Zone (Life Sciences Innovation Zone)
+  region: lcr
+  scheme_id: lcr-investment-zone
+  kind: scheme
+  aliases:
+  - Life Sciences Innovation Zone
+  - LCR Investment Zone
+  from_map: true
+- name: 3MG, Widnes
+  region: lcr
+  scheme_id: lcr-3mg
+  kind: scheme
+  aliases:
+  - 3MG
+  - Mersey Multimodal Gateway
+  from_map: true
+- name: Parkside, Newton-le-Willows
+  region: lcr
+  scheme_id: lcr-parkside
+  kind: scheme
+  aliases:
+  - Parkside
+  from_map: true
+- name: Wirral Waters
+  region: lcr
+  scheme_id: lcr-wirral-waters
+  kind: scheme
+  from_map: true
+- name: Maghull Health Park
+  region: lcr
+  scheme_id: lcr-maghull
+  kind: scheme
+  aliases:
+  - Maghull Health Discovery Park
+  from_map: true
+- name: St Helens Manufacturing and Innovation Campus
+  region: lcr
+  scheme_id: lcr-st-helens-campus
+  kind: scheme
+  aliases:
+  - Glass Futures
+  from_map: true
+- name: Earlsfield Park, Knowsley
+  region: lcr
+  scheme_id: lcr-earlsfield-park
+  kind: site
+  from_map: true
+- name: Paddington Village, Knowledge Quarter
+  region: lcr
+  scheme_id: lcr-paddington-village
+  kind: site
+  aliases:
+  - Paddington Village
+  from_map: true
+- name: Watson St Works, St Helens
+  region: lcr
+  scheme_id: lcr-watson-street
+  kind: site
+  from_map: true
+- name: Bootle town centre
+  region: lcr
+  scheme_id: lcr-bootle
+  kind: site
+  from_map: true
+- name: Canning Place (former Merseyside Police HQ)
+  region: lcr
+  scheme_id: lcr-canning-place
+  kind: site
+  aliases:
+  - Canning Place
+  from_map: true
+- name: Huyton town centre
+  region: lcr
+  scheme_id: lcr-huyton
+  kind: site
+  from_map: true
+- name: Kirkby town centre
+  region: lcr
+  scheme_id: lcr-kirkby
+  kind: site
+  from_map: true
+- name: Liverpool Waters
+  region: lcr
+  scheme_id: lcr-liverpool-waters
+  kind: site
+  from_map: true
+- name: Prescot town centre
+  region: lcr
+  scheme_id: lcr-prescot
+  kind: site
+  from_map: true
+- name: St Helens town centre regeneration
+  region: lcr
+  scheme_id: lcr-st-helens-town-centre
+  kind: site
+  aliases:
+  - St Helens Town Centre
+  from_map: true
+- name: Woodside Waterfront, Birkenhead
+  region: lcr
+  scheme_id: lcr-woodside
+  kind: site
+  aliases:
+  - Woodside
+  from_map: true
+- name: Dock Branch, Birkenhead
+  region: lcr
+  scheme_id: lcr-dock-branch
+  kind: site
+  aliases:
+  - Dock Branch Park
+  from_map: true
+- name: Mallory and Irvine buildings, Birkenhead
+  region: lcr
+  scheme_id: lcr-mallory-irvine
+  kind: site
+  from_map: true
+- name: Daresbury Park
+  region: lcr
+  scheme_id: lcr-daresbury-park
+  kind: site
+  from_map: true
+- name: North Perimeter Road, Knowsley Business Park
+  region: lcr
+  scheme_id: lcr-north-perimeter-road
+  kind: site
+  from_map: true
+- name: Littlewoods, Edge Lane
+  region: lcr
+  scheme_id: lcr-littlewoods
+  kind: site
+  aliases:
+  - Littlewoods Pools Building
+  - Littlewoods Studios
+  from_map: true
+- name: MEA Park, Wirral Waters
+  region: lcr
+  scheme_id: lcr-mea-park
+  kind: site
+  from_map: true
+- name: Omega West, St Helens
+  region: lcr
+  scheme_id: lcr-omega-west
+  kind: site
+  from_map: true
+- name: Parkside East (Tritax Symmetry)
+  region: lcr
+  scheme_id: lcr-parkside-east
+  kind: site
+  from_map: true
+- name: Haydock Industrial Estate sites
+  region: lcr
+  scheme_id: lcr-haydock
+  kind: site
+  aliases:
+  - Haydock Lane
+  - Millfield Lane
+  from_map: true
+- name: Southport Business Park
+  region: lcr
+  scheme_id: lcr-southport-business-park
+  kind: site
+  from_map: true
+- name: Cowley Hill, St Helens
+  region: lcr
+  scheme_id: lcr-cowley-hill
+  kind: site
+  from_map: true
+- name: Festival Gardens, South Liverpool
+  region: lcr
+  scheme_id: lcr-festival-gardens
+  kind: site
+  from_map: true
+- name: King's Dock, Liverpool
+  region: lcr
+  scheme_id: lcr-kings-dock
+  kind: site
+  from_map: true
+- name: Former MOD site, Old Hall Road, Bromborough
+  region: lcr
+  scheme_id: lcr-bromborough-mod
+  kind: site
+  from_map: true
+- name: One Pall Mall Gardens
+  region: lcr
+  scheme_id: lcr-one-pall-mall-gardens
+  kind: site
+  from_map: true
+- name: Martins Bank building
+  region: lcr
+  scheme_id: lcr-martins-bank-building
+  kind: site
+  from_map: true
+- name: Liverpool Baltic station
+  region: lcr
+  scheme_id: lcr-liverpool-baltic-station
+  kind: scheme
+  from_map: true
+- name: Marine Lake Events Centre, Southport
+  region: lcr
+  scheme_id: lcr-marine-lake-events-centre-southport
+  kind: site
+  from_map: true
+- name: Project Halo, St Helens
+  region: lcr
+  scheme_id: lcr-project-halo-st-helens
+  kind: site
+  from_map: true
+- name: Birkenhead Central Gateway (Hind Street and Argyle Street)
+  region: lcr
+  scheme_id: lcr-birkenhead-central-gateway-hind-street-and-argyle-street
+  kind: site
+  from_map: true
+- name: Housing Accelerator Fund (Liverpool City Region)
+  region: lcr
+  scheme_id: lcr-housing-accelerator-fund-liverpool-city-region
+  kind: fund
+  from_map: true
+- name: Local Innovation Partnerships Fund (Liverpool City Region)
+  region: lcr
+  scheme_id: lcr-local-innovation-partnerships-fund-liverpool-city-region
+  kind: fund
+  from_map: true
+- name: Station estate improvements programme
+  region: lcr
+  scheme_id: lcr-station-estate-improvements-programme
+  kind: scheme
+  from_map: true
+- name: Sutton Oak Link
+  region: lcr
+  scheme_id: lcr-sutton-oak-link
+  kind: scheme
   from_map: true
